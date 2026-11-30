@@ -23,7 +23,7 @@ prepared for submission. A link to the preprint will be added here when it is po
 You can either download a zip file containing the directory, or you can clone it by using
 
 ```
-git clone https://github.com/psotob91/sis-servicios-salud-materna
+git clone https://github.com/psotob91/sis-maternal-health-services-peru
 ```
 
 In either case, you can then use the `dhs_peru_impct_insur_maternal.Rproj` file to open an
