@@ -15,6 +15,22 @@ old or younger. It uses inverse probability of treatment weighting (IPTW) target
 treatment effect on the treated (ATT), combined with the ENDES complex survey design, and reports
 marginal risks, risk ratios and risk differences for 2016–2019 and 2020–2022.
 
+**The journal version of the manuscript is not available yet because the manuscript is being
+prepared for submission. A link to the preprint will be added here when it is posted.**
+
+## Usage
+
+You can either download a zip file containing the directory, or you can clone it by using
+
+```
+git clone https://github.com/psotob91/sis-servicios-salud-materna
+```
+
+In either case, you can then use the `dhs_peru_impct_insur_maternal.Rproj` file to open an
+RStudio session in the directory you have just downloaded. After placing the ENDES microdata as
+described under [Data](#data), you may render the Quarto files in the order given under
+[Order of execution](#order-of-execution), or run them chunk by chunk.
+
 ## Status
 
 The scripts in this repository are published **exactly as they were run for the 2024 version of
@@ -64,6 +80,12 @@ recorded in the 2024 rendered reports include WeightIt 0.14.2, cobalt 4.5.2, mar
 0.16.0, gtsummary 1.7.2 and dplyr 1.1.3. A locked environment will accompany the replication
 release.
 
-## License
+## Contributions
+
+| Name | Affiliation | Role |
+|---|---|---|
+| [Percy Soto-Becerra](https://github.com/psotob91) | Universidad Privada del Norte, Lima, Peru | Author/maintainer and creator of R code |
+
+## Licence
 
 Code: MIT. Tables and figures: CC BY 4.0. ENDES microdata: terms of use of INEI.
