@@ -1,0 +1,31 @@
+"seguro_tto","PO","RR","RD"
+"Al menos 1 control de cuidado prenatal",,,
+"Ningún seguro","93.45% (91.6% a 95.3%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","98.81% (98.6% a 99%)","1.06 (1.04 a 1.08), p < 0.001","5.36% (3.53% a 7.19%), p < 0.001"
+"Al menos 4 controles de cuidado prenatal",,,
+"Ningún seguro","86.29% (84.1% a 88.5%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","94.48% (94% a 94.9%)","1.09 (1.07 a 1.12), p < 0.001","8.19% (5.97% a 10.4%), p < 0.001"
+"Al menos 6 controles de cuidado prenatal",,,
+"Ningún seguro","73.1% (70.3% a 75.9%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","83.4% (82.7% a 84.1%)","1.14 (1.1 a 1.19), p < 0.001","10.29% (7.43% a 13.15%), p < 0.001"
+"Número de visitas de cuidado prenatal",,,
+"Ningún seguro","7.4 (7.2 a 7.6)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","8.3 (8.3 a 8.4)","1.13 (1.09 a 1.16), p < 0.001","0.93 (0.7 a 1.16), p < 0.001"
+"Atención de parto realizado por personal de salud capacitado",,,
+"Ningún seguro","89.07% (86.9% a 91.3%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","92.69% (92.2% a 93.2%)","1.04 (1.02 a 1.07), p 0.002","3.62% (1.4% a 5.83%), p = 0.001"
+"Parto institucional",,,
+"Ningún seguro","85.76% (83.4% a 88.1%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","90.51% (89.9% a 91.1%)","1.06 (1.03 a 1.09), p < 0.001","4.75% (2.33% a 7.17%), p < 0.001"
+"Atención de parto realizado por personal de salud capacitado en institución de salud",,,
+"Ningún seguro","85.34% (82.9% a 87.7%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","90.28% (89.7% a 90.9%)","1.06 (1.03 a 1.09), p < 0.001","4.94% (2.49% a 7.38%), p < 0.001"
+"Atención postnatal dentro de 2 primeros días",,,
+"Ningún seguro","89.27% (87.1% a 91.4%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","93.73% (93.3% a 94.2%)","1.05 (1.02 a 1.08), p < 0.001","4.47% (2.28% a 6.65%), p < 0.001"
+"Atención postnatal dentro de 7 primeros días",,,
+"Ningún seguro","90.3% (88.3% a 92.3%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","94.43% (94% a 94.9%)","1.05 (1.02 a 1.07), p < 0.001","4.14% (2.09% a 6.18%), p < 0.001"
+"Atención postnatal dentro de 30 primeros días",,,
+"Ningún seguro","90.85% (88.9% a 92.9%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","95.23% (94.8% a 95.6%)","1.05 (1.03 a 1.07), p < 0.001","4.37% (2.37% a 6.37%), p < 0.001"

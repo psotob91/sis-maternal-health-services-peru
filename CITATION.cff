@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Analysis code: Comprehensive Health Insurance (SIS) affiliation and maternal-perinatal health service use in Peru, ENDES 2016-2022"
+type: software
+authors:
+  - family-names: Soto-Becerra
+    given-names: Percy
+    affiliation: "Universidad Privada del Norte, Lima, Peru"
+repository-code: "https://github.com/psotob91/sis-servicios-salud-materna"
+license: MIT
+date-released: 2026-11-30
+keywords:
+  - maternal health services
+  - antenatal care
+  - health insurance
+  - Seguro Integral de Salud
+  - Peru
+  - ENDES
+  - inverse probability weighting

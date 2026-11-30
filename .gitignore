@@ -1,0 +1,25 @@
+# private: originals vault and unpublished manuscript (separate private repo)
+boveda/
+manuscript/
+# 2024 manuscript files kept locally (copies in boveda/manuscrito)
+/20240325_*.docx
+
+# survey microdata and derived individual-level files are never versioned
+Data/
+*.sav
+*.SAV
+*.dta
+*.rds
+*.RData
+*.rdata
+*.RDataTmp
+*.zip
+
+# rendered output and R session files
+*.html
+*_files/
+.Rproj.user/
+.Rhistory
+.Ruserdata
+.quarto/
+~$*

@@ -1,0 +1,561 @@
+---
+title: "Resultados"
+subtitle: "Impacto de la cobertura de aseguramiento en salud materno en la utilización de servicios de salud materno: Un análisis de la Encuesta Nacional de Demografía y Salud Familiar del Perú 2016-2022"
+author: Percy Soto Becerra
+format: 
+  html:
+    toc: true
+    number-sections: true
+    embed-resources: true
+    code-tools: true
+    code-copy: true
+    code-fold: true
+    theme: litera
+    lang: es
+execute: 
+  message: false
+  warning: false
+---
+
+## Cargar paquetes
+
+```{r}
+rm(list = ls())
+
+if (!require(pacman)) install.packages("pacman")
+
+pacman::p_load(tidyverse, 
+               here, 
+               rio, 
+               janitor, 
+               labelled, 
+               gt, 
+               gtsummary,
+               flextable, 
+               survey, 
+               srvyr, 
+               cobalt, 
+               WeightIt, 
+               splines, 
+               marginaleffects, 
+               sandwich, 
+               tictoc)
+```
+
+# Todo el periodo (2016-2022)
+
+## Importar datos
+
+```{r}
+datos <- import(here("Data", "Tidy", "datos_final.rds"))  |> 
+  mutate(id = 1:n()) 
+```
+
+## Reducir base de datos
+
+```{r}
+datos <- datos |> 
+  select(edad, 
+         edadg, 
+         region, 
+         area, 
+         area_tipo, 
+         educ, 
+         etnia,
+         wealth,
+         rique, 
+         marital, 
+         year, 
+         seguro_tto, 
+         suppsu, 
+         supstrata, 
+         wgn_fin, 
+         midx, 
+         v015, 
+         ocup, 
+         ch_edad_actual_mes, 
+         ch_tipo_nac, 
+         ch_num_nac, 
+         ch_sex, 
+         out_antenatal_num, 
+         out_antenatal_min1, 
+         out_antenatal_min4, 
+         out_antenatal_min6, 
+         out_antenatal_min8, 
+         out_parto, 
+         out_parto_fac, 
+         out_parto_fac_skill, 
+         out_postnatal_2day, 
+         out_postnatal_7day, 
+         out_postnatal_30day, 
+         out_postnatal_30day_t 
+         )
+```
+
+## Setear base de datos
+
+```{r}
+# Seting complex survey data: Total sample for estimates of total population
+options(survey.lonely.psu="adjust")
+svydes <- svydesign(id = ~suppsu, 
+                    strata = ~supstrata, 
+                    weights = ~wgn_fin, 
+                    data = datos)
+
+datosw <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin)
+
+datoswf <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin) |> 
+  filter(midx == 1 & v015 %in% c("Completed", "Completa") & !is.na(seguro_tto) & 
+           edadg != "12-14" & etnia != "Extranjero" & ch_edad_actual_mes <= 12)
+```
+
+```{r}
+svydes_study <- subset(svydes, 
+                       midx == 1 & 
+                         v015 %in% c("Completed", "Completa") & 
+                         !is.na(seguro_tto) & 
+                         edadg != "12-14" & 
+                         etnia != "Extranjero" & 
+                         ch_edad_actual_mes <= 12)
+orig <- svydes$variables
+final <- svydes_study$variables
+final <- final %>% 
+  copy_labels_from(orig)
+svydes_study$variables <- final # Recuperando labels
+```
+
+## Tendencias
+
+### Cobertura de aseguramiento
+
+```{r}
+tic()
+datos |> 
+  group_by(year) |> 
+  count(seguro_tto, wt = wgn_fin) |> 
+  drop_na(seguro_tto) |> 
+  mutate(perc = round(100 * n / sum(n), 2), 
+         grupo = 1) |> 
+  ungroup() |> 
+  filter(seguro_tto == "Solo Seguro SIS") |> 
+  ggplot(aes(x = year, y = perc, group = grupo)) + 
+  geom_line() + 
+  ylim(0, 100) + 
+  geom_point() + 
+  labs(y = "Porcentaje (%)", x = "Año", 
+       title = "Cobertura de aseguramiento ") +
+  theme_bw()
+toc()
+```
+
+## Tabla 1: Características según seguro
+
+```{r}
+tic()
+svydes_study |>
+  tbl_svysummary(include = c(edad, 
+                             edadg, 
+                             region, 
+                             area, 
+                             area_tipo, 
+                             educ, 
+                             ocup, 
+                             etnia, 
+                             wealth,
+                             rique, 
+                             marital, 
+                             year, 
+                             seguro_tto, 
+                             ch_edad_actual_mes, 
+                             ch_tipo_nac, 
+                             ch_num_nac, 
+                             ch_sex), 
+              by = seguro_tto, 
+              missing_text = "Datos perdidos", 
+              percent = "col", 
+              statistic = list(all_categorical() ~ "{n_unweighted} ({p})", 
+                               all_continuous() ~ "{mean} ± {sd}"),
+              digits = list(all_continuous() ~ c(1), 
+                            all_categorical() ~ c(0, 2))) |> 
+  bold_labels() |> 
+  modify_header(all_stat_cols() ~ "**{level}**\n**n = {n_unweighted} ({style_percent(p, digits = 1)}%)**") |>  
+  modify_footnote(everything() ~ NA) -> tabla1a
+
+tabla1a
+toc()
+```
+
+```{r}
+tabla1a |>
+  as_flex_table() |>
+  save_as_docx(path = here("Tables", "Tabla1.docx"))
+```
+
+
+## Tabla Outcomes Crudos: COmparacion cruda de outcomes
+
+```{r}
+svydes_study |>
+  tbl_svysummary(include = c(out_antenatal_num, 
+                             out_antenatal_min1, 
+                             out_antenatal_min4, 
+                             out_antenatal_min6, 
+                             # out_antenatal_min8, 
+                             out_parto, 
+                             out_parto_fac, 
+                             out_postnatal_2day, 
+                             out_postnatal_7day, 
+                             out_postnatal_30day, 
+                             seguro_tto), 
+              by = seguro_tto, 
+              missing_text = "Datos perdidos", 
+              percent = "col", 
+              statistic = list(all_categorical() ~ "{n_unweighted} ({p})", 
+                               all_continuous() ~ "{mean} ± {sd}"),
+              digits = list(all_continuous() ~ c(1), 
+                            all_categorical() ~ c(0, 2))) |> 
+  bold_labels() |> 
+  modify_header(all_stat_cols() ~ "**{level}**\n**n = {n_unweighted} ({style_percent(p, digits = 1)}%)**") |>  
+  modify_footnote(everything() ~ NA) -> tabla_out_crudo1a
+
+tabla_out_crudo1a |> 
+  as_flex_table() |> 
+  save_as_docx(path = here("Tables", "Tabla_outcomes_crudos.docx"))
+
+tabla_out_crudo1a
+```
+
+
+# Periodo 2016-2019
+
+## Importar datos
+
+```{r}
+datos <- import(here("Data", "Tidy", "datos_final_2016_2019.rds"))  |> 
+  mutate(id = 1:n()) 
+```
+
+## Reducir base de datos
+
+```{r}
+datos <- datos |> 
+  select(edad, 
+         edadg, 
+         region, 
+         area, 
+         area_tipo, 
+         educ, 
+         etnia,
+         wealth,
+         rique, 
+         marital, 
+         year, 
+         seguro_tto, 
+         suppsu, 
+         supstrata, 
+         wgn_fin, 
+         midx, 
+         v015, 
+         ocup, 
+         ch_edad_actual_mes, 
+         ch_tipo_nac, 
+         ch_num_nac, 
+         ch_sex, 
+         out_antenatal_num, 
+         out_antenatal_min1, 
+         out_antenatal_min4, 
+         out_antenatal_min6, 
+         out_antenatal_min8, 
+         out_parto, 
+         out_parto_fac, 
+         out_parto_fac_skill, 
+         out_postnatal_2day, 
+         out_postnatal_7day, 
+         out_postnatal_30day, 
+         out_postnatal_30day_t 
+         )
+```
+
+## Setear base de datos
+
+```{r}
+# Seting complex survey data: Total sample for estimates of total population
+options(survey.lonely.psu="adjust")
+svydes <- svydesign(id = ~suppsu, 
+                    strata = ~supstrata, 
+                    weights = ~wgn_fin, 
+                    data = datos)
+
+datosw <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin)
+
+datoswf <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin) |> 
+  filter(midx == 1 & v015 %in% c("Completed", "Completa") & !is.na(seguro_tto) & 
+           edadg != "12-14" & etnia != "Extranjero" & ch_edad_actual_mes <= 12)
+```
+
+```{r}
+svydes_study <- subset(svydes, 
+                       midx == 1 & 
+                         v015 %in% c("Completed", "Completa") & 
+                         !is.na(seguro_tto) & 
+                         edadg != "12-14" & 
+                         etnia != "Extranjero" & 
+                         ch_edad_actual_mes <= 12)
+orig <- svydes$variables
+final <- svydes_study$variables
+final <- final %>% 
+  copy_labels_from(orig)
+svydes_study$variables <- final # Recuperando labels
+```
+
+## Tabla 1: Características según seguro
+
+```{r}
+tic()
+svydes_study |>
+  tbl_svysummary(include = c(edad, 
+                             edadg, 
+                             region, 
+                             area, 
+                             area_tipo, 
+                             educ, 
+                             ocup, 
+                             etnia, 
+                             wealth,
+                             rique, 
+                             marital, 
+                             year, 
+                             seguro_tto, 
+                             ch_edad_actual_mes, 
+                             ch_tipo_nac, 
+                             ch_num_nac, 
+                             ch_sex), 
+              by = seguro_tto, 
+              missing_text = "Datos perdidos", 
+              percent = "col", 
+              statistic = list(all_categorical() ~ "{n_unweighted} ({p})", 
+                               all_continuous() ~ "{mean} ± {sd}"),
+              digits = list(all_continuous() ~ c(1), 
+                            all_categorical() ~ c(0, 2))) |> 
+  bold_labels() |> 
+  modify_header(all_stat_cols() ~ "**{level}**\n**n = {n_unweighted} ({style_percent(p, digits = 1)}%)**") |>  
+  modify_footnote(everything() ~ NA) -> tabla1b
+
+tabla1b
+toc()
+```
+
+
+
+## Tabla Outcomes Crudos: COmparacion cruda de outcomes
+
+```{r}
+svydes_study |>
+  tbl_svysummary(include = c(out_antenatal_num, 
+                             out_antenatal_min1, 
+                             out_antenatal_min4, 
+                             out_antenatal_min6, 
+                             # out_antenatal_min8, 
+                             out_parto, 
+                             out_parto_fac, 
+                             out_postnatal_2day, 
+                             out_postnatal_7day, 
+                             out_postnatal_30day, 
+                             seguro_tto), 
+              by = seguro_tto, 
+              missing_text = "Datos perdidos", 
+              percent = "col", 
+              statistic = list(all_categorical() ~ "{n_unweighted} ({p})", 
+                               all_continuous() ~ "{mean} ± {sd}"),
+              digits = list(all_continuous() ~ c(1), 
+                            all_categorical() ~ c(0, 2))) |> 
+  bold_labels() |> 
+  modify_header(all_stat_cols() ~ "**{level}**\n**n = {n_unweighted} ({style_percent(p, digits = 1)}%)**") |>  
+  modify_footnote(everything() ~ NA) -> tabla_out_crudo1b
+
+tabla_out_crudo1b
+```
+
+
+# Periodo 2020-2022
+
+## Importar datos
+
+```{r}
+datos <- import(here("Data", "Tidy", "datos_final_2020_2022.rds"))  |> 
+  mutate(id = 1:n()) 
+```
+
+## Reducir base de datos
+
+```{r}
+datos <- datos |> 
+  select(edad, 
+         edadg, 
+         region, 
+         area, 
+         area_tipo, 
+         educ, 
+         etnia,
+         wealth,
+         rique, 
+         marital, 
+         year, 
+         seguro_tto, 
+         suppsu, 
+         supstrata, 
+         wgn_fin, 
+         midx, 
+         v015, 
+         ocup, 
+         ch_edad_actual_mes, 
+         ch_tipo_nac, 
+         ch_num_nac, 
+         ch_sex, 
+         out_antenatal_num, 
+         out_antenatal_min1, 
+         out_antenatal_min4, 
+         out_antenatal_min6, 
+         out_antenatal_min8, 
+         out_parto, 
+         out_parto_fac, 
+         out_parto_fac_skill, 
+         out_postnatal_2day, 
+         out_postnatal_7day, 
+         out_postnatal_30day, 
+         out_postnatal_30day_t 
+         )
+```
+
+## Setear base de datos
+
+```{r}
+# Seting complex survey data: Total sample for estimates of total population
+options(survey.lonely.psu="adjust")
+svydes <- svydesign(id = ~suppsu, 
+                    strata = ~supstrata, 
+                    weights = ~wgn_fin, 
+                    data = datos)
+
+datosw <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin)
+
+datoswf <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin) |> 
+  filter(midx == 1 & v015 %in% c("Completed", "Completa") & !is.na(seguro_tto) & 
+           edadg != "12-14" & etnia != "Extranjero" & ch_edad_actual_mes <= 12)
+```
+
+```{r}
+svydes_study <- subset(svydes, 
+                       midx == 1 & 
+                         v015 %in% c("Completed", "Completa") & 
+                         !is.na(seguro_tto) & 
+                         edadg != "12-14" & 
+                         etnia != "Extranjero" & 
+                         ch_edad_actual_mes <= 12)
+orig <- svydes$variables
+final <- svydes_study$variables
+final <- final %>% 
+  copy_labels_from(orig)
+svydes_study$variables <- final # Recuperando labels
+```
+
+## Tabla 1: Características según seguro
+
+```{r}
+tic()
+svydes_study |>
+  tbl_svysummary(include = c(edad, 
+                             edadg, 
+                             region, 
+                             area, 
+                             area_tipo, 
+                             educ, 
+                             ocup, 
+                             etnia, 
+                             wealth,
+                             rique, 
+                             marital, 
+                             year, 
+                             seguro_tto, 
+                             ch_edad_actual_mes, 
+                             ch_tipo_nac, 
+                             ch_num_nac, 
+                             ch_sex), 
+              by = seguro_tto, 
+              missing_text = "Datos perdidos", 
+              percent = "col", 
+              statistic = list(all_categorical() ~ "{n_unweighted} ({p})", 
+                               all_continuous() ~ "{mean} ± {sd}"),
+              digits = list(all_continuous() ~ c(1), 
+                            all_categorical() ~ c(0, 2))) |> 
+  bold_labels() |> 
+  modify_header(all_stat_cols() ~ "**{level}**\n**n = {n_unweighted} ({style_percent(p, digits = 1)}%)**") |>  
+  modify_footnote(everything() ~ NA) -> tabla1c
+
+tabla1c
+toc()
+```
+
+
+
+## Tabla Outcomes Crudos: COmparacion cruda de outcomes
+
+```{r}
+svydes_study |>
+  tbl_svysummary(include = c(out_antenatal_num, 
+                             out_antenatal_min1, 
+                             out_antenatal_min4, 
+                             out_antenatal_min6, 
+                             # out_antenatal_min8, 
+                             out_parto, 
+                             out_parto_fac, 
+                             out_postnatal_2day, 
+                             out_postnatal_7day, 
+                             out_postnatal_30day, 
+                             seguro_tto), 
+              by = seguro_tto, 
+              missing_text = "Datos perdidos", 
+              percent = "col", 
+              statistic = list(all_categorical() ~ "{n_unweighted} ({p})", 
+                               all_continuous() ~ "{mean} ± {sd}"),
+              digits = list(all_continuous() ~ c(1), 
+                            all_categorical() ~ c(0, 2))) |> 
+  bold_labels() |> 
+  modify_header(all_stat_cols() ~ "**{level}**\n**n = {n_unweighted} ({style_percent(p, digits = 1)}%)**") |>  
+  modify_footnote(everything() ~ NA) -> tabla_out_crudo1c
+
+tabla_out_crudo1c
+```
+
+
+# Fusionar tablas
+
+```{r}
+tabla1 <- tbl_merge(list(tabla1a, tabla1b, tabla1c), tab_spanner = c("Toodo (2016-2022)", "2016-2019", "2020-2022"))
+          
+tabla1 |>
+  as_flex_table() |>
+  save_as_docx(path = here("Tables", "Tabla1_periodos.docx"))
+
+
+tabla_out_crudo <- tbl_merge(list(tabla_out_crudo1a, tabla_out_crudo1b, tabla_out_crudo1c), tab_spanner = c("Toodo (2016-2022)", "2016-2019", "2020-2022"))
+
+tabla_out_crudo |> 
+  as_flex_table() |> 
+  save_as_docx(path = here("Tables", "Tabla_outcomes_crudos_periodos.docx"))
+```
+
+# Ticket de reproducibilidad
+
+```{r}
+sessionInfo()
+```
+
+
+

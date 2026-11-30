@@ -1,0 +1,28 @@
+"seguro_tto","PO","RR","RD"
+"Al menos 1 control de cuidado prenatal",,,
+"Ningún seguro","93.29% (85.3% a 101.3%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","99.34% (99.1% a 99.6%)","1.06 (0.98 a 1.16), p 0.15","6.05% (-1.93% a 14.02%), p = 0.137"
+"Al menos 4 controles de cuidado prenatal",,,
+"Ningún seguro","85.56% (72.7% a 98.4%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","96.31% (95.4% a 97.2%)","1.13 (0.97 a 1.31), p 0.123","10.75% (-2.12% a 23.62%), p = 0.102"
+"Al menos 6 controles de cuidado prenatal",,,
+"Ningún seguro","71.35% (55.5% a 87.2%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","84.55% (81.2% a 87.9%)","1.19 (0.95 a 1.48), p 0.139","13.2% (-2.96% a 29.36%), p = 0.109"
+"Número de visitas de cuidado prenatal",,,
+"Ningún seguro","7 (5.9 a 8.2)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","8.5 (8.2 a 8.9)","1.21 (1.03 a 1.43), p 0.023","1.5 (0.31 a 2.69), p = 0.014"
+"Atención de parto realizado por personal de salud capacitado",,,
+"Ningún seguro","87.36% (77.4% a 97.3%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","93.51% (91.7% a 95.3%)","1.07 (0.95 a 1.2), p 0.245","6.14% (-3.89% a 16.18%), p = 0.23"
+"Parto institucional",,,
+"Ningún seguro","85.91% (76.1% a 95.8%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","92.53% (91% a 94.1%)","1.08 (0.96 a 1.21), p 0.208","6.62% (-3.31% a 16.55%), p = 0.191"
+"Atención postnatal dentro de 2 primeros días",,,
+"Ningún seguro","87.65% (77.7% a 97.6%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","96.74% (95.4% a 98.1%)","1.1 (0.98 a 1.24), p 0.091","9.08% (-0.96% a 19.12%), p = 0.076"
+"Atención postnatal dentro de 7 primeros días",,,
+"Ningún seguro","92.46% (85.8% a 99.2%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","97.43% (96.1% a 98.7%)","1.05 (0.98 a 1.13), p 0.163","4.97% (-1.84% a 11.78%), p = 0.153"
+"Atención postnatal dentro de 30 primeros días",,,
+"Ningún seguro","93.95% (88.5% a 99.4%)","1.00 (Ref.)","0.00% (Ref.)"
+"Solo Seguro SIS","98.36% (97.4% a 99.3%)","1.05 (0.99 a 1.11), p 0.126","4.42% (-1.13% a 9.96%), p = 0.118"

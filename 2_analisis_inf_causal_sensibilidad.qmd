@@ -1,0 +1,1026 @@
+---
+title: "Resultados - Análisis de Sensibilidad"
+subtitle: "Impacto de la cobertura de aseguramiento en salud materno en la utilización de servicios de salud materno: Un análisis de la Encuesta Nacional de Demografía y Salud Familiar del Perú 2016-2022"
+author: Percy Soto Becerra
+format: 
+  html:
+    toc: true
+    number-sections: true
+    embed-resources: true
+    code-tools: true
+    code-copy: true
+    code-fold: true
+    theme: litera
+    lang: es
+execute: 
+  message: false
+  warning: false
+---
+
+## Cargar paquetes
+
+```{r}
+rm(list = ls())
+
+if (!require(pacman)) install.packages("pacman")
+
+pacman::p_load(tidyverse, 
+               here, 
+               rio, 
+               janitor, 
+               labelled, 
+               gt, 
+               gtsummary,
+               flextable, 
+               survey, 
+               srvyr, 
+               cobalt, 
+               WeightIt, 
+               splines, 
+               marginaleffects, 
+               sandwich, 
+               tictoc, 
+               summarytools, 
+               Hmisc, 
+               splines, 
+               rms)
+```
+
+## Importar datos
+
+```{r}
+datos <- import(here("Data", "Tidy", "datos_final.rds"))  |> 
+  mutate(id = 1:n()) 
+```
+
+## Reducir base de datos
+
+```{r}
+datos <- datos |> 
+  select(id, 
+         edad, 
+         edadg, 
+         region, 
+         area, 
+         area_tipo, 
+         educ, 
+         etnia,
+         wealth,
+         rique, 
+         marital, 
+         year, 
+         seguro_tto, 
+         suppsu, 
+         supstrata, 
+         wgn_fin, 
+         midx, 
+         v015, 
+         ocup, 
+         ch_edad_actual_mes, 
+         ch_tipo_nac, 
+         ch_num_nac, 
+         ch_sex, 
+         out_antenatal_num, 
+         out_antenatal_min1, 
+         out_antenatal_min4, 
+         out_antenatal_min6, 
+         out_antenatal_min8, 
+         out_parto, 
+         out_parto_fac, 
+         out_postnatal_2day, 
+         out_postnatal_7day, 
+         out_postnatal_30day, 
+         out_postnatal_30day_t 
+         ) |> 
+  mutate(tto = case_match(seguro_tto, 
+                          "Ningún seguro" ~ 0,
+                          "Solo Seguro SIS" ~ 1))
+```
+
+## Setear base de datos
+
+```{r}
+# Seting complex survey data: Total sample for estimates of total population
+options(survey.lonely.psu="adjust")
+svydes <- svydesign(id = ~suppsu, 
+                    strata = ~supstrata, 
+                    weights = ~wgn_fin, 
+                    data = datos)
+
+datosw <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin)
+
+datoswf <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin) |> 
+  filter(midx == 1 & v015 %in% c("Completed", "Completa") & !is.na(seguro_tto) & 
+           edadg != "12-14" & etnia != "Extranjero" & ch_edad_actual_mes <= 12)
+## seguro_tto != NA (si es el seguro de interés Sis vs ningun seguro)
+
+datoswf2 <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin) |> 
+  filter(midx == 1 & v015 %in% c("Completed", "Completa") & !is.na(seguro_tto) & 
+           edadg != "12-14" & etnia != "Extranjero" & ch_edad_actual_mes < 24)
+
+datoswf3 <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin) |> 
+  filter(midx == 1 & v015 %in% c("Completed", "Completa") & !is.na(seguro_tto) & 
+           edadg != "12-14" & etnia != "Extranjero" & ch_edad_actual_mes <= 60)
+
+datoswf4 <- datos |> 
+  drop_na(suppsu, supstrata, wgn_fin) |> 
+  filter(midx == 1 & v015 %in% c("Completed", "Completa") & !is.na(seguro_tto) & 
+           edadg != "12-14" & etnia != "Extranjero")
+```
+
+```{r}
+svydes_study <- subset(svydes, 
+                       midx == 1 & 
+                         v015 %in% c("Completed", "Completa") & 
+                         !is.na(seguro_tto) & 
+                         edadg != "12-14" & 
+                         etnia != "Extranjero" & 
+                         ch_edad_actual_mes <= 12)
+orig <- svydes$variables
+final <- svydes_study$variables
+final <- final %>% 
+  copy_labels_from(orig)
+svydes_study$variables <- final # Recuperando labels
+
+export(svydes_study, here("Data", "Tidy", "svydes_study_12m.RData"))
+
+svydes_study2 <- subset(svydes, 
+                       midx == 1 & 
+                         v015 %in% c("Completed", "Completa") & 
+                         !is.na(seguro_tto) & 
+                         edadg != "12-14" & 
+                         etnia != "Extranjero" & 
+                         ch_edad_actual_mes <= 24)
+orig <- svydes$variables
+final <- svydes_study2$variables
+final <- final %>% 
+  copy_labels_from(orig)
+svydes_study2$variables <- final # Recuperando labels
+
+export(svydes_study2, here("Data", "Tidy", "svydes_study_24m.RData"))
+
+svydes_study3 <- subset(svydes, 
+                       midx == 1 & 
+                         v015 %in% c("Completed", "Completa") & 
+                         !is.na(seguro_tto) & 
+                         edadg != "12-14" & 
+                         etnia != "Extranjero" & 
+                         ch_edad_actual_mes < 60)
+orig <- svydes$variables
+final <- svydes_study3$variables
+final <- final %>% 
+  copy_labels_from(orig)
+svydes_study3$variables <- final # Recuperando labels
+
+export(svydes_study3, here("Data", "Tidy", "svydes_study_60m.RData"))
+```
+
+## Estimación de puntajes de propensión
+
+
+```{r}
+mod_tto <- svyglm(
+  tto ~ 
+    1 + 
+    rcs(edad, 5) + 
+    region + 
+    area + 
+    educ + 
+    etnia + 
+    rique + 
+    marital + 
+    year, 
+  design = svydes_study, 
+  family = "quasibinomial"(link = "logit")
+  )
+
+summary(mod_tto)
+```
+
+
+```{r}
+w.out1 <- weightit(seguro_tto ~ 
+                     1 + 
+                     rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex, 
+                   data = datoswf, 
+                   method = "glm", 
+                   link = "logit", 
+                   estimand = "ATT", 
+                   s.weights = "wgn_fin", 
+                   verbose = TRUE)
+```
+
+
+## Estimación del efecto doble robusto
+
+```{r}
+summary(w.out1)
+```
+
+```{r}
+svydes_study$variables$pswg <- w.out1$weights
+
+datos_ps_pesos <- svydes_study$variables
+
+datos_ps_pesos <- datos_ps_pesos |> 
+  select(id, pswg)
+
+datos2 <- datos |> 
+  left_join(datos_ps_pesos, by = "id") 
+
+datos2 <- datos2 |> 
+  mutate(weights = wgn_fin * pswg) |> 
+  drop_na(weights)
+
+svydes2 <- svydesign(id = ~suppsu, 
+                    strata = ~supstrata, 
+                    weights = ~weights, 
+                    data = datos2)
+
+svydes_study2 <- subset(svydes2,  
+                       midx == 1 & 
+                         v015 %in% c("Completed", "Completa") & 
+                         !is.na(seguro_tto) & 
+                         edadg != "12-14" & 
+                         etnia != "Extranjero" & 
+                         ch_edad_actual_mes <= 12)
+
+orig <- svydes2$variables
+final <- svydes_study2$variables
+final <- final %>% 
+  copy_labels_from(orig)
+svydes_study2$variables <- final # Recuperando labels
+```
+
+### Outcome 1: Cuidado prenatal
+
+#### out_antenatal_min1
+
+```{r}
+fit <- svyglm(out_antenatal_min1 ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+```
+
+
+```{r}
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Al menos 1 control de cuidado prenatal"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out1a
+
+tab_out1a |> 
+  gt()
+```
+
+#### out_antenatal_min4
+
+```{r}
+fit <- svyglm(out_antenatal_min4 ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Al menos 4 controles de cuidado prenatal"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out1b
+
+tab_out1b |> 
+  gt()
+```
+
+#### out_antenatal_min6
+
+```{r}
+fit <- svyglm(out_antenatal_min6 ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Al menos 6 controles de cuidado prenatal"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out1c
+
+tab_out1c |> 
+  gt()
+```
+
+#### out_antenatal_num
+
+```{r}
+fit <- svyglm(out_antenatal_num ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasipoisson, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Número de visitas de cuidado prenatal"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate, 1)} ({round(conf.low, 1)} a {round(conf.high, 1)})")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out1d
+
+tab_out1d |> 
+  gt()
+```
+
+### Outcome 2: Asistencia de parto por profesional de salud
+
+#### out_parto
+
+```{r}
+fit <- svyglm(out_parto ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Atención de parto realizado por personal de salud capacitado"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out2a
+
+tab_out2a |> 
+  gt()
+```
+
+
+#### out_parto_fac
+
+```{r}
+fit <- svyglm(out_parto_fac ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Parto institucional"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out2b
+
+tab_out2b |> 
+  gt()
+```
+
+
+### Outcome 3: Cuidado postnatal en primer mes
+
+#### out_postnatal_2day
+
+```{r}
+fit <- svyglm(out_postnatal_2day ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Atención postnatal dentro de 2 primeros días"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out3a
+
+tab_out3a |> 
+  gt()
+```
+
+
+#### out_postnatal_7day
+
+```{r}
+fit <- svyglm(out_postnatal_7day ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Atención postnatal dentro de 7 primeros días"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out3b
+
+tab_out3b |> 
+  gt()
+```
+
+#### out_postnatal_30day
+
+```{r}
+fit <- svyglm(out_postnatal_30day ~ 
+                seguro_tto * (rcs(edad, 5) + 
+                     region + 
+                     area + 
+                     educ + 
+                     ocup + 
+                     etnia + 
+                     rique + 
+                     marital + 
+                     year + 
+                     ch_tipo_nac + 
+                     ch_num_nac + 
+                     ch_sex),
+              family = quasibinomial, 
+              design = svydes_study2)
+
+
+# Cuidado! Esto genera OR condicionales, lo que se desea es marginales
+summary(fit)
+
+outcome_tit <- "Atención postnatal dentro de 30 primeros días"
+
+# Esto genera medidas de efecto marginales, para esto, hay que hacer plug-in con formula G.
+# Esto genera resultado potencial estimado (lo que seria un riesgo estimado para el factual y el contrafactual estimado)
+avg_predictions(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) |> 
+  arrange(seguro_tto) -> tab_out1_po
+
+# Tambien podemos generar RD marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "difference",
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_dif
+
+# Esto genera RR marginales
+avg_comparisons(fit,
+                variables = "seguro_tto",
+                wts = "weights",
+                comparison = "lnratioavg",
+                transform = "exp", 
+                newdata = subset(fit$survey.design$variables, seguro_tto == "Solo Seguro SIS")) -> tab_out1_ratio
+
+tab_out1_po2 <- tab_out1_po |> 
+  mutate(PO = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 1)}% a {round(conf.high * 100, 1)}%)")), 
+         outcome = outcome_tit) |> 
+  select(outcome, seguro_tto, PO) |> 
+  as.data.frame()
+
+tab_out1_ratio2 <- tab_out1_ratio |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue("{round(p.value, 3)}"))), 
+         RR = as.character(str_glue("{round(estimate, 2)} ({round(conf.low, 2)} a {round(conf.high, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RR) |> 
+  as.data.frame()
+
+tab_out1_dif2 <- tab_out1_dif |> 
+  mutate(p = as.character(if_else(p.value < 0.001, "< 0.001", str_glue(" = {round(p.value, 3)}"))), 
+         RD = as.character(str_glue("{round(estimate * 100, 2)}% ({round(conf.low * 100, 2)}% a {round(conf.high * 100, 2)}%), p {p}")), 
+         NNA = as.character(str_glue("{round(1 / estimate, 2)} ({round(1 / conf.high, 2)} a {round(1 / conf.low, 2)}), p {p}")), 
+         outcome = outcome_tit) |> 
+  select(outcome, RD) |> 
+  as.data.frame()
+
+tab_out1_po2 |> 
+  left_join(tab_out1_ratio2, by = "outcome") |> 
+  left_join(tab_out1_dif2, by = "outcome") |> 
+  mutate(RR = if_else(seguro_tto == "Ningún seguro", "1.00 (Ref.)", RR), 
+         RD = if_else(seguro_tto == "Ningún seguro", "0.00% (Ref.)", RD)) -> tab_out3c
+
+tab_out3c |> 
+  gt()
+```
+
+
+## Tabla final de resultados
+
+```{r}
+tab_out1a |> 
+  bind_rows(tab_out1b) |> 
+  bind_rows(tab_out1c) |> 
+  bind_rows(tab_out1d) |> 
+  bind_rows(tab_out2a) |> 
+  bind_rows(tab_out2b) |> 
+  bind_rows(tab_out3a) |> 
+  bind_rows(tab_out3b) |> 
+  bind_rows(tab_out3c) |> 
+  gt(groupname_col = "outcome") -> tab_out1_docx
+
+tab_out1_docx
+```
+
+
+```{r}
+tab_out1_docx |> 
+  gtsave(here("Tables", "Tabla_Efectos_Sensitivity_Doble_Robusto.docx"))
+```
+
+
+## To-Do
+
+- Enriquecer con covariables de control: ocupacion, 
+
+## Ticket de reproducibilidad
+
+```{r}
+sessionInfo()
+```
+
