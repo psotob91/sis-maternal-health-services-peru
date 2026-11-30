@@ -1,19 +1,17 @@
-# SIS affiliation and maternal-perinatal health service use in Peru (ENDES 2016–2022) — analysis code
+# SIS affiliation and use of maternal and perinatal health services in Peru (ENDES 2016–2022)
 
-Analysis code for the manuscript:
+This repository contains the R code used in the study:
 
 > Soto-Becerra P, Urrunaga-Pastor D, Castillo A, Espinola-Sánchez M, Segundo Paredes J,
 > Vera-Loyola E, Jumpa Santamaría M, Maguiña JL, Ugarte Ubilluz O. *Comprehensive Health
-> Insurance (SIS) affiliation and the use of maternal-perinatal health services in Peru: an
-> analysis of the Demographic and Family Health Survey (ENDES) 2016–2022.* Manuscript in preparation.
+> Insurance (SIS) affiliation and use of maternal and perinatal health services in Peru: a
+> propensity score-weighted analysis of the Demographic and Family Health Survey, 2016–2022.*
 
 The study estimates the effect of affiliation to Peru's Comprehensive Health Insurance
-(*Seguro Integral de Salud*, SIS) — compared with having no health insurance — on antenatal care
-(at least 1, 4 and 6 visits; number of visits), childbirth care (skilled attendance, facility
-delivery) and postnatal care (within 2, 7 and 30 days) among women whose last child was 12 months
-old or younger. It uses inverse probability of treatment weighting (IPTW) targeting the average
-treatment effect on the treated (ATT), combined with the ENDES complex survey design, and reports
-marginal risks, risk ratios and risk differences for 2016–2019 and 2020–2022.
+(*Seguro Integral de Salud*, SIS), compared with having no health insurance, on antenatal,
+childbirth and postnatal care among women whose last child was 12 months old or younger. It uses
+inverse probability of treatment weighting within the complex survey design of the Demographic
+and Family Health Survey (ENDES), for the periods 2016–2019 and 2020–2022.
 
 **The journal version of the manuscript is not available yet because the manuscript is being
 prepared for submission. A link to the preprint will be added here when it is posted.**
@@ -27,58 +25,34 @@ git clone https://github.com/psotob91/sis-maternal-health-services-peru
 ```
 
 In either case, you can then use the `dhs_peru_impct_insur_maternal.Rproj` file to open an
-RStudio session in the directory you have just downloaded. After placing the ENDES microdata as
-described under [Data](#data), you may render the Quarto files in the order given under
-[Order of execution](#order-of-execution), or run them chunk by chunk.
+RStudio session in the directory you have just downloaded. After downloading the data (see
+below), render the Quarto files in this order, or run them line by line:
 
-## Status
+1. `0_Import_Data.qmd`: data cleaning and construction of the analysis datasets.
+2. `1_analisis.qmd`: descriptive tables.
+3. `2_analisis_inf_causal_periodo2016_2019.qmd` and `2_analisis_inf_causal_periodo2020_2022.qmd`:
+   main analysis by period, as reported in the manuscript.
+4. `2_analisis_inf_causal.qmd` (all years combined) and `2_analisis_inf_causal_sensibilidad.qmd`
+   (sensitivity analysis).
 
-The scripts in this repository are published **exactly as they were run for the 2024 version of
-the manuscript, without modification** (see `CHECKSUMS.sha256`; verify with
-`sha256sum -c CHECKSUMS.sha256`). A full computational replication and code review are in
-progress; corrections, if any, will be released as new tagged versions of this repository rather
-than by editing the files in place.
+The functions in `Source/` read each ENDES module and are called from `0_Import_Data.qmd`.
+Tables and figures are saved in `Tables/` and `Figures/`. The script `R/extract_results.R` copies
+the values of the output tables to CSV files in `results/`, which are used to write the manuscript.
 
-## Repository contents
-
-| Path | Content |
-|---|---|
-| `Source/process_data_*.R` | One function per ENDES module (REC0111, REC21, REC41, REC42, RE516171, RECH0, RECH1, RECH4, REC91): reads the `.SAV` file of a given year, selects variables and writes a tidy `.rds`. `process_data_rec91.R` is not called by the pipeline. |
-| `0_Import_Data.qmd` | Runs the module functions for 2016–2022, merges the modules, builds exposure, outcomes, covariates and pooled survey weights; writes `Data/Tidy/datos_final*.rds` (pooled, 2016–2019, 2020–2022). |
-| `1_analisis.qmd` | Descriptive analysis: SIS coverage by year, Table 1 and crude outcomes, pooled and by period (`Tables/Tabla1*.docx`, `Tables/Tabla_outcomes_crudos*.docx`). |
-| `2_analisis_inf_causal.qmd` | Main analysis, pooled 2016–2022: propensity score (WeightIt, logistic model, ATT, stabilised), common support and covariate balance (cobalt), survey-weighted outcome models (survey) and marginal effects (marginaleffects). Writes `Tables/Tabla_Efectos.docx` and `Figures/*.png`. |
-| `2_analisis_inf_causal_periodo2016_2019.qmd`, `2_analisis_inf_causal_periodo2020_2022.qmd` | Same analysis by period (reported in the manuscript). They differ from the pooled script only in the input file and output names. |
-| `2_analisis_inf_causal_sensibilidad.qmd` | Sensitivity analysis: doubly robust estimation (IPTW plus outcome regression), wealth quintiles instead of splines. Writes `Tables/Tabla_Efectos_Sensitivity_Doble_Robusto.docx`. |
-| `Tables/`, `Figures/` | Output tables and figures produced by the scripts above. `Tables/Tablas_Editadas.docx` is a manually edited (translated) compilation of the output tables, not produced by code. `Figures/plot_cobertura.png` and `Figures/plot_outcomes.png` were saved interactively. |
-| `Codebook_Pool_DHS_Peru.xlsx` | Variable codebook used to build the pooled dataset. |
-| `R/extract_results.R`, `results/` | Added in 2026: transcribes the cells of `Tables/*.docx` to CSV so the Quarto manuscript reads numbers programmatically. It does not re-run any analysis. |
-
-### Order of execution
-
-```
-Source/*.R  ->  0_Import_Data.qmd  ->  1_analisis.qmd  ->  2_analisis_inf_causal*.qmd
-```
-
-Paths are built with `here::here()` relative to the project root
-(`dhs_peru_impct_insur_maternal.Rproj`). The original run was on Windows; some file names are
-referenced with different letter case than on disk, which matters on case-sensitive file systems.
+The code is shared as it was used for the analyses reported in the manuscript. Corrections or
+updates, if any, will be released as new versions of this repository.
 
 ## Data
 
-The analysis uses the public microdata of the *Encuesta Demográfica y de Salud Familiar* (ENDES)
-2016–2022, published by the Instituto Nacional de Estadística e Informática (INEI) of Peru at
-<https://proyectos.inei.gob.pe/microdatos/>. Microdata are **not** redistributed here. To run
-the code, download the ENDES modules listed above for each year and place the `.SAV` files in
-`Data/Raw/<year>/`.
+The study uses the public microdata of the ENDES 2016–2022, available from the Instituto Nacional
+de Estadística e Informática (INEI) of Peru at <https://proyectos.inei.gob.pe/microdatos/>. The
+data are not included in this repository. Download the modules REC0111, REC21, REC41, REC42,
+RE516171, RECH0, RECH1 and RECH4 for each year and place the `.SAV` files in `Data/Raw/<year>/`.
 
 ## Software
 
-R 4.3.2 (Windows 10 x64) with Quarto. Packages (loaded through `pacman::p_load`): tidyverse,
-here, rio, janitor, labelled, furrr, survey, srvyr, WeightIt, cobalt, rms, splines,
-marginaleffects, sandwich, gt, gtsummary, flextable, summarytools, Hmisc, tictoc. Versions
-recorded in the 2024 rendered reports include WeightIt 0.14.2, cobalt 4.5.2, marginaleffects
-0.16.0, gtsummary 1.7.2 and dplyr 1.1.3. A locked environment will accompany the replication
-release.
+R 4.3.2 with Quarto. Main packages: survey, WeightIt, cobalt, marginaleffects, tidyverse,
+gtsummary and flextable.
 
 ## Contributions
 
@@ -88,4 +62,5 @@ release.
 
 ## Licence
 
-Code: MIT. Tables and figures: CC BY 4.0. ENDES microdata: terms of use of INEI.
+MIT. Tables and figures are licensed under CC BY 4.0. ENDES data are subject to the terms of use
+of INEI.
