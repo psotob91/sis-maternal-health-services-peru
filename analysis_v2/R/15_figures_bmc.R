@@ -22,6 +22,9 @@ theme_bmc <- function(base = 7) {
 }
 save_fig <- function(p, name, h) {
   ggsave(file.path(OUT, paste0(name, ".pdf")), p, width = 170, height = h, units = "mm", device = cairo_pdf)
+  # TIFF for the BMC submission portal (accepts .jpeg, .tiff or .eps): 600 dpi, LZW (lossless)
+  ggsave(file.path(OUT, paste0(name, ".tif")), p, width = 170, height = h, units = "mm", dpi = 600,
+         device = ragg::agg_tiff, compression = "lzw", bg = "white")
   ggsave(file.path(OUT, paste0(name, ".png")), p, width = 170, height = h, units = "mm", dpi = 300,
          device = ragg::agg_png, bg = "white")
 }

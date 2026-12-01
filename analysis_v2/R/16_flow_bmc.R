@@ -111,6 +111,9 @@ p <- ggplot() +
 
 h_mm <- HEIGHT - (y_sub - H_SUB / 2 - 2)
 ggsave(file.path(OUT, "fig1_flow_m2.pdf"), p, width = W, height = h_mm, units = "mm", device = cairo_pdf)
+# TIFF for the BMC submission portal (accepts .jpeg, .tiff or .eps): 600 dpi, LZW (lossless)
+ggsave(file.path(OUT, "fig1_flow_m2.tif"), p, width = W, height = h_mm, units = "mm", dpi = 600,
+       device = ragg::agg_tiff, compression = "lzw", bg = "white")
 ggsave(file.path(OUT, "fig1_flow_m2.png"), p, width = W, height = h_mm, units = "mm", dpi = 300,
        device = ragg::agg_png, bg = "white")
 message("Fig. 1 written: ", W, " x ", round(h_mm), " mm")
