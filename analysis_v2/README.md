@@ -42,6 +42,7 @@ Run from the repository root, in this order (total about 3 hours on a laptop):
 | `R/13_manuscript_outputs_m2.R` | Manuscript tables, figures and numbers for M2 | `manuscript/*_m2.*` |
 | `R/15a_figure_data_m2.R` | Aggregated curves (propensity score densities, ECDFs) used by the figures | `manuscript/figdata_*_m2.csv` |
 | `R/15_figures_bmc.R` | Final figures formatted for BMC (forest table of effects, robustness by estimator, balance, PS, ECDF), PDF and PNG | `manuscript/fig2_*`, `fig3_*`, `figS_*_m2.*` |
+| `R/16_flow_bmc.R` | STROBE flow diagram (Fig. 1) formatted for BMC, PDF and PNG | `manuscript/fig1_flow_m2.*` |
 
 Helper files: `R/00_setup.R` (paths, seed, reading functions), `R/mest_functions.R` (estimating
 equations, influence functions, Rubin's rules, E-values), `R/m1_data.R` (analysis sample and design frame).
