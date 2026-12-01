@@ -40,6 +40,8 @@ Run from the repository root, in this order (total about 3 hours on a laptop):
 | `R/11_m2_design.R` | Design stage of the main analysis M2 (adds ENDES natural region to the propensity score): balance only, no outcomes | `m2_design_balance.csv`, `m2_design_summary.csv` |
 | `R/12_m2_estimate.R` | Main analysis M2 with M-estimation, 5 imputations, all sensitivity analyses | `m2_mest.csv`, `m2_rules.csv`, `m2_validation.csv` |
 | `R/13_manuscript_outputs_m2.R` | Manuscript tables, figures and numbers for M2 | `manuscript/*_m2.*` |
+| `R/15a_figure_data_m2.R` | Aggregated curves (propensity score densities, ECDFs) used by the figures | `manuscript/figdata_*_m2.csv` |
+| `R/15_figures_bmc.R` | Final figures formatted for BMC (forest table of effects, robustness by estimator, balance, PS, ECDF), PDF and PNG | `manuscript/fig2_*`, `fig3_*`, `figS_*_m2.*` |
 
 Helper files: `R/00_setup.R` (paths, seed, reading functions), `R/mest_functions.R` (estimating
 equations, influence functions, Rubin's rules, E-values), `R/m1_data.R` (analysis sample and design frame).
