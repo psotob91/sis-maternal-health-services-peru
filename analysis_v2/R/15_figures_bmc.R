@@ -40,6 +40,17 @@ OUTS <- tribble(~outcome, ~label, ~domain,
   mutate(label = str_replace(label, ">=", "≥"))
 PER <- c("2016-2019" = "2016–2019", "2020-2022" = "2020–2022")
 eff <- read_csv(file.path(OUT, "effects_m2_mest.csv"), show_col_types = FALSE)
+# Full-precision values (m2_mest.csv, proportions) replace the 2-decimal ones of effects_m2_mest.csv,
+# so that the figure is rounded only once and matches the manuscript text and Table S2.
+fullp <- read_csv(file.path(RES_DIR, "m2_mest.csv"), show_col_types = FALSE) %>%
+  filter(analysis == "M2 (principal)", construct == "Mantenido") %>%
+  mutate(k = if_else(outcome == "anc_num", 1, 100)) %>%
+  transmute(period, outcome, mu0_f = mu0 * k, mu1_f = mu1 * k, rd_f = rd * k, rd_lo_f = rd_lo * k, rd_hi_f = rd_hi * k)
+stopifnot(nrow(fullp) == 20)
+eff <- eff %>% left_join(fullp, by = c("period", "outcome")) %>%
+  mutate(mu0 = mu0_f, mu1 = mu1_f, rd = rd_f, rd_lo = rd_lo_f, rd_hi = rd_hi_f) %>%
+  select(-ends_with("_f"))
+stopifnot(!anyNA(eff$rd))
 rules <- read_csv(file.path(RES_DIR, "m2_rules.csv"), show_col_types = FALSE)
 eff <- eff %>% left_join(rules %>% select(period, outcome, rule), by = c("period", "outcome")) %>%
   mutate(robust = rule != "R2",
