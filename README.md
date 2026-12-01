@@ -5,7 +5,7 @@ This repository contains the R code used in the study:
 > Soto-Becerra P, Urrunaga-Pastor D, Castillo A, Espinola-Sánchez M, Segundo Paredes J,
 > Vera-Loyola E, Jumpa Santamaría M, Maguiña JL, Ugarte Ubilluz O. *Comprehensive Health
 > Insurance (SIS) affiliation and use of maternal and perinatal health services in Peru: a
-> propensity score-weighted analysis of the Demographic and Family Health Survey, 2016–2022.*
+> propensity score-weighted analysis of cross-sectional national survey data, 2016–2022.*
 
 The study estimates the effect of affiliation to Peru's Comprehensive Health Insurance
 (*Seguro Integral de Salud*, SIS), compared with having no health insurance, on antenatal,
