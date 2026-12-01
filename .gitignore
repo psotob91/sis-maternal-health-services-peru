@@ -1,11 +1,17 @@
 # private: originals vault and unpublished manuscript (separate private repo)
-boveda/
-manuscript/
+/boveda/
+/manuscript/
 # 2024 manuscript files kept locally (copies in boveda/manuscrito)
 /20240325_*.docx
 
 # survey microdata and derived individual-level files are never versioned
 Data/
+analysis_v2/data/
+analysis_v2/paths.local.yaml
+analysis_v2/renv/
+analysis_v2/*.log
+# local working copy of the 2024 scripts used for the v1 replication (own Data/Raw junction, Rlib)
+replication_v1/
 *.sav
 *.SAV
 *.dta

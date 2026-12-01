@@ -1,0 +1,309 @@
+period,group,variable,level,n_unweighted,weighted_pct_or_mean,weighted_sd
+2016-2019,SIS only,N,,10994,79.59215454985433,NA
+2016-2019,SIS only,Age group (years),15-19,1513,13.686451985697799,NA
+2016-2019,SIS only,Age group (years),20-24,2921,27.1687161360625,NA
+2016-2019,SIS only,Age group (years),25-29,2494,22.293007551601043,NA
+2016-2019,SIS only,Age group (years),30-34,2079,19.16743956786241,NA
+2016-2019,SIS only,Age group (years),35-39,1355,12.041092406442585,NA
+2016-2019,SIS only,Age group (years),40-44,574,5.0335013468563545,NA
+2016-2019,SIS only,Age group (years),45-49,58,0.6097910054773054,NA
+2016-2019,SIS only,Region,Amazonas,544,2.291233414227326,NA
+2016-2019,SIS only,Region,Ancash,414,4.110999959155908,NA
+2016-2019,SIS only,Region,Apurimac,498,2.2687653913935244,NA
+2016-2019,SIS only,Region,Arequipa,227,2.4443209507072416,NA
+2016-2019,SIS only,Region,Ayacucho,558,2.8264083793351467,NA
+2016-2019,SIS only,Region,Cajamarca,497,7.29011249224942,NA
+2016-2019,SIS only,Region,Callao,294,2.483166333044064,NA
+2016-2019,SIS only,Region,Cusco,384,4.616620692508493,NA
+2016-2019,SIS only,Region,Huancavelica,438,1.784632545866381,NA
+2016-2019,SIS only,Region,Huanuco,562,3.6548629683400335,NA
+2016-2019,SIS only,Region,Ica,260,1.9533656983030274,NA
+2016-2019,SIS only,Region,Junin,367,4.246974743772079,NA
+2016-2019,SIS only,Region,La Libertad,370,6.368699843057672,NA
+2016-2019,SIS only,Region,Lambayeque,442,4.628915218123488,NA
+2016-2019,SIS only,Region,Lima,953,20.20878400837542,NA
+2016-2019,SIS only,Region,Loreto,591,6.907732259455154,NA
+2016-2019,SIS only,Region,Madre De Dios,410,0.6113268396118565,NA
+2016-2019,SIS only,Region,Moquegua,256,0.39338935397091424,NA
+2016-2019,SIS only,Region,Pasco,313,0.8038016620360535,NA
+2016-2019,SIS only,Region,Piura,434,7.484404800764308,NA
+2016-2019,SIS only,Region,Puno,313,3.6126246285059045,NA
+2016-2019,SIS only,Region,San Martin,516,4.199776864539383,NA
+2016-2019,SIS only,Region,Tacna,279,0.7761319613845249,NA
+2016-2019,SIS only,Region,Tumbes,478,1.0619451598343035,NA
+2016-2019,SIS only,Region,Ucayali,596,2.9710038314383733,NA
+2016-2019,SIS only,Natural region (ENDES),Metropolitan Lima,864,19.38747579244298,NA
+2016-2019,SIS only,Natural region (ENDES),Rest of coast,2793,24.174917566307233,NA
+2016-2019,SIS only,Natural region (ENDES),Highlands,4083,33.59058078294292,NA
+2016-2019,SIS only,Natural region (ENDES),Amazon (selva),3254,22.84702585830687,NA
+2016-2019,SIS only,Area of residence,Rural,4470,39.07410660871115,NA
+2016-2019,SIS only,Area of residence,Urban,6524,60.925893391288845,NA
+2016-2019,SIS only,Education,No education,205,1.8037913930434097,NA
+2016-2019,SIS only,Education,Primary,2746,25.171453620720342,NA
+2016-2019,SIS only,Education,Secondary,6008,54.53819089037421,NA
+2016-2019,SIS only,Education,Higher,2035,18.486564095862043,NA
+2016-2019,SIS only,Employment (last 12 months),Working,5654,50.54772142462024,NA
+2016-2019,SIS only,Employment (last 12 months),Not working,5340,49.45227857537976,NA
+2016-2019,SIS only,Employment (last 12 months),Not asked (reduced questionnaire),0,0,NA
+2016-2019,SIS only,Mother tongue,Spanish,9449,89.23949710304309,NA
+2016-2019,SIS only,Mother tongue,Quechua,1216,8.36204288337586,NA
+2016-2019,SIS only,Mother tongue,Aymara or other native language,329,2.39846001358104,NA
+2016-2019,SIS only,Mother tongue,Not asked (reduced questionnaire),0,0,NA
+2016-2019,SIS only,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),4328,36.23070851236294,NA
+2016-2019,SIS only,"Wealth quintile (INEI, survey-specific)",Q2,3503,30.480357847368925,NA
+2016-2019,SIS only,"Wealth quintile (INEI, survey-specific)",Q3,1918,18.81331201870945,NA
+2016-2019,SIS only,"Wealth quintile (INEI, survey-specific)",Q4,943,10.439293851589616,NA
+2016-2019,SIS only,"Wealth quintile (INEI, survey-specific)",Q5 (richest),302,4.03632776996908,NA
+2016-2019,SIS only,Marital status,Currently in union,9377,84.94818341819082,NA
+2016-2019,SIS only,Marital status,Formerly in union,849,7.837268609067241,NA
+2016-2019,SIS only,Marital status,Never in union,768,7.214547972741947,NA
+2016-2019,SIS only,Parity (birth order),1,3436,31.930462725511273,NA
+2016-2019,SIS only,Parity (birth order),2-3,5162,47.22838950357655,NA
+2016-2019,SIS only,Parity (birth order),4+,2396,20.84114777091218,NA
+2016-2019,SIS only,Survey year,2016,2703,29.790874764507926,NA
+2016-2019,SIS only,Survey year,2017,2935,28.326791595541195,NA
+2016-2019,SIS only,Survey year,2018,2723,21.075332513022794,NA
+2016-2019,SIS only,Survey year,2019,2633,20.807001126928082,NA
+2016-2019,SIS only,Survey year,2020,0,0,NA
+2016-2019,SIS only,Survey year,2021,0,0,NA
+2016-2019,SIS only,Survey year,2022,0,0,NA
+2016-2019,SIS only,Child sex,Female,5308,48.010768353974335,NA
+2016-2019,SIS only,Child sex,Male,5686,51.989231646025665,NA
+2016-2019,SIS only,Type of birth,Multiple,104,1.0996412034337684,NA
+2016-2019,SIS only,Type of birth,Singleton,10890,98.90035879656624,NA
+2016-2019,SIS only,Child vital status at interview,Alive,10885,98.08732047601086,NA
+2016-2019,SIS only,Child vital status at interview,Deceased,109,1.9126795239891388,NA
+2016-2019,SIS only,Maternal age (years),mean (SD),10994,27.320381023419163,7.004865393162078
+2016-2019,SIS only,"Wealth index, within-year weighted percentile",mean (SD),10994,30.318005988959257,23.604722741563442
+2016-2019,SIS only,Child age (months),mean (SD),10994,6.552573949132334,3.539293065466526
+2016-2019,Uninsured,N,,2419,20.407845450145665,NA
+2016-2019,Uninsured,Age group (years),15-19,251,10.46154402396732,NA
+2016-2019,Uninsured,Age group (years),20-24,625,25.05282606756302,NA
+2016-2019,Uninsured,Age group (years),25-29,602,25.776967881206726,NA
+2016-2019,Uninsured,Age group (years),30-34,494,20.614842159501887,NA
+2016-2019,Uninsured,Age group (years),35-39,326,12.78866370479907,NA
+2016-2019,Uninsured,Age group (years),40-44,111,4.878290251641834,NA
+2016-2019,Uninsured,Age group (years),45-49,10,0.42686591132013457,NA
+2016-2019,Uninsured,Region,Amazonas,62,1.0100440095408871,NA
+2016-2019,Uninsured,Region,Ancash,75,2.7772923837266212,NA
+2016-2019,Uninsured,Region,Apurimac,33,0.5400993292220199,NA
+2016-2019,Uninsured,Region,Arequipa,131,5.325552234531655,NA
+2016-2019,Uninsured,Region,Ayacucho,37,0.6341206558757283,NA
+2016-2019,Uninsured,Region,Cajamarca,43,2.429133132816211,NA
+2016-2019,Uninsured,Region,Callao,106,3.5277725497777084,NA
+2016-2019,Uninsured,Region,Cusco,71,2.9444809404949916,NA
+2016-2019,Uninsured,Region,Huancavelica,20,0.27402933707333266,NA
+2016-2019,Uninsured,Region,Huanuco,67,1.7483400088220833,NA
+2016-2019,Uninsured,Region,Ica,171,5.0004857446438535,NA
+2016-2019,Uninsured,Region,Junin,114,4.794867332574953,NA
+2016-2019,Uninsured,Region,La Libertad,109,7.625579240752968,NA
+2016-2019,Uninsured,Region,Lambayeque,67,2.410486641819549,NA
+2016-2019,Uninsured,Region,Lima,383,37.20453051532414,NA
+2016-2019,Uninsured,Region,Loreto,102,4.970550201332326,NA
+2016-2019,Uninsured,Region,Madre De Dios,123,0.6719191437811566,NA
+2016-2019,Uninsured,Region,Moquegua,87,0.5195932630138564,NA
+2016-2019,Uninsured,Region,Pasco,68,0.6946201501801881,NA
+2016-2019,Uninsured,Region,Piura,96,6.281819649430264,NA
+2016-2019,Uninsured,Region,Puno,58,2.5265797757467396,NA
+2016-2019,Uninsured,Region,San Martin,63,1.6090310047125962,NA
+2016-2019,Uninsured,Region,Tacna,133,1.4551522522360059,NA
+2016-2019,Uninsured,Region,Tumbes,70,0.6020861036243146,NA
+2016-2019,Uninsured,Region,Ucayali,130,2.4218343989458426,NA
+2016-2019,Uninsured,Natural region (ENDES),Metropolitan Lima,406,37.922074343114474,NA
+2016-2019,Uninsured,Natural region (ENDES),Rest of coast,860,28.012241714855943,NA
+2016-2019,Uninsured,Natural region (ENDES),Highlands,557,19.71905306654381,NA
+2016-2019,Uninsured,Natural region (ENDES),Amazon (selva),596,14.346630875485758,NA
+2016-2019,Uninsured,Area of residence,Rural,483,17.888732563265037,NA
+2016-2019,Uninsured,Area of residence,Urban,1936,82.11126743673495,NA
+2016-2019,Uninsured,Education,No education,27,1.1273691674602984,NA
+2016-2019,Uninsured,Education,Primary,312,12.251574356954498,NA
+2016-2019,Uninsured,Education,Secondary,1096,45.67093792067528,NA
+2016-2019,Uninsured,Education,Higher,984,40.95011855490992,NA
+2016-2019,Uninsured,Employment (last 12 months),Working,1292,53.251441085826045,NA
+2016-2019,Uninsured,Employment (last 12 months),Not working,1127,46.74855891417395,NA
+2016-2019,Uninsured,Employment (last 12 months),Not asked (reduced questionnaire),0,0,NA
+2016-2019,Uninsured,Mother tongue,Spanish,2295,96.03903277391785,NA
+2016-2019,Uninsured,Mother tongue,Quechua,48,1.642847806012103,NA
+2016-2019,Uninsured,Mother tongue,Aymara or other native language,76,2.3181194200700266,NA
+2016-2019,Uninsured,Mother tongue,Not asked (reduced questionnaire),0,0,NA
+2016-2019,Uninsured,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),406,14.472104265748232,NA
+2016-2019,Uninsured,"Wealth quintile (INEI, survey-specific)",Q2,565,19.979609878048123,NA
+2016-2019,Uninsured,"Wealth quintile (INEI, survey-specific)",Q3,625,24.86633560877114,NA
+2016-2019,Uninsured,"Wealth quintile (INEI, survey-specific)",Q4,493,22.431612893160377,NA
+2016-2019,Uninsured,"Wealth quintile (INEI, survey-specific)",Q5 (richest),330,18.250337354272116,NA
+2016-2019,Uninsured,Marital status,Currently in union,2008,83.6205224828671,NA
+2016-2019,Uninsured,Marital status,Formerly in union,214,8.184251916021013,NA
+2016-2019,Uninsured,Marital status,Never in union,197,8.19522560111188,NA
+2016-2019,Uninsured,Parity (birth order),1,1005,43.68414435534981,NA
+2016-2019,Uninsured,Parity (birth order),2-3,1080,44.03039259853016,NA
+2016-2019,Uninsured,Parity (birth order),4+,334,12.285463046120022,NA
+2016-2019,Uninsured,Survey year,2016,441,21.55776059547589,NA
+2016-2019,Uninsured,Survey year,2017,598,27.364389611388106,NA
+2016-2019,Uninsured,Survey year,2018,691,25.945182831962494,NA
+2016-2019,Uninsured,Survey year,2019,689,25.1326669611735,NA
+2016-2019,Uninsured,Survey year,2020,0,0,NA
+2016-2019,Uninsured,Survey year,2021,0,0,NA
+2016-2019,Uninsured,Survey year,2022,0,0,NA
+2016-2019,Uninsured,Child sex,Female,1149,47.00790660197086,NA
+2016-2019,Uninsured,Child sex,Male,1270,52.99209339802913,NA
+2016-2019,Uninsured,Type of birth,Multiple,16,0.62174773054733945,NA
+2016-2019,Uninsured,Type of birth,Singleton,2403,99.37825226945266,NA
+2016-2019,Uninsured,Child vital status at interview,Alive,2407,98.8843486678938,NA
+2016-2019,Uninsured,Child vital status at interview,Deceased,12,1.1156513321062016,NA
+2016-2019,Uninsured,Maternal age (years),mean (SD),2419,27.77484494361665,6.650361130286351
+2016-2019,Uninsured,"Wealth index, within-year weighted percentile",mean (SD),2419,50.37211784995377,27.51004764493494
+2016-2019,Uninsured,Child age (months),mean (SD),2419,7.0328953377323495,3.3344752446752906
+2020-2022,SIS only,N,,8748,86.11006526867234,NA
+2020-2022,SIS only,Age group (years),15-19,1004,11.436215725549335,NA
+2020-2022,SIS only,Age group (years),20-24,1991,23.267344946623144,NA
+2020-2022,SIS only,Age group (years),25-29,2106,24.14148298152125,NA
+2020-2022,SIS only,Age group (years),30-34,1866,21.131120049163304,NA
+2020-2022,SIS only,Age group (years),35-39,1258,14.22900940106907,NA
+2020-2022,SIS only,Age group (years),40-44,477,5.308411477004083,NA
+2020-2022,SIS only,Age group (years),45-49,46,0.4864154190698194,NA
+2020-2022,SIS only,Region,Amazonas,403,1.9315351170818462,NA
+2020-2022,SIS only,Region,Ancash,305,3.8631261475898495,NA
+2020-2022,SIS only,Region,Apurimac,358,1.7334251797198739,NA
+2020-2022,SIS only,Region,Arequipa,198,2.930597136610465,NA
+2020-2022,SIS only,Region,Ayacucho,398,2.251480672262823,NA
+2020-2022,SIS only,Region,Cajamarca,371,6.138235052425795,NA
+2020-2022,SIS only,Region,Callao,276,2.835273977722109,NA
+2020-2022,SIS only,Region,Cusco,283,3.9577508950995837,NA
+2020-2022,SIS only,Region,Huancavelica,364,1.6495345337339644,NA
+2020-2022,SIS only,Region,Huanuco,429,3.4709727150890863,NA
+2020-2022,SIS only,Region,Ica,225,2.1927327407502823,NA
+2020-2022,SIS only,Region,Junin,297,4.460896504960093,NA
+2020-2022,SIS only,Region,La Libertad,302,6.440096110779774,NA
+2020-2022,SIS only,Region,Lambayeque,325,4.745908760371862,NA
+2020-2022,SIS only,Region,Lima,875,22.900596018451854,NA
+2020-2022,SIS only,Region,Loreto,490,6.570869116067692,NA
+2020-2022,SIS only,Region,Madre De Dios,302,0.585537816015674,NA
+2020-2022,SIS only,Region,Moquegua,214,0.3823057393393225,NA
+2020-2022,SIS only,Region,Pasco,294,0.954081602466492,NA
+2020-2022,SIS only,Region,Piura,361,8.102048470422643,NA
+2020-2022,SIS only,Region,Puno,242,3.2579695286434647,NA
+2020-2022,SIS only,Region,San Martin,396,3.9044550609868818,NA
+2020-2022,SIS only,Region,Tacna,242,0.8205578079899333,NA
+2020-2022,SIS only,Region,Tumbes,353,1.005781697370979,NA
+2020-2022,SIS only,Region,Ucayali,445,2.9142315980476607,NA
+2020-2022,SIS only,Natural region (ENDES),Metropolitan Lima,829,22.525902720915592,NA
+2020-2022,SIS only,Natural region (ENDES),Rest of coast,2247,25.462083420793444,NA
+2020-2022,SIS only,Natural region (ENDES),Highlands,3112,30.085325525592843,NA
+2020-2022,SIS only,Natural region (ENDES),Amazon (selva),2560,21.926688332698124,NA
+2020-2022,SIS only,Area of residence,Rural,3482,33.66639639117688,NA
+2020-2022,SIS only,Area of residence,Urban,5266,66.33360360882313,NA
+2020-2022,SIS only,Education,No education,106,1.1675567011092864,NA
+2020-2022,SIS only,Education,Primary,1802,19.849341167719967,NA
+2020-2022,SIS only,Education,Secondary,4918,55.434530117505894,NA
+2020-2022,SIS only,Education,Higher,1922,23.548572013664852,NA
+2020-2022,SIS only,Employment (last 12 months),Working,3732,41.91323841335094,NA
+2020-2022,SIS only,Employment (last 12 months),Not working,4107,46.46773854370278,NA
+2020-2022,SIS only,Employment (last 12 months),Not asked (reduced questionnaire),909,11.619023042946285,NA
+2020-2022,SIS only,Mother tongue,Spanish,6815,80.44025989448693,NA
+2020-2022,SIS only,Mother tongue,Quechua,775,6.050529751058442,NA
+2020-2022,SIS only,Mother tongue,Aymara or other native language,249,1.8901873115083518,NA
+2020-2022,SIS only,Mother tongue,Not asked (reduced questionnaire),909,11.619023042946285,NA
+2020-2022,SIS only,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),3480,34.324573134205814,NA
+2020-2022,SIS only,"Wealth quintile (INEI, survey-specific)",Q2,2584,27.439354506481738,NA
+2020-2022,SIS only,"Wealth quintile (INEI, survey-specific)",Q3,1550,19.73112007578783,NA
+2020-2022,SIS only,"Wealth quintile (INEI, survey-specific)",Q4,814,12.958398639326791,NA
+2020-2022,SIS only,"Wealth quintile (INEI, survey-specific)",Q5 (richest),320,5.5465536441978385,NA
+2020-2022,SIS only,Marital status,Currently in union,7378,84.01756136118124,NA
+2020-2022,SIS only,Marital status,Formerly in union,823,9.477738961539423,NA
+2020-2022,SIS only,Marital status,Never in union,547,6.50469967727934,NA
+2020-2022,SIS only,Parity (birth order),1,2523,29.846782463324356,NA
+2020-2022,SIS only,Parity (birth order),2-3,4446,51.35718976022925,NA
+2020-2022,SIS only,Parity (birth order),4+,1779,18.7960277764464,NA
+2020-2022,SIS only,Survey year,2016,0,0,NA
+2020-2022,SIS only,Survey year,2017,0,0,NA
+2020-2022,SIS only,Survey year,2018,0,0,NA
+2020-2022,SIS only,Survey year,2019,0,0,NA
+2020-2022,SIS only,Survey year,2020,2078,27.867593415313056,NA
+2020-2022,SIS only,Survey year,2021,3252,34.95192317662387,NA
+2020-2022,SIS only,Survey year,2022,3418,37.18048340806308,NA
+2020-2022,SIS only,Child sex,Female,4346,49.57240110401647,NA
+2020-2022,SIS only,Child sex,Male,4402,50.427598895983536,NA
+2020-2022,SIS only,Type of birth,Multiple,78,0.8686550364833258,NA
+2020-2022,SIS only,Type of birth,Singleton,8670,99.13134496351668,NA
+2020-2022,SIS only,Child vital status at interview,Alive,8686,98.22906064708332,NA
+2020-2022,SIS only,Child vital status at interview,Deceased,62,1.7709393529166984,NA
+2020-2022,SIS only,Maternal age (years),mean (SD),8748,28.078322814275335,6.918534802160056
+2020-2022,SIS only,"Wealth index, within-year weighted percentile",mean (SD),8748,34.29720730934626,25.272687039036764
+2020-2022,SIS only,Child age (months),mean (SD),8748,6.639374123220049,3.4466322424141524
+2020-2022,Uninsured,N,,1107,13.88993473132766,NA
+2020-2022,Uninsured,Age group (years),15-19,101,8.945988298477872,NA
+2020-2022,Uninsured,Age group (years),20-24,226,20.709928781999224,NA
+2020-2022,Uninsured,Age group (years),25-29,300,27.280153231354227,NA
+2020-2022,Uninsured,Age group (years),30-34,252,22.184916221347997,NA
+2020-2022,Uninsured,Age group (years),35-39,160,15.377577085959171,NA
+2020-2022,Uninsured,Age group (years),40-44,66,5.448075500335131,NA
+2020-2022,Uninsured,Age group (years),45-49,2,0.05336088052637786,NA
+2020-2022,Uninsured,Region,Amazonas,17,0.5188753957431863,NA
+2020-2022,Uninsured,Region,Ancash,27,2.362604018982539,NA
+2020-2022,Uninsured,Region,Apurimac,11,0.3220016193236636,NA
+2020-2022,Uninsured,Region,Arequipa,73,7.081708142103275,NA
+2020-2022,Uninsured,Region,Ayacucho,18,0.6501423066937246,NA
+2020-2022,Uninsured,Region,Cajamarca,16,2.102134063981672,NA
+2020-2022,Uninsured,Region,Callao,69,4.6291266802616,NA
+2020-2022,Uninsured,Region,Cusco,22,2.355931578073653,NA
+2020-2022,Uninsured,Region,Huancavelica,5,0.12915609923924212,NA
+2020-2022,Uninsured,Region,Huanuco,25,1.4457574633785304,NA
+2020-2022,Uninsured,Region,Ica,73,4.66034131915825,NA
+2020-2022,Uninsured,Region,Junin,31,3.1467132862931733,NA
+2020-2022,Uninsured,Region,La Libertad,51,7.632330814701302,NA
+2020-2022,Uninsured,Region,Lambayeque,32,3.4163691855796072,NA
+2020-2022,Uninsured,Region,Lima,204,38.407178110097384,NA
+2020-2022,Uninsured,Region,Loreto,58,4.950430431563577,NA
+2020-2022,Uninsured,Region,Madre De Dios,45,0.4963561013271557,NA
+2020-2022,Uninsured,Region,Moquegua,35,0.4328316724232787,NA
+2020-2022,Uninsured,Region,Pasco,41,0.7822500942795467,NA
+2020-2022,Uninsured,Region,Piura,43,6.121276655309868,NA
+2020-2022,Uninsured,Region,Puno,39,3.3080891932505017,NA
+2020-2022,Uninsured,Region,San Martin,16,0.8762485518672358,NA
+2020-2022,Uninsured,Region,Tacna,57,1.318037178568893,NA
+2020-2022,Uninsured,Region,Tumbes,44,0.7377824533730386,NA
+2020-2022,Uninsured,Region,Ucayali,55,2.1163275844261036,NA
+2020-2022,Uninsured,Natural region (ENDES),Metropolitan Lima,221,39.24031500056178,NA
+2020-2022,Uninsured,Natural region (ENDES),Rest of coast,416,31.183492523266136,NA
+2020-2022,Uninsured,Natural region (ENDES),Highlands,236,17.49936757063063,NA
+2020-2022,Uninsured,Natural region (ENDES),Amazon (selva),234,12.076824905541454,NA
+2020-2022,Uninsured,Area of residence,Rural,215,14.638508308916338,NA
+2020-2022,Uninsured,Area of residence,Urban,892,85.36149169108367,NA
+2020-2022,Uninsured,Education,No education,16,1.121745623935949,NA
+2020-2022,Uninsured,Education,Primary,118,8.815978481753202,NA
+2020-2022,Uninsured,Education,Secondary,497,45.78197867321688,NA
+2020-2022,Uninsured,Education,Higher,476,44.280297221093974,NA
+2020-2022,Uninsured,Employment (last 12 months),Working,521,48.21375197277445,NA
+2020-2022,Uninsured,Employment (last 12 months),Not working,460,40.26648952544586,NA
+2020-2022,Uninsured,Employment (last 12 months),Not asked (reduced questionnaire),126,11.519758501779679,NA
+2020-2022,Uninsured,Mother tongue,Spanish,919,84.6890229606304,NA
+2020-2022,Uninsured,Mother tongue,Quechua,22,1.5406123887661851,NA
+2020-2022,Uninsured,Mother tongue,Aymara or other native language,40,2.250606148823741,NA
+2020-2022,Uninsured,Mother tongue,Not asked (reduced questionnaire),126,11.519758501779679,NA
+2020-2022,Uninsured,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),197,13.6661389660013,NA
+2020-2022,Uninsured,"Wealth quintile (INEI, survey-specific)",Q2,263,21.072105025058995,NA
+2020-2022,Uninsured,"Wealth quintile (INEI, survey-specific)",Q3,308,27.839449565366053,NA
+2020-2022,Uninsured,"Wealth quintile (INEI, survey-specific)",Q4,218,21.273844650320537,NA
+2020-2022,Uninsured,"Wealth quintile (INEI, survey-specific)",Q5 (richest),121,16.14846179325311,NA
+2020-2022,Uninsured,Marital status,Currently in union,916,82.96872056143808,NA
+2020-2022,Uninsured,Marital status,Formerly in union,124,10.824103470346483,NA
+2020-2022,Uninsured,Marital status,Never in union,67,6.207175968215423,NA
+2020-2022,Uninsured,Parity (birth order),1,412,38.32907579922965,NA
+2020-2022,Uninsured,Parity (birth order),2-3,530,48.558733961693775,NA
+2020-2022,Uninsured,Parity (birth order),4+,165,13.112190239076565,NA
+2020-2022,Uninsured,Survey year,2016,0,0,NA
+2020-2022,Uninsured,Survey year,2017,0,0,NA
+2020-2022,Uninsured,Survey year,2018,0,0,NA
+2020-2022,Uninsured,Survey year,2019,0,0,NA
+2020-2022,Uninsured,Survey year,2020,377,41.14074350743253,NA
+2020-2022,Uninsured,Survey year,2021,432,34.782854144570294,NA
+2020-2022,Uninsured,Survey year,2022,298,24.076402347997167,NA
+2020-2022,Uninsured,Child sex,Female,516,47.35517001106497,NA
+2020-2022,Uninsured,Child sex,Male,591,52.64482998893502,NA
+2020-2022,Uninsured,Type of birth,Multiple,12,0.8213128971072873,NA
+2020-2022,Uninsured,Type of birth,Singleton,1095,99.1786871028927,NA
+2020-2022,Uninsured,Child vital status at interview,Alive,1093,97.85225309369915,NA
+2020-2022,Uninsured,Child vital status at interview,Deceased,14,2.1477469063008554,NA
+2020-2022,Uninsured,Maternal age (years),mean (SD),1107,28.49266060877449,6.518643904691538
+2020-2022,Uninsured,"Wealth index, within-year weighted percentile",mean (SD),1107,50.501157081479896,26.157261934473812
+2020-2022,Uninsured,Child age (months),mean (SD),1107,7.012619611004425,3.3314782598943196

@@ -1,0 +1,21 @@
+period,outcome,all_near_ipw,any_zero_or_ci0,max_abs_dev_se,rd_min,rd_max,regla
+2016-2019,anc1,FALSE,FALSE,0.96,4.35,5.66,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,anc4,FALSE,FALSE,0.55,8.14,9.3,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,anc6,TRUE,FALSE,0.22,12.01,12.37,R1: robusto (sobreajuste)
+2016-2019,anc_num,FALSE,FALSE,0.65,1.01,1.08,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,fac,FALSE,FALSE,0.64,2.87,3.9,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,facsk,FALSE,FALSE,0.61,2.89,3.82,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,parto,FALSE,FALSE,0.58,3.07,4.11,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,pn2,FALSE,FALSE,0.77,3.59,5.06,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,pn30,FALSE,FALSE,0.66,4,5.25,"R3: positivo, magnitud dependiente del modelo"
+2016-2019,pn7,FALSE,FALSE,0.72,3.48,4.88,"R3: positivo, magnitud dependiente del modelo"
+2020-2022,anc1,FALSE,FALSE,1.98,3.02,4.86,"R3: positivo, magnitud dependiente del modelo"
+2020-2022,anc4,FALSE,FALSE,1.22,6.28,7.78,"R3: positivo, magnitud dependiente del modelo"
+2020-2022,anc6,FALSE,FALSE,0.74,9.61,10.17,"R3: positivo, magnitud dependiente del modelo"
+2020-2022,anc_num,FALSE,FALSE,0.69,0.98,1.02,"R3: positivo, magnitud dependiente del modelo"
+2020-2022,fac,FALSE,TRUE,2.17,1,3.61,R2: no robusto
+2020-2022,facsk,FALSE,TRUE,2.21,1.02,3.7,R2: no robusto
+2020-2022,parto,FALSE,TRUE,2.52,0.04,3,R2: no robusto
+2020-2022,pn2,FALSE,FALSE,0.97,3.67,4.7,"R3: positivo, magnitud dependiente del modelo"
+2020-2022,pn30,FALSE,FALSE,1.15,2.7,3.76,"R3: positivo, magnitud dependiente del modelo"
+2020-2022,pn7,FALSE,FALSE,1.3,2.68,3.74,"R3: positivo, magnitud dependiente del modelo"

@@ -1,0 +1,217 @@
+version,period,year,step_no,step,n,n_excluded
+S0 (v1),2016-2019,2016,1,1 Nacimientos 5 años previos (REC41),21175,NA
+S0 (v1),2016-2019,2016,2,2 Último nacimiento (midx == 1),18087,3088
+S0 (v1),2016-2019,2016,3,3 Entrevista completa (v015),18087,0
+S0 (v1),2016-2019,2016,4,4 Edad 15-49 (v013 != 12-14),18087,0
+S0 (v1),2016-2019,2016,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),18079,8
+S0 (v1),2016-2019,2016,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",3913,14166
+S0 (v1),2016-2019,2016,7,7 Solo SIS o ningún seguro,3115,798
+S0 (v1),2016-2019,2016,8,8 Covariables del PS completas,3115,0
+S0 (v1),2016-2019,2017,1,1 Nacimientos 5 años previos (REC41),21528,NA
+S0 (v1),2016-2019,2017,2,2 Último nacimiento (midx == 1),18513,3015
+S0 (v1),2016-2019,2017,3,3 Entrevista completa (v015),18513,0
+S0 (v1),2016-2019,2017,4,4 Edad 15-49 (v013 != 12-14),18513,0
+S0 (v1),2016-2019,2017,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),18513,0
+S0 (v1),2016-2019,2017,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",4352,14161
+S0 (v1),2016-2019,2017,7,7 Solo SIS o ningún seguro,3499,853
+S0 (v1),2016-2019,2017,8,8 Covariables del PS completas,3499,0
+S0 (v1),2016-2019,2018,1,1 Nacimientos 5 años previos (REC41),23089,NA
+S0 (v1),2016-2019,2018,2,2 Último nacimiento (midx == 1),19824,3265
+S0 (v1),2016-2019,2018,3,3 Entrevista completa (v015),19824,0
+S0 (v1),2016-2019,2018,4,4 Edad 15-49 (v013 != 12-14),19813,11
+S0 (v1),2016-2019,2018,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),19813,0
+S0 (v1),2016-2019,2018,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",4265,15548
+S0 (v1),2016-2019,2018,7,7 Solo SIS o ningún seguro,3396,869
+S0 (v1),2016-2019,2018,8,8 Covariables del PS completas,3396,0
+S0 (v1),2016-2019,2019,1,1 Nacimientos 5 años previos (REC41),21154,NA
+S0 (v1),2016-2019,2019,2,2 Último nacimiento (midx == 1),18401,2753
+S0 (v1),2016-2019,2019,3,3 Entrevista completa (v015),18401,0
+S0 (v1),2016-2019,2019,4,4 Edad 15-49 (v013 != 12-14),18386,15
+S0 (v1),2016-2019,2019,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),18386,0
+S0 (v1),2016-2019,2019,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",4094,14292
+S0 (v1),2016-2019,2019,7,7 Solo SIS o ningún seguro,3299,795
+S0 (v1),2016-2019,2019,8,8 Covariables del PS completas,3299,0
+S0 (v1),2016-2019,Total,1,1 Nacimientos 5 años previos (REC41),86946,NA
+S0 (v1),2016-2019,Total,2,2 Último nacimiento (midx == 1),74825,12121
+S0 (v1),2016-2019,Total,3,3 Entrevista completa (v015),74825,0
+S0 (v1),2016-2019,Total,4,4 Edad 15-49 (v013 != 12-14),74799,26
+S0 (v1),2016-2019,Total,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),74791,8
+S0 (v1),2016-2019,Total,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",16624,58167
+S0 (v1),2016-2019,Total,7,7 Solo SIS o ningún seguro,13309,3315
+S0 (v1),2016-2019,Total,8,8 Covariables del PS completas,13309,0
+S0 (v1),2020-2022,2020,1,1 Nacimientos 5 años previos (REC41),17242,NA
+S0 (v1),2020-2022,2020,2,2 Último nacimiento (midx == 1),15122,2120
+S0 (v1),2020-2022,2020,3,3 Entrevista completa (v015),15122,0
+S0 (v1),2020-2022,2020,4,4 Edad 15-49 (v013 != 12-14),15112,10
+S0 (v1),2020-2022,2020,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),8986,6126
+S0 (v1),2020-2022,2020,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",1938,7048
+S0 (v1),2020-2022,2020,7,7 Solo SIS o ningún seguro,1650,288
+S0 (v1),2020-2022,2020,8,8 Covariables del PS completas,1650,0
+S0 (v1),2020-2022,2021,1,1 Nacimientos 5 años previos (REC41),22100,NA
+S0 (v1),2020-2022,2021,2,2 Último nacimiento (midx == 1),19181,2919
+S0 (v1),2020-2022,2021,3,3 Entrevista completa (v015),19181,0
+S0 (v1),2020-2022,2021,4,4 Edad 15-49 (v013 != 12-14),19168,13
+S0 (v1),2020-2022,2021,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),17756,1412
+S0 (v1),2020-2022,2021,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",4053,13703
+S0 (v1),2020-2022,2021,7,7 Solo SIS o ningún seguro,3427,626
+S0 (v1),2020-2022,2021,8,8 Covariables del PS completas,3427,0
+S0 (v1),2020-2022,2022,1,1 Nacimientos 5 años previos (REC41),21611,NA
+S0 (v1),2020-2022,2022,2,2 Último nacimiento (midx == 1),18899,2712
+S0 (v1),2020-2022,2022,3,3 Entrevista completa (v015),18899,0
+S0 (v1),2020-2022,2022,4,4 Edad 15-49 (v013 != 12-14),18889,10
+S0 (v1),2020-2022,2022,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),18889,0
+S0 (v1),2020-2022,2022,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",4299,14590
+S0 (v1),2020-2022,2022,7,7 Solo SIS o ningún seguro,3700,599
+S0 (v1),2020-2022,2022,8,8 Covariables del PS completas,3700,0
+S0 (v1),2020-2022,Total,1,1 Nacimientos 5 años previos (REC41),60953,NA
+S0 (v1),2020-2022,Total,2,2 Último nacimiento (midx == 1),53202,7751
+S0 (v1),2020-2022,Total,3,3 Entrevista completa (v015),53202,0
+S0 (v1),2020-2022,Total,4,4 Edad 15-49 (v013 != 12-14),53169,33
+S0 (v1),2020-2022,Total,5,5 Lengua materna no extranjera (v1: etiqueta; NA excluidos),45631,7538
+S0 (v1),2020-2022,Total,6,"6 Niño <= 12 meses (v1: vivo, b8 <= 5)",10290,35341
+S0 (v1),2020-2022,Total,7,7 Solo SIS o ningún seguro,8777,1513
+S0 (v1),2020-2022,Total,8,8 Covariables del PS completas,8777,0
+S_all,2016-2019,2016,1,1 Nacimientos 5 años previos (REC41),21175,NA
+S_all,2016-2019,2016,2,2 Último nacimiento (midx == 1),18087,3088
+S_all,2016-2019,2016,3,3 Entrevista completa (v015 == 1),18087,0
+S_all,2016-2019,2016,4,4 Edad 15-49 (v012 >= 15),18087,0
+S_all,2016-2019,2016,5,5 Lengua materna no extranjera (por código; NA excluidos),18079,8
+S_all,2016-2019,2016,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),3942,14137
+S_all,2016-2019,2016,7,7 Solo SIS o ningún seguro,3144,798
+S_all,2016-2019,2016,8,8 Covariables del PS completas,3144,0
+S_all,2016-2019,2017,1,1 Nacimientos 5 años previos (REC41),21528,NA
+S_all,2016-2019,2017,2,2 Último nacimiento (midx == 1),18513,3015
+S_all,2016-2019,2017,3,3 Entrevista completa (v015 == 1),18513,0
+S_all,2016-2019,2017,4,4 Edad 15-49 (v012 >= 15),18513,0
+S_all,2016-2019,2017,5,5 Lengua materna no extranjera (por código; NA excluidos),18487,26
+S_all,2016-2019,2017,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4387,14100
+S_all,2016-2019,2017,7,7 Solo SIS o ningún seguro,3533,854
+S_all,2016-2019,2017,8,8 Covariables del PS completas,3533,0
+S_all,2016-2019,2018,1,1 Nacimientos 5 años previos (REC41),23089,NA
+S_all,2016-2019,2018,2,2 Último nacimiento (midx == 1),19824,3265
+S_all,2016-2019,2018,3,3 Entrevista completa (v015 == 1),19824,0
+S_all,2016-2019,2018,4,4 Edad 15-49 (v012 >= 15),19813,11
+S_all,2016-2019,2018,5,5 Lengua materna no extranjera (por código; NA excluidos),19779,34
+S_all,2016-2019,2018,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4285,15494
+S_all,2016-2019,2018,7,7 Solo SIS o ningún seguro,3414,871
+S_all,2016-2019,2018,8,8 Covariables del PS completas,3414,0
+S_all,2016-2019,2019,1,1 Nacimientos 5 años previos (REC41),21154,NA
+S_all,2016-2019,2019,2,2 Último nacimiento (midx == 1),18401,2753
+S_all,2016-2019,2019,3,3 Entrevista completa (v015 == 1),18401,0
+S_all,2016-2019,2019,4,4 Edad 15-49 (v012 >= 15),18386,15
+S_all,2016-2019,2019,5,5 Lengua materna no extranjera (por código; NA excluidos),18365,21
+S_all,2016-2019,2019,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4122,14243
+S_all,2016-2019,2019,7,7 Solo SIS o ningún seguro,3322,800
+S_all,2016-2019,2019,8,8 Covariables del PS completas,3322,0
+S_all,2016-2019,Total,1,1 Nacimientos 5 años previos (REC41),86946,NA
+S_all,2016-2019,Total,2,2 Último nacimiento (midx == 1),74825,12121
+S_all,2016-2019,Total,3,3 Entrevista completa (v015 == 1),74825,0
+S_all,2016-2019,Total,4,4 Edad 15-49 (v012 >= 15),74799,26
+S_all,2016-2019,Total,5,5 Lengua materna no extranjera (por código; NA excluidos),74710,89
+S_all,2016-2019,Total,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),16736,57974
+S_all,2016-2019,Total,7,7 Solo SIS o ningún seguro,13413,3323
+S_all,2016-2019,Total,8,8 Covariables del PS completas,13413,0
+S_all,2020-2022,2020,1,1 Nacimientos 5 años previos (REC41),17242,NA
+S_all,2020-2022,2020,2,2 Último nacimiento (midx == 1),15122,2120
+S_all,2020-2022,2020,3,3 Entrevista completa (v015 == 1),15122,0
+S_all,2020-2022,2020,4,4 Edad 15-49 (v012 >= 15),15112,10
+S_all,2020-2022,2020,5,5 Lengua materna no extranjera (por código; NA excluidos),8976,6136
+S_all,2020-2022,2020,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),1946,7030
+S_all,2020-2022,2020,7,7 Solo SIS o ningún seguro,1658,288
+S_all,2020-2022,2020,8,8 Covariables del PS completas,1658,0
+S_all,2020-2022,2021,1,1 Nacimientos 5 años previos (REC41),22100,NA
+S_all,2020-2022,2021,2,2 Último nacimiento (midx == 1),19181,2919
+S_all,2020-2022,2021,3,3 Entrevista completa (v015 == 1),19181,0
+S_all,2020-2022,2021,4,4 Edad 15-49 (v012 >= 15),19168,13
+S_all,2020-2022,2021,5,5 Lengua materna no extranjera (por código; NA excluidos),17722,1446
+S_all,2020-2022,2021,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4074,13648
+S_all,2020-2022,2021,7,7 Solo SIS o ningún seguro,3446,628
+S_all,2020-2022,2021,8,8 Covariables del PS completas,3446,0
+S_all,2020-2022,2022,1,1 Nacimientos 5 años previos (REC41),21611,NA
+S_all,2020-2022,2022,2,2 Último nacimiento (midx == 1),18899,2712
+S_all,2020-2022,2022,3,3 Entrevista completa (v015 == 1),18899,0
+S_all,2020-2022,2022,4,4 Edad 15-49 (v012 >= 15),18889,10
+S_all,2020-2022,2022,5,5 Lengua materna no extranjera (por código; NA excluidos),18854,35
+S_all,2020-2022,2022,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4317,14537
+S_all,2020-2022,2022,7,7 Solo SIS o ningún seguro,3716,601
+S_all,2020-2022,2022,8,8 Covariables del PS completas,3716,0
+S_all,2020-2022,Total,1,1 Nacimientos 5 años previos (REC41),60953,NA
+S_all,2020-2022,Total,2,2 Último nacimiento (midx == 1),53202,7751
+S_all,2020-2022,Total,3,3 Entrevista completa (v015 == 1),53202,0
+S_all,2020-2022,Total,4,4 Edad 15-49 (v012 >= 15),53169,33
+S_all,2020-2022,Total,5,5 Lengua materna no extranjera (por código; NA excluidos),45552,7617
+S_all,2020-2022,Total,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),10337,35215
+S_all,2020-2022,Total,7,7 Solo SIS o ningún seguro,8820,1517
+S_all,2020-2022,Total,8,8 Covariables del PS completas,8820,0
+M1,2016-2019,2016,1,1 Nacimientos 5 años previos (REC41),21175,NA
+M1,2016-2019,2016,2,2 Último nacimiento (midx == 1),18087,3088
+M1,2016-2019,2016,3,3 Entrevista completa (v015 == 1),18087,0
+M1,2016-2019,2016,4,4 Edad 15-49 (v012 >= 15),18087,0
+M1,2016-2019,2016,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),18079,8
+M1,2016-2019,2016,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),3942,14137
+M1,2016-2019,2016,7,7 Solo SIS o ningún seguro,3144,798
+M1,2016-2019,2016,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",3144,0
+M1,2016-2019,2017,1,1 Nacimientos 5 años previos (REC41),21528,NA
+M1,2016-2019,2017,2,2 Último nacimiento (midx == 1),18513,3015
+M1,2016-2019,2017,3,3 Entrevista completa (v015 == 1),18513,0
+M1,2016-2019,2017,4,4 Edad 15-49 (v012 >= 15),18513,0
+M1,2016-2019,2017,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),18487,26
+M1,2016-2019,2017,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4387,14100
+M1,2016-2019,2017,7,7 Solo SIS o ningún seguro,3533,854
+M1,2016-2019,2017,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",3533,0
+M1,2016-2019,2018,1,1 Nacimientos 5 años previos (REC41),23089,NA
+M1,2016-2019,2018,2,2 Último nacimiento (midx == 1),19824,3265
+M1,2016-2019,2018,3,3 Entrevista completa (v015 == 1),19824,0
+M1,2016-2019,2018,4,4 Edad 15-49 (v012 >= 15),19813,11
+M1,2016-2019,2018,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),19779,34
+M1,2016-2019,2018,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4285,15494
+M1,2016-2019,2018,7,7 Solo SIS o ningún seguro,3414,871
+M1,2016-2019,2018,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",3414,0
+M1,2016-2019,2019,1,1 Nacimientos 5 años previos (REC41),21154,NA
+M1,2016-2019,2019,2,2 Último nacimiento (midx == 1),18401,2753
+M1,2016-2019,2019,3,3 Entrevista completa (v015 == 1),18401,0
+M1,2016-2019,2019,4,4 Edad 15-49 (v012 >= 15),18386,15
+M1,2016-2019,2019,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),18365,21
+M1,2016-2019,2019,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4122,14243
+M1,2016-2019,2019,7,7 Solo SIS o ningún seguro,3322,800
+M1,2016-2019,2019,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",3322,0
+M1,2016-2019,Total,1,1 Nacimientos 5 años previos (REC41),86946,NA
+M1,2016-2019,Total,2,2 Último nacimiento (midx == 1),74825,12121
+M1,2016-2019,Total,3,3 Entrevista completa (v015 == 1),74825,0
+M1,2016-2019,Total,4,4 Edad 15-49 (v012 >= 15),74799,26
+M1,2016-2019,Total,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),74710,89
+M1,2016-2019,Total,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),16736,57974
+M1,2016-2019,Total,7,7 Solo SIS o ningún seguro,13413,3323
+M1,2016-2019,Total,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",13413,0
+M1,2020-2022,2020,1,1 Nacimientos 5 años previos (REC41),17242,NA
+M1,2020-2022,2020,2,2 Último nacimiento (midx == 1),15122,2120
+M1,2020-2022,2020,3,3 Entrevista completa (v015 == 1),15122,0
+M1,2020-2022,2020,4,4 Edad 15-49 (v012 >= 15),15112,10
+M1,2020-2022,2020,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),15102,10
+M1,2020-2022,2020,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),2891,12211
+M1,2020-2022,2020,7,7 Solo SIS o ningún seguro,2455,436
+M1,2020-2022,2020,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",2455,0
+M1,2020-2022,2021,1,1 Nacimientos 5 años previos (REC41),22100,NA
+M1,2020-2022,2021,2,2 Último nacimiento (midx == 1),19181,2919
+M1,2020-2022,2021,3,3 Entrevista completa (v015 == 1),19181,0
+M1,2020-2022,2021,4,4 Edad 15-49 (v012 >= 15),19168,13
+M1,2020-2022,2021,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),19134,34
+M1,2020-2022,2021,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4352,14782
+M1,2020-2022,2021,7,7 Solo SIS o ningún seguro,3684,668
+M1,2020-2022,2021,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",3684,0
+M1,2020-2022,2022,1,1 Nacimientos 5 años previos (REC41),21611,NA
+M1,2020-2022,2022,2,2 Último nacimiento (midx == 1),18899,2712
+M1,2020-2022,2022,3,3 Entrevista completa (v015 == 1),18899,0
+M1,2020-2022,2022,4,4 Edad 15-49 (v012 >= 15),18889,10
+M1,2020-2022,2022,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),18854,35
+M1,2020-2022,2022,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),4317,14537
+M1,2020-2022,2022,7,7 Solo SIS o ningún seguro,3716,601
+M1,2020-2022,2022,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",3716,0
+M1,2020-2022,Total,1,1 Nacimientos 5 años previos (REC41),60953,NA
+M1,2020-2022,Total,2,2 Último nacimiento (midx == 1),53202,7751
+M1,2020-2022,Total,3,3 Entrevista completa (v015 == 1),53202,0
+M1,2020-2022,Total,4,4 Edad 15-49 (v012 >= 15),53169,33
+M1,2020-2022,Total,5,5 Lengua materna no extranjera (por código; faltantes retenidos e imputados),53090,79
+M1,2020-2022,Total,6,6 Niño <= 12 meses (v008 - b3; vivos y fallecidos),11560,41530
+M1,2020-2022,Total,7,7 Solo SIS o ningún seguro,9855,1705
+M1,2020-2022,Total,8,"8 Covariables del PS completas (salvo lengua y trabajo, imputadas)",9855,0

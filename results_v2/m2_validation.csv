@@ -1,0 +1,3 @@
+check,value
+"(a) max abs diff RD, H=0 vs svyglm",1.4589611296855765e-8
+"(a) max rel diff SE, H=0 vs svyglm",1.2612917675259151e-9

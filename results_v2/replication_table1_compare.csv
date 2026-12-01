@@ -1,0 +1,353 @@
+V1,dup,name,publicado,replica_A,identical
+Characteristic,1,2016-2019,"Ningún seguro
+n = 2413 (20.5%)","Ningún seguro
+n = 2413 (20.5%)",TRUE
+Characteristic,1,V3,"Solo Seguro SIS
+n = 10896 (79.5%)","Solo Seguro SIS
+n = 10896 (79.5%)",TRUE
+Characteristic,1,2020-2022,"Ningún seguro
+n = 975 (13.9%)","Ningún seguro
+n = 975 (13.9%)",TRUE
+Characteristic,1,V5,"Solo Seguro SIS
+n = 7802 (86.1%)","Solo Seguro SIS
+n = 7802 (86.1%)",TRUE
+Edad,1,2016-2019,27.8 ± 6.6,27.8 ± 6.6,TRUE
+Edad,1,V3,27.3 ± 7.0,27.3 ± 7.0,TRUE
+Edad,1,2020-2022,28.4 ± 6.5,28.4 ± 6.5,TRUE
+Edad,1,V5,28.0 ± 6.9,28.0 ± 6.9,TRUE
+Grupo etario,1,2016-2019,NA,,NA
+Grupo etario,1,V3,NA,,NA
+Grupo etario,1,2020-2022,NA,,NA
+Grupo etario,1,V5,NA,,NA
+15-19,1,2016-2019,249 (10.21),249 (10.21),TRUE
+15-19,1,V3,"1,499 (13.65)","1,499 (13.65)",TRUE
+15-19,1,2020-2022,85 (8.63),85 (8.63),TRUE
+15-19,1,V5,888 (11.36),888 (11.36),TRUE
+20-24,1,2016-2019,624 (25.31),624 (25.31),TRUE
+20-24,1,V3,"2,891 (27.04)","2,891 (27.04)",TRUE
+20-24,1,2020-2022,203 (21.75),203 (21.75),TRUE
+20-24,1,V5,"1,779 (23.40)","1,779 (23.40)",TRUE
+25-29,1,2016-2019,600 (25.73),600 (25.73),TRUE
+25-29,1,V3,"2,484 (22.51)","2,484 (22.51)",TRUE
+25-29,1,2020-2022,267 (27.15),267 (27.15),TRUE
+25-29,1,V5,"1,900 (24.80)","1,900 (24.80)",TRUE
+30-34,1,2016-2019,493 (20.51),493 (20.51),TRUE
+30-34,1,V3,"2,056 (19.19)","2,056 (19.19)",TRUE
+30-34,1,2020-2022,220 (21.62),220 (21.62),TRUE
+30-34,1,V5,"1,660 (20.74)","1,660 (20.74)",TRUE
+35-39,1,2016-2019,327 (12.92),327 (12.92),TRUE
+35-39,1,V3,"1,339 (11.93)","1,339 (11.93)",TRUE
+35-39,1,2020-2022,141 (15.06),141 (15.06),TRUE
+35-39,1,V5,"1,111 (13.98)","1,111 (13.98)",TRUE
+40-44,1,2016-2019,110 (4.88),110 (4.88),TRUE
+40-44,1,V3,570 (5.10),570 (5.10),TRUE
+40-44,1,2020-2022,57 (5.73),57 (5.73),TRUE
+40-44,1,V5,424 (5.29),424 (5.29),TRUE
+45-49,1,2016-2019,10 (0.43),10 (0.43),TRUE
+45-49,1,V3,57 (0.58),57 (0.58),TRUE
+45-49,1,2020-2022,2 (0.06),2 (0.06),TRUE
+45-49,1,V5,40 (0.43),40 (0.43),TRUE
+Region politica,1,2016-2019,NA,,NA
+Region politica,1,V3,NA,,NA
+Region politica,1,2020-2022,NA,,NA
+Region politica,1,V5,NA,,NA
+Amazonas,1,2016-2019,61 (1.00),61 (1.00),TRUE
+Amazonas,1,V3,538 (2.28),538 (2.28),TRUE
+Amazonas,1,2020-2022,16 (0.57),16 (0.57),TRUE
+Amazonas,1,V5,355 (1.89),355 (1.89),TRUE
+Ancash,1,2016-2019,75 (2.81),75 (2.81),TRUE
+Ancash,1,V3,410 (4.09),410 (4.09),TRUE
+Ancash,1,2020-2022,18 (1.80),18 (1.80),TRUE
+Ancash,1,V5,258 (3.70),258 (3.70),TRUE
+Apurimac,1,2016-2019,33 (0.55),33 (0.55),TRUE
+Apurimac,1,V3,494 (2.27),494 (2.27),TRUE
+Apurimac,1,2020-2022,9 (0.31),9 (0.31),TRUE
+Apurimac,1,V5,303 (1.67),303 (1.67),TRUE
+Arequipa,1,2016-2019,130 (5.35),130 (5.35),TRUE
+Arequipa,1,V3,226 (2.48),226 (2.48),TRUE
+Arequipa,1,2020-2022,63 (7.03),63 (7.03),TRUE
+Arequipa,1,V5,183 (3.04),183 (3.04),TRUE
+Ayacucho,1,2016-2019,37 (0.64),37 (0.64),TRUE
+Ayacucho,1,V3,551 (2.80),551 (2.80),TRUE
+Ayacucho,1,2020-2022,15 (0.62),15 (0.62),TRUE
+Ayacucho,1,V5,347 (2.20),347 (2.20),TRUE
+Cajamarca,1,2016-2019,42 (2.40),42 (2.40),TRUE
+Cajamarca,1,V3,490 (7.18),490 (7.18),TRUE
+Cajamarca,1,2020-2022,14 (1.95),14 (1.95),TRUE
+Cajamarca,1,V5,338 (6.33),338 (6.33),TRUE
+Callao,1,2016-2019,106 (3.56),106 (3.56),TRUE
+Callao,1,V3,293 (2.52),293 (2.52),TRUE
+Callao,1,2020-2022,63 (4.80),63 (4.80),TRUE
+Callao,1,V5,254 (2.95),254 (2.95),TRUE
+Cusco,1,2016-2019,71 (2.97),71 (2.97),TRUE
+Cusco,1,V3,382 (4.68),382 (4.68),TRUE
+Cusco,1,2020-2022,18 (2.27),18 (2.27),TRUE
+Cusco,1,V5,265 (4.15),265 (4.15),TRUE
+Huancavelica,1,2016-2019,20 (0.28),20 (0.28),TRUE
+Huancavelica,1,V3,435 (1.80),435 (1.80),TRUE
+Huancavelica,1,2020-2022,5 (0.15),5 (0.15),TRUE
+Huancavelica,1,V5,298 (1.52),298 (1.52),TRUE
+Huanuco,1,2016-2019,65 (1.67),65 (1.67),TRUE
+Huanuco,1,V3,559 (3.67),559 (3.67),TRUE
+Huanuco,1,2020-2022,22 (1.43),22 (1.43),TRUE
+Huanuco,1,V5,356 (3.18),356 (3.18),TRUE
+Ica,1,2016-2019,171 (5.05),171 (5.05),TRUE
+Ica,1,V3,256 (1.92),256 (1.92),TRUE
+Ica,1,2020-2022,64 (4.64),64 (4.64),TRUE
+Ica,1,V5,194 (2.16),194 (2.16),TRUE
+Junin,1,2016-2019,114 (4.84),114 (4.84),TRUE
+Junin,1,V3,365 (4.17),365 (4.17),TRUE
+Junin,1,2020-2022,28 (2.85),28 (2.85),TRUE
+Junin,1,V5,260 (4.26),260 (4.26),TRUE
+La Libertad,1,2016-2019,107 (7.14),107 (7.14),TRUE
+La Libertad,1,V3,367 (6.39),367 (6.39),TRUE
+La Libertad,1,2020-2022,46 (7.74),46 (7.74),TRUE
+La Libertad,1,V5,278 (6.69),278 (6.69),TRUE
+Lambayeque,1,2016-2019,67 (2.44),67 (2.44),TRUE
+Lambayeque,1,V3,438 (4.62),438 (4.62),TRUE
+Lambayeque,1,2020-2022,26 (2.57),26 (2.57),TRUE
+Lambayeque,1,V5,305 (4.95),305 (4.95),TRUE
+Lima,1,2016-2019,384 (37.61),384 (37.61),TRUE
+Lima,1,V3,951 (20.43),951 (20.43),TRUE
+Lima,1,2020-2022,185 (40.02),185 (40.02),TRUE
+Lima,1,V5,773 (22.30),773 (22.30),TRUE
+Loreto,1,2016-2019,100 (4.95),100 (4.95),TRUE
+Loreto,1,V3,581 (6.85),581 (6.85),TRUE
+Loreto,1,2020-2022,50 (4.80),50 (4.80),TRUE
+Loreto,1,V5,441 (6.71),441 (6.71),TRUE
+Madre De Dios,1,2016-2019,126 (0.70),126 (0.70),TRUE
+Madre De Dios,1,V3,409 (0.62),409 (0.62),TRUE
+Madre De Dios,1,2020-2022,46 (0.59),46 (0.59),TRUE
+Madre De Dios,1,V5,273 (0.56),273 (0.56),TRUE
+Moquegua,1,2016-2019,86 (0.52),86 (0.52),TRUE
+Moquegua,1,V3,255 (0.40),255 (0.40),TRUE
+Moquegua,1,2020-2022,29 (0.38),29 (0.38),TRUE
+Moquegua,1,V5,200 (0.40),200 (0.40),TRUE
+Pasco,1,2016-2019,68 (0.70),68 (0.70),TRUE
+Pasco,1,V3,312 (0.81),312 (0.81),TRUE
+Pasco,1,2020-2022,33 (0.72),33 (0.72),TRUE
+Pasco,1,V5,262 (0.94),262 (0.94),TRUE
+Piura,1,2016-2019,95 (6.10),95 (6.10),TRUE
+Piura,1,V3,428 (7.47),428 (7.47),TRUE
+Piura,1,2020-2022,39 (6.34),39 (6.34),TRUE
+Piura,1,V5,326 (8.31),326 (8.31),TRUE
+Puno,1,2016-2019,58 (2.55),58 (2.55),TRUE
+Puno,1,V3,305 (3.52),305 (3.52),TRUE
+Puno,1,2020-2022,35 (3.33),35 (3.33),TRUE
+Puno,1,V5,220 (3.33),220 (3.33),TRUE
+San Martin,1,2016-2019,63 (1.63),63 (1.63),TRUE
+San Martin,1,V3,514 (4.19),514 (4.19),TRUE
+San Martin,1,2020-2022,15 (0.93),15 (0.93),TRUE
+San Martin,1,V5,362 (3.91),362 (3.91),TRUE
+Tacna,1,2016-2019,133 (1.47),133 (1.47),TRUE
+Tacna,1,V3,276 (0.78),276 (0.78),TRUE
+Tacna,1,2020-2022,46 (1.17),46 (1.17),TRUE
+Tacna,1,V5,210 (0.77),210 (0.77),TRUE
+Tumbes,1,2016-2019,70 (0.61),70 (0.61),TRUE
+Tumbes,1,V3,473 (1.07),473 (1.07),TRUE
+Tumbes,1,2020-2022,38 (0.71),38 (0.71),TRUE
+Tumbes,1,V5,328 (1.04),328 (1.04),TRUE
+Ucayali,1,2016-2019,131 (2.47),131 (2.47),TRUE
+Ucayali,1,V3,588 (2.98),588 (2.98),TRUE
+Ucayali,1,2020-2022,52 (2.29),52 (2.29),TRUE
+Ucayali,1,V5,413 (3.04),413 (3.04),TRUE
+Área de residencia,1,2016-2019,NA,,NA
+Área de residencia,1,V3,NA,,NA
+Área de residencia,1,2020-2022,NA,,NA
+Área de residencia,1,V5,NA,,NA
+Rural,1,2016-2019,481 (17.68),481 (17.68),TRUE
+Rural,1,V3,"4,418 (38.95)","4,418 (38.95)",TRUE
+Rural,1,2020-2022,192 (14.14),192 (14.14),TRUE
+Rural,1,V5,"3,048 (33.06)","3,048 (33.06)",TRUE
+Urbano,1,2016-2019,"1,932 (82.32)","1,932 (82.32)",TRUE
+Urbano,1,V3,"6,478 (61.05)","6,478 (61.05)",TRUE
+Urbano,1,2020-2022,783 (85.86),783 (85.86),TRUE
+Urbano,1,V5,"4,754 (66.94)","4,754 (66.94)",TRUE
+Tipo de área de residencia,1,2016-2019,NA,,NA
+Tipo de área de residencia,1,V3,NA,,NA
+Tipo de área de residencia,1,2020-2022,NA,,NA
+Tipo de área de residencia,1,V5,NA,,NA
+Campo,1,2016-2019,481 (17.68),481 (17.68),TRUE
+Campo,1,V3,"4,418 (38.95)","4,418 (38.95)",TRUE
+Campo,1,2020-2022,192 (14.14),192 (14.14),TRUE
+Campo,1,V5,"3,048 (33.06)","3,048 (33.06)",TRUE
+Capital o ciudad grande,1,2016-2019,406 (38.31),406 (38.31),TRUE
+Capital o ciudad grande,1,V3,862 (19.60),862 (19.60),TRUE
+Capital o ciudad grande,1,2020-2022,204 (41.29),204 (41.29),TRUE
+Capital o ciudad grande,1,V5,746 (22.25),746 (22.25),TRUE
+Ciudad pequeña,1,2016-2019,869 (22.44),869 (22.44),TRUE
+Ciudad pequeña,1,V3,"2,594 (17.00)","2,594 (17.00)",TRUE
+Ciudad pequeña,1,2020-2022,329 (23.22),329 (23.22),TRUE
+Ciudad pequeña,1,V5,"1,897 (18.33)","1,897 (18.33)",TRUE
+Pueblo,1,2016-2019,657 (21.57),657 (21.57),TRUE
+Pueblo,1,V3,"3,022 (24.46)","3,022 (24.46)",TRUE
+Pueblo,1,2020-2022,250 (21.34),250 (21.34),TRUE
+Pueblo,1,V5,"2,111 (26.37)","2,111 (26.37)",TRUE
+Nivel educativo alcanzado,1,2016-2019,NA,,NA
+Nivel educativo alcanzado,1,V3,NA,,NA
+Nivel educativo alcanzado,1,2020-2022,NA,,NA
+Nivel educativo alcanzado,1,V5,NA,,NA
+No educación,1,2016-2019,27 (NA),27 (NA),TRUE
+No educación,1,V3,200 (NA),200 (NA),TRUE
+No educación,1,2020-2022,14 (NA),14 (NA),TRUE
+No educación,1,V5,91 (NA),91 (NA),TRUE
+Primaria,1,2016-2019,307 (11.68),307 (11.68),TRUE
+Primaria,1,V3,"2,711 (24.99)","2,711 (24.99)",TRUE
+Primaria,1,2020-2022,109 (8.73),109 (8.73),TRUE
+Primaria,1,V5,"1,568 (19.36)","1,568 (19.36)",TRUE
+Secundaria,1,2016-2019,"1,095 (46.09)","1,095 (46.09)",TRUE
+Secundaria,1,V3,"5,957 (54.67)","5,957 (54.67)",TRUE
+Secundaria,1,2020-2022,436 (46.23),436 (46.23),TRUE
+Secundaria,1,V5,"4,394 (55.76)","4,394 (55.76)",TRUE
+Superior,1,2016-2019,984 (41.09),984 (41.09),TRUE
+Superior,1,V3,"2,028 (18.58)","2,028 (18.58)",TRUE
+Superior,1,2020-2022,416 (43.94),416 (43.94),TRUE
+Superior,1,V5,"1,749 (23.76)","1,749 (23.76)",TRUE
+Trabaja,1,2016-2019,NA,,NA
+Trabaja,1,V3,NA,,NA
+Trabaja,1,2020-2022,NA,,NA
+Trabaja,1,V5,NA,,NA
+No trabaja,1,2016-2019,"1,126 (46.63)","1,126 (46.63)",TRUE
+No trabaja,1,V3,"5,315 (49.98)","5,315 (49.98)",TRUE
+No trabaja,1,2020-2022,459 (45.05),459 (45.05),TRUE
+No trabaja,1,V5,"4,096 (52.91)","4,096 (52.91)",TRUE
+Trabaja,2,2016-2019,"1,287 (53.37)","1,287 (53.37)",TRUE
+Trabaja,2,V3,"5,581 (50.02)","5,581 (50.02)",TRUE
+Trabaja,2,2020-2022,516 (54.95),516 (54.95),TRUE
+Trabaja,2,V5,"3,706 (47.09)","3,706 (47.09)",TRUE
+Etnicidad,1,2016-2019,NA,,NA
+Etnicidad,1,V3,NA,,NA
+Etnicidad,1,2020-2022,NA,,NA
+Etnicidad,1,V5,NA,,NA
+Aymara/Otras lenguas originarias,1,2016-2019,743 (26.93),743 (26.93),TRUE
+Aymara/Otras lenguas originarias,1,V3,"2,568 (21.07)","2,568 (21.07)",TRUE
+Aymara/Otras lenguas originarias,1,2020-2022,954 (98.33),954 (98.33),TRUE
+Aymara/Otras lenguas originarias,1,V5,"7,029 (93.10)","7,029 (93.10)",TRUE
+Castellano,1,2016-2019,"1,622 (71.41)","1,622 (71.41)",TRUE
+Castellano,1,V3,"7,129 (70.62)","7,129 (70.62)",TRUE
+Castellano,1,2020-2022,NA,,NA
+Castellano,1,V5,NA,,NA
+Quechua,1,2016-2019,48 (1.66),48 (1.66),TRUE
+Quechua,1,V3,"1,199 (8.31)","1,199 (8.31)",TRUE
+Quechua,1,2020-2022,21 (1.67),21 (1.67),TRUE
+Quechua,1,V5,773 (6.90),773 (6.90),TRUE
+Índice de bienestar (armonizado para todas las ENDES),1,2016-2019,"24,864.3 ± 75,402.2","24,864.3 ± 75,402.2",TRUE
+Índice de bienestar (armonizado para todas las ENDES),1,V3,"-9,480.6 ± 68,487.0","-9,480.6 ± 68,487.0",TRUE
+Índice de bienestar (armonizado para todas las ENDES),1,2020-2022,0.5 ± 0.9,0.5 ± 0.9,TRUE
+Índice de bienestar (armonizado para todas las ENDES),1,V5,0.0 ± 0.9,0.0 ± 0.9,TRUE
+Quintil de riqueza (recalculado para todas las ENDES),1,2016-2019,NA,,NA
+Quintil de riqueza (recalculado para todas las ENDES),1,V3,NA,,NA
+Quintil de riqueza (recalculado para todas las ENDES),1,2020-2022,NA,,NA
+Quintil de riqueza (recalculado para todas las ENDES),1,V5,NA,,NA
+Muy pobre (quintil 1),1,2016-2019,518 (19.04),518 (19.04),TRUE
+Muy pobre (quintil 1),1,V3,"5,386 (47.88)","5,386 (47.88)",TRUE
+Muy pobre (quintil 1),1,2020-2022,137 (10.22),137 (10.22),TRUE
+Muy pobre (quintil 1),1,V5,"2,564 (28.39)","2,564 (28.39)",TRUE
+Pobre,1,2016-2019,433 (14.04),433 (14.04),TRUE
+Pobre,1,V3,"2,082 (15.57)","2,082 (15.57)",TRUE
+Pobre,1,2020-2022,330 (29.01),330 (29.01),TRUE
+Pobre,1,V5,"3,107 (36.09)","3,107 (36.09)",TRUE
+Medio,1,2016-2019,440 (17.31),440 (17.31),TRUE
+Medio,1,V3,946 (8.57),946 (8.57),TRUE
+Medio,1,2020-2022,324 (34.50),324 (34.50),TRUE
+Medio,1,V5,"1,520 (23.80)","1,520 (23.80)",TRUE
+Rico,1,2016-2019,323 (13.96),323 (13.96),TRUE
+Rico,1,V3,313 (3.28),313 (3.28),TRUE
+Rico,1,2020-2022,170 (24.56),170 (24.56),TRUE
+Rico,1,V5,580 (11.07),580 (11.07),TRUE
+Muy rico (quintil 5),1,2016-2019,699 (35.65),699 (35.65),TRUE
+Muy rico (quintil 5),1,V3,"2,169 (24.69)","2,169 (24.69)",TRUE
+Muy rico (quintil 5),1,2020-2022,14 (1.72),14 (1.72),TRUE
+Muy rico (quintil 5),1,V5,31 (0.65),31 (0.65),TRUE
+Estado marital,1,2016-2019,NA,,NA
+Estado marital,1,V3,NA,,NA
+Estado marital,1,2020-2022,NA,,NA
+Estado marital,1,V5,NA,,NA
+Actualmente casada/conviviente,1,2016-2019,"2,003 (83.46)","2,003 (83.46)",TRUE
+Actualmente casada/conviviente,1,V3,"9,294 (85.04)","9,294 (85.04)",TRUE
+Actualmente casada/conviviente,1,2020-2022,812 (83.81),812 (83.81),TRUE
+Actualmente casada/conviviente,1,V5,"6,580 (84.29)","6,580 (84.29)",TRUE
+Anteriormente casada/conviviente,1,2016-2019,214 (8.27),214 (8.27),TRUE
+Anteriormente casada/conviviente,1,V3,842 (7.90),842 (7.90),TRUE
+Anteriormente casada/conviviente,1,2020-2022,108 (10.40),108 (10.40),TRUE
+Anteriormente casada/conviviente,1,V5,743 (9.36),743 (9.36),TRUE
+Nunca casada/conviviente,1,2016-2019,196 (8.27),196 (8.27),TRUE
+Nunca casada/conviviente,1,V3,760 (7.06),760 (7.06),TRUE
+Nunca casada/conviviente,1,2020-2022,55 (5.80),55 (5.80),TRUE
+Nunca casada/conviviente,1,V5,479 (6.35),479 (6.35),TRUE
+Año de estudio,1,2016-2019,NA,,NA
+Año de estudio,1,V3,NA,,NA
+Año de estudio,1,2020-2022,NA,,NA
+Año de estudio,1,V5,NA,,NA
+2016,1,2016-2019,439 (21.44),439 (21.44),TRUE
+2016,1,V3,"2,676 (29.78)","2,676 (29.78)",TRUE
+2016,1,2020-2022,0 (0.00),0 (0.00),TRUE
+2016,1,V5,0 (0.00),0 (0.00),TRUE
+2017,1,2016-2019,596 (27.59),596 (27.59),TRUE
+2017,1,V3,"2,903 (28.11)","2,903 (28.11)",TRUE
+2017,1,2020-2022,0 (0.00),0 (0.00),TRUE
+2017,1,V5,0 (0.00),0 (0.00),TRUE
+2018,1,2016-2019,691 (25.69),691 (25.69),TRUE
+2018,1,V3,"2,705 (21.20)","2,705 (21.20)",TRUE
+2018,1,2020-2022,0 (0.00),0 (0.00),TRUE
+2018,1,V5,0 (0.00),0 (0.00),TRUE
+2019,1,2016-2019,687 (25.29),687 (25.29),TRUE
+2019,1,V3,"2,612 (20.90)","2,612 (20.90)",TRUE
+2019,1,2020-2022,0 (0.00),0 (0.00),TRUE
+2019,1,V5,0 (0.00),0 (0.00),TRUE
+2020,1,2016-2019,0 (0.00),0 (0.00),TRUE
+2020,1,V3,0 (0.00),0 (0.00),TRUE
+2020,1,2020-2022,281 (35.86),281 (35.86),TRUE
+2020,1,V5,"1,369 (20.77)","1,369 (20.77)",TRUE
+2021,1,2016-2019,0 (0.00),0 (0.00),TRUE
+2021,1,V3,0 (0.00),0 (0.00),TRUE
+2021,1,2020-2022,395 (36.38),395 (36.38),TRUE
+2021,1,V5,"3,032 (37.49)","3,032 (37.49)",TRUE
+2022,1,2016-2019,0 (0.00),0 (0.00),TRUE
+2022,1,V3,0 (0.00),0 (0.00),TRUE
+2022,1,2020-2022,299 (27.76),299 (27.76),TRUE
+2022,1,V5,"3,401 (41.74)","3,401 (41.74)",TRUE
+Edad del niño en meses cumplidos (b19),1,2016-2019,7.0 ± 3.3,7.0 ± 3.3,TRUE
+Edad del niño en meses cumplidos (b19),1,V3,6.5 ± 3.5,6.5 ± 3.5,TRUE
+Edad del niño en meses cumplidos (b19),1,2020-2022,7.1 ± 3.3,7.1 ± 3.3,TRUE
+Edad del niño en meses cumplidos (b19),1,V5,6.7 ± 3.4,6.7 ± 3.4,TRUE
+Tipo de nacimiento del niño,1,2016-2019,NA,,NA
+Tipo de nacimiento del niño,1,V3,NA,,NA
+Tipo de nacimiento del niño,1,2020-2022,NA,,NA
+Tipo de nacimiento del niño,1,V5,NA,,NA
+Nacimiento múltiple,1,2016-2019,15 (0.60),15 (0.60),TRUE
+Nacimiento múltiple,1,V3,96 (0.97),96 (0.97),TRUE
+Nacimiento múltiple,1,2020-2022,12 (0.94),12 (0.94),TRUE
+Nacimiento múltiple,1,V5,68 (0.84),68 (0.84),TRUE
+Nacimiento único,1,2016-2019,"2,398 (99.40)","2,398 (99.40)",TRUE
+Nacimiento único,1,V3,"10,800 (99.03)","10,800 (99.03)",TRUE
+Nacimiento único,1,2020-2022,963 (99.06),963 (99.06),TRUE
+Nacimiento único,1,V5,"7,734 (99.16)","7,734 (99.16)",TRUE
+Número de nacimiento,1,2016-2019,NA,,NA
+Número de nacimiento,1,V3,NA,,NA
+Número de nacimiento,1,2020-2022,NA,,NA
+Número de nacimiento,1,V5,NA,,NA
+Solo 1,1,2016-2019,"2,400 (99.58)","2,400 (99.58)",TRUE
+Solo 1,1,V3,"10,805 (99.05)","10,805 (99.05)",TRUE
+Solo 1,1,2020-2022,963 (99.06),963 (99.06),TRUE
+Solo 1,1,V5,"7,734 (99.16)","7,734 (99.16)",TRUE
+2 o más,1,2016-2019,13 (0.42),13 (0.42),TRUE
+2 o más,1,V3,91 (0.95),91 (0.95),TRUE
+2 o más,1,2020-2022,12 (0.94),12 (0.94),TRUE
+2 o más,1,V5,68 (0.84),68 (0.84),TRUE
+Sexo del niño,1,2016-2019,NA,,NA
+Sexo del niño,1,V3,NA,,NA
+Sexo del niño,1,2020-2022,NA,,NA
+Sexo del niño,1,V5,NA,,NA
+Mujer,1,2016-2019,"1,147 (46.68)","1,147 (46.68)",TRUE
+Mujer,1,V3,"5,268 (48.24)","5,268 (48.24)",TRUE
+Mujer,1,2020-2022,454 (47.39),454 (47.39),TRUE
+Mujer,1,V5,"3,885 (50.04)","3,885 (50.04)",TRUE
+Varón,1,2016-2019,"1,266 (53.32)","1,266 (53.32)",TRUE
+Varón,1,V3,"5,628 (51.76)","5,628 (51.76)",TRUE
+Varón,1,2020-2022,521 (52.61),521 (52.61),TRUE
+Varón,1,V5,"3,917 (49.96)","3,917 (49.96)",TRUE
+,1,2016-2019,NA,2016-2019,NA
+,1,V3,NA,NA,NA
+,1,2020-2022,NA,2020-2022,NA
+,1,V5,NA,NA,NA

@@ -39,8 +39,16 @@ The functions in `Source/` read each ENDES module and are called from `0_Import_
 Tables and figures are saved in `Tables/` and `Figures/`. The script `R/extract_results.R` copies
 the values of the output tables to CSV files in `results/`, which are used to write the manuscript.
 
-The code is shared as it was used for the analyses reported in the manuscript. Corrections or
-updates, if any, will be released as new versions of this repository.
+## Versions
+
+- **Version 1.0.0** (tag `v1.0.0`): the scripts above, exactly as run in 2024 (see `CHECKSUMS.sha256`).
+- **Version 2.0.0** (tag `v2.0.0`): the reanalysis reported in the manuscript, in `analysis_v2/`, with
+  aggregate results in `results_v2/`. It reproduces the 2024 results exactly before applying corrections
+  to the data handling (numeric codes instead of value labels, harmonised wealth index, parity), multiple
+  imputation for the reduced telephone questionnaire of 2020–2021, and M-estimation of the variance that
+  accounts for the estimated propensity score and the survey design. See `analysis_v2/README.md`.
+
+The 2024 scripts are kept unchanged; the reanalysis lives in its own folder.
 
 ## Data
 
@@ -51,8 +59,8 @@ RE516171, RECH0, RECH1 and RECH4 for each year and place the `.SAV` files in `Da
 
 ## Software
 
-R 4.3.2 with Quarto. Main packages: survey, WeightIt, cobalt, marginaleffects, tidyverse,
-gtsummary and flextable.
+Version 1.0.0: R 4.3.2 with Quarto. Main packages: survey, WeightIt, cobalt, marginaleffects, tidyverse,
+gtsummary and flextable. Version 2.0.0: R 4.6 with the packages pinned in `analysis_v2/renv.lock`.
 
 ## Contributions
 

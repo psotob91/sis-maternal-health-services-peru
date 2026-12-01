@@ -1,0 +1,18 @@
+scenario,spec
+S0,etnia=v1; wealth=v1; parity=v1; m15=v1; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C1_etnia,etnia=code; wealth=v1; parity=v1; m15=v1; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C2a_v191res,etnia=v1; wealth=z; parity=v1; m15=v1; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C2b_rank,etnia=v1; wealth=rank; parity=v1; m15=v1; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C2c_v190,etnia=v1; wealth=q; parity=v1; m15=v1; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C3_paridad,etnia=v1; wealth=v1; parity=bord; m15=v1; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C4_m15,etnia=v1; wealth=v1; parity=v1; m15=code; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C4b_m15_32,etnia=v1; wealth=v1; parity=v1; m15=code32; dead=FALSE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C5_fallec,etnia=v1; wealth=v1; parity=v1; m15=v1; dead=TRUE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+C6_estrato,etnia=v1; wealth=v1; parity=v1; m15=v1; dead=FALSE; strata=c6; anc=v1; pn=newborn; reduced=FALSE
+C7_apn_cal,etnia=v1; wealth=v1; parity=v1; m15=v1; dead=FALSE; strata=v1; anc=c7; pn=newborn; reduced=FALSE
+C8_pn_madre,etnia=v1; wealth=v1; parity=v1; m15=v1; dead=FALSE; strata=v1; anc=v1; pn=c8; reduced=FALSE
+S_all,etnia=code; wealth=rank; parity=bord; m15=code; dead=TRUE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+S_all_v191res,etnia=code; wealth=z; parity=bord; m15=code; dead=TRUE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+S_all_v190,etnia=code; wealth=q; parity=bord; m15=code; dead=TRUE; strata=v1; anc=v1; pn=newborn; reduced=FALSE
+S_all_C7C8,etnia=code; wealth=rank; parity=bord; m15=code; dead=TRUE; strata=v1; anc=c7; pn=c8; reduced=FALSE
+S_all_C9,etnia=code; wealth=rank; parity=bord; m15=code; dead=TRUE; strata=v1; anc=v1; pn=newborn; reduced=TRUE

@@ -1,0 +1,8 @@
+check,value
+(a) máx |dif RD| H=0 vs svyglm,1.728473986162271e-8
+(a) máx |dif EE RD| H=0 vs svyglm,2.3947954730374477e-10
+(a) máx dif relativa EE,1.2865065384700904e-9
+(a) máx |dif RD| vs 05_m1_naive (2016-2019),6.4822087697535835e-9
+(a) máx |dif EE| vs 05_m1_naive (2016-2019),3.708930385037945e-11
+H analítico vs d sum psi_mu0 / d beta numérico (máx dif rel),2.711537418633501e-10
+-A analítico vs d sum psi_beta / d beta numérico (máx dif rel),2.1161247717023126e-11

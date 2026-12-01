@@ -1,0 +1,505 @@
+year,module,var,var_label,present
+2016,REC0111,v013,Age 5-year groups,TRUE
+2016,REC0111,v015,Result of individual interview,TRUE
+2016,REC0111,v024,Region,TRUE
+2016,REC0111,v025,Type of place of residence,TRUE
+2016,REC0111,v026,De facto place of residence,TRUE
+2016,REC0111,v106,Highest educational level,TRUE
+2016,REC0111,v131,Ethnicity,TRUE
+2016,REC0111,v190,Wealth index,TRUE
+2016,REC0111,v022,Estrato,TRUE
+2016,REC0111,v023,Sample domain,TRUE
+2016,REC41,midx,Index to birth history,TRUE
+2016,REC41,m2a,Prenatal: doctor,TRUE
+2016,REC41,m2b,Prenatal: nurse/midwife,TRUE
+2016,REC41,m2c,Prenatal: obstetrician,TRUE
+2016,REC41,m2d,Prenatal: health specialist (Technical Nurse),TRUE
+2016,REC41,m2e,Prenatal: health worker,TRUE
+2016,REC41,m2f,Prenatal: trained birth att.,TRUE
+2016,REC41,m2g,Prenatal: trad.birth attendant,TRUE
+2016,REC41,m2h,Prenatal: relative,TRUE
+2016,REC41,m2i,Prenatal: CS other person,TRUE
+2016,REC41,m2j,Prenatal: CS other person,TRUE
+2016,REC41,m2k,Prenatal: other resp (uncoded),TRUE
+2016,REC41,m2l,Prenatal: CS other,TRUE
+2016,REC41,m2m,Prenatal: CS other,TRUE
+2016,REC41,m2n,Prenatal: no one,TRUE
+2016,REC41,m3a,Assistance: doctor,TRUE
+2016,REC41,m3b,Assistance: nurse/midwife,TRUE
+2016,REC41,m3c,Assistance: obstetrician,TRUE
+2016,REC41,m3d,Assistance: health specialist (Tecnical Nurse),TRUE
+2016,REC41,m3e,Assistance: health worker,TRUE
+2016,REC41,m3f,Assistance: trained birth att.,TRUE
+2016,REC41,m3g,Assistance: trad.birth attend.,TRUE
+2016,REC41,m3h,"Assistance: relative, friend",TRUE
+2016,REC41,m3i,Assistance: CS other person,TRUE
+2016,REC41,m3j,Assistance: CS other person,TRUE
+2016,REC41,m3k,Assistance: other resp (uncod),TRUE
+2016,REC41,m3l,Assistance: CS other,TRUE
+2016,REC41,m3m,Assistance: CS other,TRUE
+2016,REC41,m3n,Assistance: no one,TRUE
+2016,REC41,m13,Timing of 1st antenatal check,TRUE
+2016,REC41,m14,Antenatal visits for pregnancy,TRUE
+2016,REC41,m15,Place of delivery,TRUE
+2016,REC41,m62,Anyone checked respondent health before discharge,TRUE
+2016,REC41,m63,How long before discharging resondent health check took place,TRUE
+2016,REC41,m64,Who checked respondent health before discharge,TRUE
+2016,REC41,m65,NA,FALSE
+2016,REC41,m66,After discharge/delivery at home anyone checked respondent health,TRUE
+2016,REC41,m67,How long after discharge/delivery at home respondent health check took place,TRUE
+2016,REC41,m68,Who checked respondent health after discharge/delivery at home,TRUE
+2016,REC41,m70,Baby postnatal check within 2 months,TRUE
+2016,REC41,m71,How long after delivery postnatal check took place,TRUE
+2016,REC41,m72,Who performed postnatal checkup,TRUE
+2016,REC41,m73,Where was the baby checked for the first time,TRUE
+2016,REC42,v481,Covered by health insurance,TRUE
+2016,REC42,v481a,Health insurance type: mutual/community organization,TRUE
+2016,REC42,v481b,Health insurance type: provided by employer,TRUE
+2016,REC42,v481c,Health insurance type: social security,TRUE
+2016,REC42,v481d,Health insurance type: private/commercial purchased,TRUE
+2016,REC42,v481e,Health insurance type: ESSALUD/IPSS,TRUE
+2016,REC42,v481f,Health insurance type: Armed forces/police,TRUE
+2016,REC42,v481g,Health insurance type: integral health insurance,TRUE
+2016,REC42,v481h,Health insurance type: health insurance provider,TRUE
+2016,REC42,v481x,Health insurance type: other,TRUE
+2016,RE516171,v502,Currently/formerly/never marr.,TRUE
+2016,RE516171,v731,Worked in last 12 months,TRUE
+2016,RE516171,v705,Partner's occupation,TRUE
+2016,RE516171,v701,Partner's education level,TRUE
+2016,REC21,b0,Child is twin,TRUE
+2016,REC21,b4,Sex of child,TRUE
+2016,REC21,b5,Child is alive,TRUE
+2016,REC21,b8,Current age of child,TRUE
+2016,REC21,bord,Birth order number,TRUE
+2017,REC0111,v013,Age 5-year groups,TRUE
+2017,REC0111,v015,Result of individual interview,TRUE
+2017,REC0111,v024,Region,TRUE
+2017,REC0111,v025,Type of place of residence,TRUE
+2017,REC0111,v026,De facto place of residence,TRUE
+2017,REC0111,v106,Highest educational level,TRUE
+2017,REC0111,v131,Ethnicity,TRUE
+2017,REC0111,v190,Wealth index,TRUE
+2017,REC0111,v022,Sample stratum number,TRUE
+2017,REC0111,v023,Sample domain,TRUE
+2017,REC41,midx,Index to birth history,TRUE
+2017,REC41,m2a,Prenatal: doctor,TRUE
+2017,REC41,m2b,Prenatal: nurse/midwife,TRUE
+2017,REC41,m2c,Prenatal: obstetrician,TRUE
+2017,REC41,m2d,Prenatal: health specialist (Technical Nurse),TRUE
+2017,REC41,m2e,Prenatal: health worker,TRUE
+2017,REC41,m2f,Prenatal: trained birth att.,TRUE
+2017,REC41,m2g,Prenatal: trad.birth attendant,TRUE
+2017,REC41,m2h,Prenatal: relative,TRUE
+2017,REC41,m2i,Prenatal: CS other person,TRUE
+2017,REC41,m2j,Prenatal: CS other person,TRUE
+2017,REC41,m2k,Prenatal: other resp (uncoded),TRUE
+2017,REC41,m2l,Prenatal: CS other,TRUE
+2017,REC41,m2m,Prenatal: CS other,TRUE
+2017,REC41,m2n,Prenatal: no one,TRUE
+2017,REC41,m3a,Assistance: doctor,TRUE
+2017,REC41,m3b,Assistance: nurse/midwife,TRUE
+2017,REC41,m3c,Assistance: obstetrician,TRUE
+2017,REC41,m3d,Assistance: health specialist (Tecnical Nurse),TRUE
+2017,REC41,m3e,Assistance: health worker,TRUE
+2017,REC41,m3f,Assistance: trained birth att.,TRUE
+2017,REC41,m3g,Assistance: trad.birth attend.,TRUE
+2017,REC41,m3h,"Assistance: relative, friend",TRUE
+2017,REC41,m3i,Assistance: CS other person,TRUE
+2017,REC41,m3j,Assistance: CS other person,TRUE
+2017,REC41,m3k,Assistance: other resp (uncod),TRUE
+2017,REC41,m3l,Assistance: CS other,TRUE
+2017,REC41,m3m,Assistance: CS other,TRUE
+2017,REC41,m3n,Assistance: no one,TRUE
+2017,REC41,m13,Timing of 1st antenatal check,TRUE
+2017,REC41,m14,Antenatal visits for pregnancy,TRUE
+2017,REC41,m15,Place of delivery,TRUE
+2017,REC41,m62,Anyone checked respondent health before discharge,TRUE
+2017,REC41,m63,How long before discharging resondent health check took place,TRUE
+2017,REC41,m64,Who checked respondent health before discharge,TRUE
+2017,REC41,m65,NA,FALSE
+2017,REC41,m66,After discharge/delivery at home anyone checked respondent health,TRUE
+2017,REC41,m67,How long after discharge/delivery at home respondent health check took place,TRUE
+2017,REC41,m68,Who checked respondent health after discharge/delivery at home,TRUE
+2017,REC41,m70,Baby postnatal check within 2 months,TRUE
+2017,REC41,m71,How long after delivery postnatal check took place,TRUE
+2017,REC41,m72,Who performed postnatal checkup,TRUE
+2017,REC41,m73,Where was the baby checked for the first time,TRUE
+2017,REC42,v481,Covered by health insurance,TRUE
+2017,REC42,v481a,Health insurance type: mutual/community organization,TRUE
+2017,REC42,v481b,Health insurance type: provided by employer,TRUE
+2017,REC42,v481c,Health insurance type: social security,TRUE
+2017,REC42,v481d,Health insurance type: private/commercial purchased,TRUE
+2017,REC42,v481e,Health insurance type: ESSALUD/IPSS,TRUE
+2017,REC42,v481f,Health insurance type: Armed forces/police,TRUE
+2017,REC42,v481g,Health insurance type: integral health insurance,TRUE
+2017,REC42,v481h,Health insurance type: health insurance provider,TRUE
+2017,REC42,v481x,Health insurance type: other,TRUE
+2017,RE516171,v502,Currently/formerly/never marr.,TRUE
+2017,RE516171,v731,Worked in last 12 months,TRUE
+2017,RE516171,v705,0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 98,TRUE
+2017,RE516171,v701,Partner's education level,TRUE
+2017,REC21,b0,Child is twin,TRUE
+2017,REC21,b4,Sex of child,TRUE
+2017,REC21,b5,Child is alive,TRUE
+2017,REC21,b8,Current age of child,TRUE
+2017,REC21,bord,Birth order number,TRUE
+2018,REC0111,v013,Grupos de edades quinquenales,TRUE
+2018,REC0111,v015,Resultado de entrevista individual,TRUE
+2018,REC0111,v024,Región,TRUE
+2018,REC0111,v025,Tipo de lugar de residencia,TRUE
+2018,REC0111,v026,Lugar de residencia de facto,TRUE
+2018,REC0111,v106,Máximo nivel de educación,TRUE
+2018,REC0111,v131,Etnicidad,TRUE
+2018,REC0111,v190,Índice de riqueza,TRUE
+2018,REC0111,v022,Estrato,TRUE
+2018,REC0111,v023,Dominio de la muestra,TRUE
+2018,REC41,midx,Índice de historia de nacimiento,TRUE
+2018,REC41,m2a,Prenatal: médico,TRUE
+2018,REC41,m2b,Prenatal: enfemera,TRUE
+2018,REC41,m2c,Prenatal: obstetra,TRUE
+2018,REC41,m2d,Prenatal: Tecnico en enfermeria,TRUE
+2018,REC41,m2e,Prenatal: Promotor de salud,TRUE
+2018,REC41,m2f,Prenatal: entrenado para atención de nacimiento,TRUE
+2018,REC41,m2g,"Prenatal: Comadrona, partera",TRUE
+2018,REC41,m2h,Prenatal: pariente,TRUE
+2018,REC41,m2i,Prenatal: CS otra persona,TRUE
+2018,REC41,m2j,Prenatal: CS otro,TRUE
+2018,REC41,m2k,Prenatal: otro respondiente (sin código),TRUE
+2018,REC41,m2l,Prenatal: CS otro,TRUE
+2018,REC41,m2m,Prenatal: CS otro,TRUE
+2018,REC41,m2n,Prenatal: nadie,TRUE
+2018,REC41,m3a,Asistencia: Médico,TRUE
+2018,REC41,m3b,"Asistencia: enfermera, partera",TRUE
+2018,REC41,m3c,Asistencia: obstetra,TRUE
+2018,REC41,m3d,Asistencia: especialista en salud (sanitario),TRUE
+2018,REC41,m3e,Asistencia: trabajador de salud,TRUE
+2018,REC41,m3f,Asistencia: entrenado para atención de nacimiento,TRUE
+2018,REC41,m3g,Asistencia: trad. para atención de nacimiento,TRUE
+2018,REC41,m3h,"Asistencia: pariente, amigo",TRUE
+2018,REC41,m3i,Asistencia: CS otra persona,TRUE
+2018,REC41,m3j,Asistencia: CS otra persona,TRUE
+2018,REC41,m3k,Asistencia: otro  respondiente (sin código),TRUE
+2018,REC41,m3l,Asistencia: CS otro,TRUE
+2018,REC41,m3m,Asistencia: CS otro,TRUE
+2018,REC41,m3n,Asistencia: nadie,TRUE
+2018,REC41,m13,Tiempo en el primer control prenatal,TRUE
+2018,REC41,m14,Visitas prenatales para el embarazo,TRUE
+2018,REC41,m15,Lugar de parto,TRUE
+2018,REC41,m62,Alguien le hizo un chequeo médico después del parto,TRUE
+2018,REC41,m63,Cuanto tiempo después del parto tuvo lugar su chequeo médico,TRUE
+2018,REC41,m64,Quien hizo el control después del parto,TRUE
+2018,REC41,m65,NA,FALSE
+2018,REC41,m66,"Después del parto, en casa alguien la examino",TRUE
+2018,REC41,m67,Cuanto tiempo después del parto la examinaron en casa,TRUE
+2018,REC41,m68,Quien la examino en casa después del parto,TRUE
+2018,REC41,m70,Control postnatal del bebé dentro de 2 meses,TRUE
+2018,REC41,m71,Cuanto tiempo después del parto se realizó el chequeo postnatal,TRUE
+2018,REC41,m72,Quien hizo el chequeo postnatal,TRUE
+2018,REC41,m73,Donde le hicieron el chequeo por primera vez,TRUE
+2018,REC42,v481,Cobertura de seguro de salud,TRUE
+2018,REC42,v481a,"Tipo de seguro de salud: mutual, organización de comunidad",TRUE
+2018,REC42,v481b,Tipo de seguro de salud: dado por el empleador,TRUE
+2018,REC42,v481c,Tipo de seguro de salud: seguro social,TRUE
+2018,REC42,v481d,"Tipo de seguro de salud: compra privado, comercial",TRUE
+2018,REC42,v481e,"Tipo de seguro de salud: ESSALUD,IPSS",TRUE
+2018,REC42,v481f,"Tipo de seguro de salud: Fuerzas Armadas, Policía",TRUE
+2018,REC42,v481g,Tipo de seguro de salud: seguro integral de salud,TRUE
+2018,REC42,v481h,Tipo de seguro de salud: proveedor de seguro de salud,TRUE
+2018,REC42,v481x,Tipo de seguro de salud: otro,TRUE
+2018,RE516171,v502,Actualmente/anteriormente/nunca casada,TRUE
+2018,RE516171,v731,Trabajo en los últimos 12 meses,TRUE
+2018,RE516171,v705,Ocupación del compañero,TRUE
+2018,RE516171,v701,Nivel educativo de compañero,TRUE
+2018,REC21,b0,Parto múltiple,TRUE
+2018,REC21,b4,Sexo del hijo,TRUE
+2018,REC21,b5,Niño esta vivo,TRUE
+2018,REC21,b8,Edad actual del niño,TRUE
+2018,REC21,bord,Número de orden de nacimiento,TRUE
+2019,REC0111,v013,Edad actual por grupos de 5 años,TRUE
+2019,REC0111,v015,Resultado entrevista individual,TRUE
+2019,REC0111,v024,Región,TRUE
+2019,REC0111,v025,Tipo de lugar de residencia,TRUE
+2019,REC0111,v026,El lugar de residencia en el que se entrevistó - De Facto,TRUE
+2019,REC0111,v106,Nivel educativo más alto,TRUE
+2019,REC0111,v131,Etnicidad,TRUE
+2019,REC0111,v190,Índice de riqueza,TRUE
+2019,REC0111,v022,Estratos,TRUE
+2019,REC0111,v023,Dominio de ejemplo - Departamento,TRUE
+2019,REC41,midx,Orden de historia de nacimiento,TRUE
+2019,REC41,m2a,La chequeó en su control prenatal: Médico,TRUE
+2019,REC41,m2b,La chequeó en su control prenatal: Enfermera,TRUE
+2019,REC41,m2c,La chequeó en su control prenatal: Obstetra,TRUE
+2019,REC41,m2d,La chequeó en su control prenatal: Técnico en enfermería,TRUE
+2019,REC41,m2e,La chequeó en su control prenatal: Promotor de salud,TRUE
+2019,REC41,m2f,La chequeó en su control prenatal: Asistente de parto entrenado,TRUE
+2019,REC41,m2g,La chequeó en su control prenatal: Comadrona/partera,TRUE
+2019,REC41,m2h,La chequeó en su control prenatal: Relativo (no estándar y rara vez se usa),TRUE
+2019,REC41,m2i,La chequeó en su control prenatal: CS otra persona,TRUE
+2019,REC41,m2j,La chequeó en su control prenatal: CS otra persona,TRUE
+2019,REC41,m2k,La chequeó en su control prenatal: Otro,TRUE
+2019,REC41,m2l,La chequeó en su control prenatal: CS otro,TRUE
+2019,REC41,m2m,La chequeó en su control prenatal: CS otro,TRUE
+2019,REC41,m2n,La chequeó en su control prenatal: Nadie,TRUE
+2019,REC41,m3a,La atendió en el parto: Médico,TRUE
+2019,REC41,m3b,La atendió en el parto: Enfermera,TRUE
+2019,REC41,m3c,La atendió en el parto: Obstetra,TRUE
+2019,REC41,m3d,La atendió en el parto: Técnico en enfermería,TRUE
+2019,REC41,m3e,La atendió en el parto: Promotor de salud,TRUE
+2019,REC41,m3f,La atendió en el parto: Asistente de parto entrenado,TRUE
+2019,REC41,m3g,La atendió en el parto: Comadrona/partera,TRUE
+2019,REC41,m3h,La atendió en el parto: Familiar,TRUE
+2019,REC41,m3i,La atendió en el parto: CS otra persona,TRUE
+2019,REC41,m3j,La atendió en el parto: CS otra persona,TRUE
+2019,REC41,m3k,La atendió en el parto: Otro,TRUE
+2019,REC41,m3l,La atendió en el parto: CS otro,TRUE
+2019,REC41,m3m,La atendió en el parto: CS otro,TRUE
+2019,REC41,m3n,La atendió en el parto: Nadie,TRUE
+2019,REC41,m13,Momento del primer control prenatal,TRUE
+2019,REC41,m14,Visitas prenatales por embarazo,TRUE
+2019,REC41,m15,Lugar del parto,TRUE
+2019,REC41,m62,Alguien verificó su salud antes del alta,TRUE
+2019,REC41,m63,Cuánto tiempo antes del parto se realizó un control de salud,TRUE
+2019,REC41,m64,Quién verificó la salud de los encuestados antes del alta,TRUE
+2019,REC41,m65,NA,FALSE
+2019,REC41,m66,Después del parto tuvo algún chequeo o revisiòn médica,TRUE
+2019,REC41,m67,Cuánto tiempo después del parto se realizó su primer chequeo o revisiòn médica,TRUE
+2019,REC41,m68,Quién le realizó su chequeo o revisión médica después del parto,TRUE
+2019,REC41,m70,Durante el primer mes le hicieron al bebe algún control o revisión médica,TRUE
+2019,REC41,m71,Cuánto tiempo después del parto se realizó el control postnatal,TRUE
+2019,REC41,m72,Quién realizó el control posnatal,TRUE
+2019,REC41,m73,Dónde le hicieron el chequeo o revisión médica al bebé por primera vez,TRUE
+2019,REC42,v481,Cobertura de seguro de salud,TRUE
+2019,REC42,v481a,Tipo de seguro de salud: organización mutual/comunitaria,TRUE
+2019,REC42,v481b,Tipo de seguro de salud: proporcionado por el empleador,TRUE
+2019,REC42,v481c,Tipo de seguro de salud: seguridad social,TRUE
+2019,REC42,v481d,Tipo de seguro de salud: privado,TRUE
+2019,REC42,v481e,Tipo de seguro de salud: ESSALUD/IPSS,TRUE
+2019,REC42,v481f,Tipo de seguro de salud: fuerzas armadas/policiales,TRUE
+2019,REC42,v481g,Tipo de seguro de salud: Seguro Integral de Salud,TRUE
+2019,REC42,v481h,Tipo de seguro de salud: entidad prestadora de salud,TRUE
+2019,REC42,v481x,Tipo de seguro de salud: otro,TRUE
+2019,RE516171,v502,"Actualmente, antes o nunca sacada",TRUE
+2019,RE516171,v731,Trabajó en los últimos 12 meses,TRUE
+2019,RE516171,v705,Grupos de ocupación del esposo/compañero estandarizados,TRUE
+2019,RE516171,v701,Nivel de educacion del esposo/compañero,TRUE
+2019,REC21,b0,El nacimiento fue parto ùnico o mùltiple,TRUE
+2019,REC21,b4,Sexo del niño,TRUE
+2019,REC21,b5,El niño está vivo,TRUE
+2019,REC21,b8,Edad actual del niño,TRUE
+2019,REC21,bord,Número de orden en la historia de nacimiento,TRUE
+2020,REC0111,v013,Edad actual por grupos de 5 años,TRUE
+2020,REC0111,v015,Resultado entrevista individual,TRUE
+2020,REC0111,v024,Región,TRUE
+2020,REC0111,v025,Tipo de lugar de residencia,TRUE
+2020,REC0111,v026,El lugar de residencia en el que se entrevistó - De Facto,TRUE
+2020,REC0111,v106,Nivel educativo más alto,TRUE
+2020,REC0111,v131,Etnicidad,TRUE
+2020,REC0111,v190,Índice de riqueza,TRUE
+2020,REC0111,v022,Estratos,TRUE
+2020,REC0111,v023,Dominio de ejemplo - Departamento,TRUE
+2020,REC41,midx,Orden de historia de nacimiento,TRUE
+2020,REC41,m2a,La chequeó en su control prenatal: Médico,TRUE
+2020,REC41,m2b,La chequeó en su control prenatal: Enfermera,TRUE
+2020,REC41,m2c,La chequeó en su control prenatal: Obstetra,TRUE
+2020,REC41,m2d,La chequeó en su control prenatal: Técnico en enfermería,TRUE
+2020,REC41,m2e,La chequeó en su control prenatal: Promotor de salud,TRUE
+2020,REC41,m2f,La chequeó en su control prenatal: Asistente de parto entrenado,TRUE
+2020,REC41,m2g,La chequeó en su control prenatal: Comadrona/partera,TRUE
+2020,REC41,m2h,La chequeó en su control prenatal: Relativo (no estándar y rara vez se usa),TRUE
+2020,REC41,m2i,La chequeó en su control prenatal: CS otra persona,TRUE
+2020,REC41,m2j,La chequeó en su control prenatal: CS otra persona,TRUE
+2020,REC41,m2k,La chequeó en su control prenatal: Otro,TRUE
+2020,REC41,m2l,La chequeó en su control prenatal: CS otro,TRUE
+2020,REC41,m2m,La chequeó en su control prenatal: CS otro,TRUE
+2020,REC41,m2n,La chequeó en su control prenatal: Nadie,TRUE
+2020,REC41,m3a,La atendió en el parto: Médico,TRUE
+2020,REC41,m3b,La atendió en el parto: Enfermera,TRUE
+2020,REC41,m3c,La atendió en el parto: Obstetra,TRUE
+2020,REC41,m3d,La atendió en el parto: Técnico en enfermería,TRUE
+2020,REC41,m3e,La atendió en el parto: Promotor de salud,TRUE
+2020,REC41,m3f,La atendió en el parto: Asistente de parto entrenado,TRUE
+2020,REC41,m3g,La atendió en el parto: Comadrona/partera,TRUE
+2020,REC41,m3h,La atendió en el parto: Familiar,TRUE
+2020,REC41,m3i,La atendió en el parto: CS otra persona,TRUE
+2020,REC41,m3j,La atendió en el parto: CS otra persona,TRUE
+2020,REC41,m3k,La atendió en el parto: Otro,TRUE
+2020,REC41,m3l,La atendió en el parto: CS otro,TRUE
+2020,REC41,m3m,La atendió en el parto: CS otro,TRUE
+2020,REC41,m3n,La atendió en el parto: Nadie,TRUE
+2020,REC41,m13,Momento del primer control prenatal,TRUE
+2020,REC41,m14,Visitas prenatales por embarazo,TRUE
+2020,REC41,m15,Lugar del parto,TRUE
+2020,REC41,m62,Alguien verificó su salud antes del alta,TRUE
+2020,REC41,m63,Cuánto tiempo antes del parto se realizó un control de salud,TRUE
+2020,REC41,m64,Quién verificó la salud de los encuestados antes del alta,TRUE
+2020,REC41,m65,NA,FALSE
+2020,REC41,m66,Después del parto tuvo algún chequeo o revisiòn médica,TRUE
+2020,REC41,m67,Cuánto tiempo después del parto se realizó su primer chequeo o revisiòn médica,TRUE
+2020,REC41,m68,Quién le realizó su chequeo o revisión médica después del parto,TRUE
+2020,REC41,m70,Durante el primer mes le hicieron al bebe algún control o revisión médica,TRUE
+2020,REC41,m71,Cuánto tiempo después del parto se realizó el control postnatal,TRUE
+2020,REC41,m72,Quién realizó el control posnatal,TRUE
+2020,REC41,m73,Dónde le hicieron el chequeo o revisión médica al bebé por primera vez,TRUE
+2020,REC42,v481,Cobertura de seguro de salud,TRUE
+2020,REC42,v481a,Tipo de seguro de salud: organización mutual/comunitaria,TRUE
+2020,REC42,v481b,Tipo de seguro de salud: proporcionado por el empleador,TRUE
+2020,REC42,v481c,Tipo de seguro de salud: seguridad social,TRUE
+2020,REC42,v481d,Tipo de seguro de salud: privado,TRUE
+2020,REC42,v481e,Tipo de seguro de salud: ESSALUD/IPSS,TRUE
+2020,REC42,v481f,Tipo de seguro de salud: fuerzas armadas/policiales,TRUE
+2020,REC42,v481g,Tipo de seguro de salud: Seguro Integral de Salud,TRUE
+2020,REC42,v481h,Tipo de seguro de salud: entidad prestadora de salud,TRUE
+2020,REC42,v481x,Tipo de seguro de salud: otro,TRUE
+2020,RE516171,v502,"Actualmente, antes o nunca sacada",TRUE
+2020,RE516171,v731,Trabajó en los últimos 12 meses,TRUE
+2020,RE516171,v705,Grupos de ocupación del esposo/compañero estandarizados,TRUE
+2020,RE516171,v701,Nivel de educacion del esposo/compañero,TRUE
+2020,REC21,b0,El nacimiento fue parto ùnico o mùltiple,TRUE
+2020,REC21,b4,Sexo del niño,TRUE
+2020,REC21,b5,El niño está vivo,TRUE
+2020,REC21,b8,Edad actual del niño,TRUE
+2020,REC21,bord,Número de orden en la historia de nacimiento,TRUE
+2021,REC0111,v013,Edad actual por grupos de 5 años,TRUE
+2021,REC0111,v015,Resultado entrevista individual,TRUE
+2021,REC0111,v024,Región,TRUE
+2021,REC0111,v025,Tipo de lugar de residencia,TRUE
+2021,REC0111,v026,El lugar de residencia en el que se entrevistó - De Facto,TRUE
+2021,REC0111,v106,Nivel educativo más alto,TRUE
+2021,REC0111,v131,Etnicidad,TRUE
+2021,REC0111,v190,Índice de riqueza,TRUE
+2021,REC0111,v022,Estratos,TRUE
+2021,REC0111,v023,Dominio de ejemplo - Departamento,TRUE
+2021,REC41,midx,Orden de historia de nacimiento,TRUE
+2021,REC41,m2a,La chequeó en su control prenatal: Médico,TRUE
+2021,REC41,m2b,La chequeó en su control prenatal: Enfermera,TRUE
+2021,REC41,m2c,La chequeó en su control prenatal: Obstetra,TRUE
+2021,REC41,m2d,La chequeó en su control prenatal: Técnico en enfermería,TRUE
+2021,REC41,m2e,La chequeó en su control prenatal: Promotor de salud,TRUE
+2021,REC41,m2f,La chequeó en su control prenatal: Asistente de parto entrenado,TRUE
+2021,REC41,m2g,La chequeó en su control prenatal: Comadrona/partera,TRUE
+2021,REC41,m2h,La chequeó en su control prenatal: Relativo (no estándar y rara vez se usa),TRUE
+2021,REC41,m2i,La chequeó en su control prenatal: CS otra persona,TRUE
+2021,REC41,m2j,La chequeó en su control prenatal: CS otra persona,TRUE
+2021,REC41,m2k,La chequeó en su control prenatal: Otro,TRUE
+2021,REC41,m2l,La chequeó en su control prenatal: CS otro,TRUE
+2021,REC41,m2m,La chequeó en su control prenatal: CS otro,TRUE
+2021,REC41,m2n,La chequeó en su control prenatal: Nadie,TRUE
+2021,REC41,m3a,La atendió en el parto: Médico,TRUE
+2021,REC41,m3b,La atendió en el parto: Enfermera,TRUE
+2021,REC41,m3c,La atendió en el parto: Obstetra,TRUE
+2021,REC41,m3d,La atendió en el parto: Técnico en enfermería,TRUE
+2021,REC41,m3e,La atendió en el parto: Promotor de salud,TRUE
+2021,REC41,m3f,La atendió en el parto: Asistente de parto entrenado,TRUE
+2021,REC41,m3g,La atendió en el parto: Comadrona/partera,TRUE
+2021,REC41,m3h,La atendió en el parto: Familiar,TRUE
+2021,REC41,m3i,La atendió en el parto: CS otra persona,TRUE
+2021,REC41,m3j,La atendió en el parto: CS otra persona,TRUE
+2021,REC41,m3k,La atendió en el parto: Otro,TRUE
+2021,REC41,m3l,La atendió en el parto: CS otro,TRUE
+2021,REC41,m3m,La atendió en el parto: CS otro,TRUE
+2021,REC41,m3n,La atendió en el parto: Nadie,TRUE
+2021,REC41,m13,Momento del primer control prenatal,TRUE
+2021,REC41,m14,Visitas prenatales por embarazo,TRUE
+2021,REC41,m15,Lugar del parto,TRUE
+2021,REC41,m62,Alguien verificó su salud antes del alta,TRUE
+2021,REC41,m63,Cuánto tiempo antes del parto se realizó un control de salud,TRUE
+2021,REC41,m64,Quién verificó la salud de los encuestados antes del alta,TRUE
+2021,REC41,m65,NA,FALSE
+2021,REC41,m66,Después del parto tuvo algún chequeo o revisiòn médica,TRUE
+2021,REC41,m67,Cuánto tiempo después del parto se realizó su primer chequeo o revisiòn médica,TRUE
+2021,REC41,m68,Quién le realizó su chequeo o revisión médica después del parto,TRUE
+2021,REC41,m70,Durante el primer mes le hicieron al bebe algún control o revisión médica,TRUE
+2021,REC41,m71,Cuánto tiempo después del parto se realizó el control postnatal,TRUE
+2021,REC41,m72,Quién realizó el control posnatal,TRUE
+2021,REC41,m73,Dónde le hicieron el chequeo o revisión médica al bebé por primera vez,TRUE
+2021,REC42,v481,Cobertura de seguro de salud,TRUE
+2021,REC42,v481a,Tipo de seguro de salud: organización mutual/comunitaria,TRUE
+2021,REC42,v481b,Tipo de seguro de salud: proporcionado por el empleador,TRUE
+2021,REC42,v481c,Tipo de seguro de salud: seguridad social,TRUE
+2021,REC42,v481d,Tipo de seguro de salud: privado,TRUE
+2021,REC42,v481e,Tipo de seguro de salud: ESSALUD/IPSS,TRUE
+2021,REC42,v481f,Tipo de seguro de salud: fuerzas armadas/policiales,TRUE
+2021,REC42,v481g,Tipo de seguro de salud: Seguro Integral de Salud,TRUE
+2021,REC42,v481h,Tipo de seguro de salud: entidad prestadora de salud,TRUE
+2021,REC42,v481x,Tipo de seguro de salud: otro,TRUE
+2021,RE516171,v502,Actualmente/anteriormente/nunca casada,TRUE
+2021,RE516171,v731,Trabajo en los últimos 12 meses,TRUE
+2021,RE516171,v705,Grupos de ocupación del esposo/compañero estandarizados,TRUE
+2021,RE516171,v701,Nivel educativo del compañero,TRUE
+2021,REC21,b0,El nacimiento fue parto ùnico o mùltiple,TRUE
+2021,REC21,b4,Sexo del niño,TRUE
+2021,REC21,b5,El niño está vivo,TRUE
+2021,REC21,b8,Edad actual del niño,TRUE
+2021,REC21,bord,Número de orden en la historia de nacimiento,TRUE
+2022,REC0111,v013,Edad actual por grupos de 5 años,TRUE
+2022,REC0111,v015,Resultado entrevista individual,TRUE
+2022,REC0111,v024,Región,TRUE
+2022,REC0111,v025,Tipo de lugar de residencia,TRUE
+2022,REC0111,v026,El lugar de residencia en el que se entrevistó - De Facto,TRUE
+2022,REC0111,v106,Nivel educativo más alto,TRUE
+2022,REC0111,v131,Etnicidad,TRUE
+2022,REC0111,v190,Índice de riqueza,TRUE
+2022,REC0111,v022,Estratos,TRUE
+2022,REC0111,v023,Dominio de ejemplo - Departamento,TRUE
+2022,REC41,midx,Orden de historia de nacimiento,TRUE
+2022,REC41,m2a,La chequeó en su control prenatal: Médico,TRUE
+2022,REC41,m2b,La chequeó en su control prenatal: Enfermera,TRUE
+2022,REC41,m2c,La chequeó en su control prenatal: Obstetra,TRUE
+2022,REC41,m2d,La chequeó en su control prenatal: Técnico en enfermería,TRUE
+2022,REC41,m2e,La chequeó en su control prenatal: Promotor de salud,TRUE
+2022,REC41,m2f,La chequeó en su control prenatal: Asistente de parto entrenado,TRUE
+2022,REC41,m2g,La chequeó en su control prenatal: Comadrona/partera,TRUE
+2022,REC41,m2h,La chequeó en su control prenatal: Relativo (no estándar y rara vez se usa),TRUE
+2022,REC41,m2i,La chequeó en su control prenatal: CS otra persona,TRUE
+2022,REC41,m2j,La chequeó en su control prenatal: CS otra persona,TRUE
+2022,REC41,m2k,La chequeó en su control prenatal: Otro,TRUE
+2022,REC41,m2l,La chequeó en su control prenatal: CS otro,TRUE
+2022,REC41,m2m,La chequeó en su control prenatal: CS otro,TRUE
+2022,REC41,m2n,La chequeó en su control prenatal: Nadie,TRUE
+2022,REC41,m3a,La atendió en el parto: Médico,TRUE
+2022,REC41,m3b,La atendió en el parto: Enfermera,TRUE
+2022,REC41,m3c,La atendió en el parto: Obstetra,TRUE
+2022,REC41,m3d,La atendió en el parto: Técnico en enfermería,TRUE
+2022,REC41,m3e,La atendió en el parto: Promotor de salud,TRUE
+2022,REC41,m3f,La atendió en el parto: Asistente de parto entrenado,TRUE
+2022,REC41,m3g,La atendió en el parto: Comadrona/partera,TRUE
+2022,REC41,m3h,La atendió en el parto: Familiar,TRUE
+2022,REC41,m3i,La atendió en el parto: CS otra persona,TRUE
+2022,REC41,m3j,La atendió en el parto: CS otra persona,TRUE
+2022,REC41,m3k,La atendió en el parto: Otro,TRUE
+2022,REC41,m3l,La atendió en el parto: CS otro,TRUE
+2022,REC41,m3m,La atendió en el parto: CS otro,TRUE
+2022,REC41,m3n,La atendió en el parto: Nadie,TRUE
+2022,REC41,m13,Momento del primer control prenatal,TRUE
+2022,REC41,m14,Visitas prenatales por embarazo,TRUE
+2022,REC41,m15,Lugar del parto,TRUE
+2022,REC41,m62,Alguien verificó su salud antes del alta,TRUE
+2022,REC41,m63,Cuánto tiempo antes del parto se realizó un control de salud,TRUE
+2022,REC41,m64,Quién verificó la salud de los encuestados antes del alta,TRUE
+2022,REC41,m65,NA,FALSE
+2022,REC41,m66,Después del parto tuvo algún chequeo o revisiòn médica,TRUE
+2022,REC41,m67,Cuánto tiempo después del parto se realizó su primer chequeo o revisiòn médica,TRUE
+2022,REC41,m68,Quién le realizó su chequeo o revisión médica después del parto,TRUE
+2022,REC41,m70,Durante el primer mes le hicieron al bebe algún control o revisión médica,TRUE
+2022,REC41,m71,Cuánto tiempo después del parto se realizó el control postnatal,TRUE
+2022,REC41,m72,Quién realizó el control posnatal,TRUE
+2022,REC41,m73,Dónde le hicieron el chequeo o revisión médica al bebé por primera vez,TRUE
+2022,REC42,v481,Cobertura de seguro de salud,TRUE
+2022,REC42,v481a,Tipo de seguro de salud: organización mutual/comunitaria,TRUE
+2022,REC42,v481b,Tipo de seguro de salud: proporcionado por el empleador,TRUE
+2022,REC42,v481c,Tipo de seguro de salud: seguridad social,TRUE
+2022,REC42,v481d,Tipo de seguro de salud: privado,TRUE
+2022,REC42,v481e,Tipo de seguro de salud: ESSALUD/IPSS,TRUE
+2022,REC42,v481f,Tipo de seguro de salud: fuerzas armadas/policiales,TRUE
+2022,REC42,v481g,Tipo de seguro de salud: Seguro Integral de Salud,TRUE
+2022,REC42,v481h,Tipo de seguro de salud: entidad prestadora de salud,TRUE
+2022,REC42,v481x,Tipo de seguro de salud: otro,TRUE
+2022,RE516171,v502,"Actualmente, antes o nunca sacada",TRUE
+2022,RE516171,v731,Trabajó en los últimos 12 meses,TRUE
+2022,RE516171,v705,Grupos de ocupación del esposo/compañero estandarizados,TRUE
+2022,RE516171,v701,Nivel de educacion del esposo/compañero,TRUE
+2022,REC21,b0,El nacimiento fue parto ùnico o mùltiple,TRUE
+2022,REC21,b4,Sexo del niño,TRUE
+2022,REC21,b5,El niño está vivo,TRUE
+2022,REC21,b8,Edad actual del niño,TRUE
+2022,REC21,bord,Número de orden en la historia de nacimiento,TRUE
