@@ -2,7 +2,7 @@
 # mujer x nacimiento con la exposición, los desenlaces, las covariables, los pesos y el diseño.
 # Además guarda el flujo de selección (results/flow.csv) y diagnósticos por año.
 #
-# Supuestos (verificados con results/code_tabs.csv, generado por 00b_tabulate_codes.R):
+# Supuestos (verificados con results/code_tabs.csv, generado por 01_tabulate_codes.R):
 #   - v131 (lengua materna) tiene listas de códigos distintas: 2016 1 castellano, 2 quechua,
 #     3 aymara, 4 otra indígena, 5 extranjera; 2017-2022 1 quechua, 2 aimara, 3-9 nativas,
 #     10 castellano, 11 portugués, 12 otra extranjera.

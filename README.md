@@ -1,64 +1,197 @@
 # SIS affiliation and use of maternal and perinatal health services in Peru (ENDES 2016–2022)
 
-This repository contains the R code and the aggregate results of the study:
+[![Code licence: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Results licence: CC BY 4.0](https://img.shields.io/badge/results-CC%20BY%204.0-blue.svg)](LICENSE-CC-BY-4.0.md)
 
-> Soto-Becerra P, Urrunaga-Pastor D, Castillo A, Espinola-Sánchez M, Segundo Paredes J,
-> Vera-Loyola E, Jumpa Santamaría M, Maguiña JL, Ugarte Ubilluz O. *Comprehensive Health
-> Insurance (SIS) affiliation and use of maternal and perinatal health services in Peru: a
-> propensity score-weighted analysis of cross-sectional national survey data, 2016–2022.*
+R code, aggregated results and figures of the study:
 
-The study estimates the effect of affiliation to Peru's Comprehensive Health Insurance (*Seguro Integral de
-Salud*, SIS), compared with having no health insurance, on antenatal, childbirth and postnatal care among women
-whose last child was 12 months old or younger. It uses inverse probability weighting within the complex survey
-design of the Demographic and Family Health Survey (ENDES), for the periods 2016–2019 and 2020–2022.
+> Soto-Becerra P, Urrunaga-Pastor D, Castillo A, Espinola-Sánchez M, Segundo Paredes J, Vera-Loyola E, Jumpa
+> Santamaría M, Maguiña JL, Ugarte Ubilluz O. *Comprehensive Health Insurance (SIS) affiliation and use of maternal and
+> perinatal health services in Peru: a propensity score-weighted analysis of cross-sectional national survey data,
+> 2016–2022.* Manuscript, 2026.
+
+With this repository and the public survey files you can obtain every estimate and figure of the article.
+
+## The study at a glance
+
+| | |
+|---|---|
+| **Question** | Effect of affiliation to the *Seguro Integral de Salud* (SIS), compared with no health insurance, on the use of antenatal, childbirth and newborn postnatal care |
+| **Data** | Demographic and Family Health Survey of Peru (ENDES), 2016–2022; cross-sectional, public |
+| **Population** | Women aged 15–49 years with a live birth in the 12 months before the interview who reported only SIS or no insurance: 13,413 in 2016–2019 and 9,855 in 2020–2022 |
+| **Comparison** | Affiliated only to SIS or without any insurance, at the interview |
+| **Outcomes** | Ten: antenatal visits (number; at least 1, 4 and 6), skilled birth attendance, delivery in a health facility, institutional delivery, and newborn check within 2, 7 and 30 days |
+| **Estimand** | Average effect in the affiliated (ATT): risk difference and risk ratio, in each period |
+| **Method** | Propensity score weights × survey weights; M-estimation variance that follows the survey design; multiple imputation of two covariates in 2020–2022 |
+| **Software** | R 4.6.0, with the package versions fixed by `renv` and the steps run by `targets` |
+| **Time to reproduce** | About 2 hours |
+
+The methods, their limitations, and the reasons and timing of the analysis decisions are in the article and in its
+Additional file 2.
 
 ## Contents
 
 | Path | Content |
 |---|---|
 | `_targets.R`, `analysis/pipeline.R` | Pipeline: which step depends on what |
-| `analysis/R/` | Analysis scripts, described in [`analysis/README.md`](analysis/README.md) |
-| `analysis/data_manifest.csv` | SHA-256 checksums of the 56 survey files used |
-| `analysis/check_results.R` | Compares regenerated results with the published ones |
-| `results/` | Aggregate results; `results/manuscript/` has the tables and figures of the article |
-| `renv.lock` | Versions of R and of every package |
+| `analysis/R/` | Analysis scripts, one per step, and shared functions; described in [`analysis/README.md`](analysis/README.md) |
+| `analysis/data_manifest.csv` | List of the 56 survey files with their SHA-256 checksums |
+| `analysis/check_results.R` | Compares the regenerated results with the published ones, number by number |
+| `docs/codebook.md` | Definition of every variable, names used in the files, and content of every result file |
+| `results/` | Aggregated results (CSV); `results/manuscript/` has the figures and formatted tables |
+| `renv.lock` | Versions of R and of the packages |
 
-## Reproduce the analysis
-
-1. **Software.** Install R 4.6.0 and clone this repository. Open R in its folder; `renv` starts by itself. Then run
-   `renv::restore()`, which installs the recorded package versions in a library of this project only. On Windows,
-   packages that are no longer distributed as binaries need [Rtools](https://cran.r-project.org/bin/windows/Rtools/).
-   The figures use the Arial font.
-2. **Data.** Download the ENDES modules REC0111, REC21, REC41, REC42, RE516171, RECH1, RECH23 and REC94 for each year
-   from 2016 to 2022 from the INEI portal (<https://proyectos.inei.gob.pe/microdatos/>), in SPSS format, and place them
-   in `Data/Raw/<year>/<MODULE>.sav`. To use another folder, or the ZIP files of the portal without extracting them, copy
-   `analysis/paths.example.yaml` to `analysis/paths.local.yaml` and edit it.
-3. **Run.** `targets::tar_make()` runs the whole analysis from the survey files (about two hours on a laptop, one step at a time).
-4. **Check.** `Rscript analysis/check_results.R` compares every number in the regenerated CSV files with the published
-   version.
-
-`targets` records the code, data, package versions and outputs of each step. A second `tar_make()` runs only the steps
-affected by a change, and `targets::tar_outdated()` lists them. Intermediate files, such as the multiple imputations,
-are never reused when something they depend on has changed. The survey files are compared with the checksums before
-anything runs; if INEI has replaced a file, the pipeline stops and names it (set the environment variable
-`ENDES_ALLOW_CHANGED=1` to continue). The random seed is fixed in `analysis/R/00_setup.R`.
+In the names of files and steps, `m2` is the propensity score model of the main analysis (the "refined model" of the
+article) and `m1` is the "initial model", reported as a sensitivity analysis.
 
 ## Data
 
-The survey microdata are public but are not included here: download them from INEI (step 2). Files with individual
-records are never versioned; this repository contains only code and aggregate results.
+| | |
+|---|---|
+| **Source** | Instituto Nacional de Estadística e Informática (INEI), Peru: <https://proyectos.inei.gob.pe/microdatos/> |
+| **Access** | Public, free and without registration. The survey files are anonymized |
+| **In this repository** | No. INEI distributes the microdata; no file with individual records is included here |
+| **Files used** | Eight SPSS files per year, 56 in total (360 MB), in 49 zip files of the portal (281 MB) |
+| **Exact versions** | [`analysis/data_manifest.csv`](analysis/data_manifest.csv): size and SHA-256 of each file |
+| **Variables** | [`docs/codebook.md`](docs/codebook.md) |
 
-## How to cite
+The address of each zip file is `https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/<survey>-Modulo<module>.zip`,
+with these codes:
 
-Cite the article and this code; `CITATION.cff` gives the reference (on GitHub, "Cite this repository").
+| Year | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
+|---|---|---|---|---|---|---|---|
+| **Survey** | 548 | 605 | 638 | 691 | 739 | 760 | 786 |
 
-## Contributions
+| File | RECH1 | RECH23 | REC0111 | REC21 | REC41, REC94 | REC42 | RE516171 |
+|---|---|---|---|---|---|---|---|
+| **Module, 2016–2019** | 64 | 65 | 66 | 67 | 69 | 70 | 71 |
+| **Module, 2020–2022** | 1629 | 1630 | 1631 | 1632 | 1633 | 1634 | 1635 |
 
-| Name | Affiliation | Role |
+For example, REC0111 of 2016 is in <https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo66.zip>.
+
+Extract the files and place them in `Data/Raw/<year>/<FILE>.sav`, for example `Data/Raw/2016/REC0111.sav`. To use another
+folder, or the zip files without extracting them, copy `analysis/paths.example.yaml` to `analysis/paths.local.yaml` and
+edit it.
+
+The files are compared with the checksums before anything runs. INEI sometimes replaces its files; if one is different,
+the pipeline stops and names it. To continue with the new file, set the environment variable `ENDES_ALLOW_CHANGED=1`;
+the results may then differ from the published ones.
+
+## Requirements
+
+- **R 4.6.0.** The packages are installed in step 1 with the versions of `renv.lock`. On Windows, a package without a
+  binary needs [Rtools](https://cran.r-project.org/bin/windows/Rtools/).
+- **Git**, to obtain the repository and to compare the results.
+- **Arial font**, for the figures.
+- **Computer.** 8 GB of memory and 2 GB of disk are enough.
+- **Internet** for step 1 and to obtain the survey files.
+
+The analysis was run on Windows 10 (4 cores, 32 GB of memory). It has not been tested on Linux or macOS.
+
+## Reproduce the analysis
+
+Obtain the repository and the survey files ([Data](#data)). Then, from the root of the repository, in a terminal:
+
+```
+Rscript -e "renv::restore()"           # 1. install the packages, in a library of this project only
+Rscript -e "targets::tar_make()"       # 2. check the survey files and run the analysis
+Rscript analysis/check_results.R       # 3. compare with the published results
+```
+
+| Step of the analysis | Time |
+|---|---|
+| Main analysis and its sensitivity analyses (`m2_main`) | 50 minutes |
+| Multiple imputation for the initial model (`m1_imputation`) | 30 minutes |
+| Estimators with the initial model (`m1_estimators`) | 13 minutes |
+| Imputation and balance of the refined model (`m2_design`) | 9 minutes |
+| The other 12 steps | 12 minutes |
+| **Total**, one step at a time | **1 hour 54 minutes** |
+
+**What to expect.** Step 3 ends with `65 of 65 result files match HEAD`. It ignores relative differences under 0.000001.
+As a quick check, `results/manuscript/effects_m2_mest.csv` gives these risk differences, in percentage points, for the
+main analysis:
+
+| Outcome | `outcome` | 2016–2019: RD (95% CI) | 2020–2022: RD (95% CI) |
+|---|---|---|---|
+| At least four antenatal visits | `anc4` | 8.54 (6.15 to 10.93) | 7.87 (4.41 to 11.33) |
+| Institutional delivery | `facsk` | 2.95 (0.87 to 5.03) | 4.17 (1.04 to 7.31) |
+| Newborn check within two days | `pn2` | 3.98 (1.93 to 6.04) | 5.37 (2.09 to 8.65) |
+
+The estimates for childbirth care in 2020–2022 depended on the estimator; the article explains how to read them.
+
+### Random numbers
+
+Only the multiple imputation uses random numbers. The seed is `SEED` in `analysis/R/00_setup.R` (20261130).
+
+### What is stored and when it runs again
+
+`targets` stores the state of each step in `_targets/` (not versioned) and repeats a step only if something it depends on
+changes: a survey file, its code, the shared functions, an earlier step, a result file, or the version of R or of a package
+that it uses. The imputed data are never reused after such a change. `targets::tar_outdated()` lists the steps that would
+run, `targets::tar_visnetwork()` draws them, and `targets::tar_destroy()` deletes what is stored.
+
+## Tables and figures of the article
+
+Files are in `results/`. The step is the name of the target in `_targets.R`; its script is in
+[`analysis/README.md`](analysis/README.md).
+
+| Article | File | Step |
 |---|---|---|
-| [Percy Soto-Becerra](https://github.com/psotob91) | Universidad Privada del Norte, Lima, Peru | Author/maintainer and creator of R code |
+| Table 1 | `manuscript/table1_m2.csv` | `tables` |
+| Figure 1. Selection of the study population | `manuscript/fig1_flow_m2.*` (counts: `flow.csv`) | `flow_diagram` |
+| Figure 2. Effects by outcome and period | `manuscript/fig2_effects_forest_m2.*` (data: `manuscript/effects_m2_mest.csv`) | `figures` |
+| Figure 3. Estimates with other estimators | `manuscript/fig3_robustness_m2.*` (data: `m2_mest.csv`, `m2_rules.csv`) | `figures` |
+| Table S1. Outcomes and missing values | `manuscript/tableS1_outcomes_m2.csv` | `tables` |
+| Table S2. Insurance at interview and affiliation during the pregnancy | `s413_crosstab.csv` | `exposure_q413` |
+| Table S3. Nationality and place of delivery | `nationality_place.csv` | `nationality` |
+| Table S4. Estimated effects, main analysis | `manuscript/effects_m2_mest.csv` | `tables` |
+| Table S5. Unadjusted and weighted differences | `crude_vs_adjusted_m2.csv` | `reporting` |
+| Table S6. Differences between periods | `period_contrast_m2.csv` | `reporting` |
+| Table S7. Sensitivity analyses | `m2_mest.csv`, `m1_mest.csv`, `m2_rules.csv` | `m2_main`, `m1_main` |
+| Table S8. Balance of the prognostic score | `prognostic_balance_m2.csv` | `reporting` |
+| Table S9. Concordant exposure | `s413_sensitivity.csv` | `exposure_q413` |
+| Table S10. Non-Peruvian women excluded | `excl_foreign_sens.csv` | `nationality` |
+| Table S11. Variance design and weights | `design_weights_sens.csv`, `variance_design_summary.csv` | `variance_design` |
+| Table S12. E-values | `evalues_m2.csv` | `evalues` |
+| Figures S1–S3. Propensity scores, balance, distributions | `manuscript/figS_ps_m2.*`, `figS_love_m2.*`, `figS_ecdf_m2.*` | `figures` |
+| Table S13. Sample size and response | Not computed: published by INEI (Appendix A of the annual reports) | — |
+| Tables S14–S16. Survey files, outcomes and covariates | [`docs/codebook.md`](docs/codebook.md) | — |
+| Table S17. Specifications of the propensity score | `m2_design_summary.csv` | `m2_design` |
+| Table S18. Settings | `analysis/R/`, [`docs/codebook.md`](docs/codebook.md) | — |
+
+## How the results were checked
+
+- **Complete run.** On 17 December 2026 the analysis was run from the survey files in a new copy of this repository, with
+  nothing stored. The 65 result files matched the ones published here, and Figures 1–3 and S1–S3 were identical.
+- **Estimation code.** With the weights taken as known, the estimates and standard errors were compared with those of the
+  `survey` package. With the estimated propensity score, they were compared with those of `WeightIt`, for the childbirth
+  outcomes of 2016–2019 with the initial model and without strata. The derivatives were compared with numerical ones. The
+  differences, all negligible, are in `m2_validation.csv`, `validation_mest_m1.csv` and
+  `validation_mest_m1_glm_weightit.csv`, in `results/`.
+- **Repeated estimates.** The steps `exposure_q413`, `nationality`, `evalues` and `variance_design` estimate the main
+  analysis again and stop if it differs from `m2_mest.csv`.
+
+There are no automatic tests: the checks need the survey files.
+
+## Cite
+
+Please cite the article and this code. The reference of the code is in [`CITATION.cff`](CITATION.cff) ("Cite this repository"
+on GitHub). Cite INEI as the source of the ENDES microdata.
+
+## Related repositories
+
+Other studies of the SIS with national surveys of Peru:
+
+- [SIS and infant mortality (ENDES)](https://github.com/psotob91/sis-infant-mortality-peru)
+- [SIS and out-of-pocket health spending (ENAHO)](https://github.com/psotob91/sis-out-of-pocket-enaho-peru)
+
+## Questions and errors
+
+If a result cannot be reproduced, [open an issue](https://github.com/psotob91/sis-maternal-health-services-peru/issues) with
+the step that failed, the message (the log of each step is in `analysis/logs/`) and the output of `sessionInfo()`.
+Maintainer and author of the code: [Percy Soto-Becerra](https://github.com/psotob91), Universidad Privada del Norte, Lima, Peru.
 
 ## Licence
 
-Code: MIT (`LICENSE`). Tables, figures and aggregate results: CC BY 4.0 (`LICENSE-CC-BY-4.0.md`). ENDES data are
-subject to the terms of use of INEI. Comments in the code are in Spanish.
+Code: [MIT](LICENSE). Tables, figures and aggregated results: [CC BY 4.0](LICENSE-CC-BY-4.0.md). The ENDES microdata belong
+to INEI and are subject to its conditions. Comments in the code are in Spanish.
