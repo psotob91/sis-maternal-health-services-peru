@@ -1,11 +1,11 @@
-# Paso 6: ETAPA DE DISEÑO de M2: solo balance, sin desenlaces.
-# M2 se decidió después de ver resultados con M1 (véase Methods, Refinement of the propensity score).
+# Paso 6: especificación del PS principal (M2): solo balance, sin desenlaces
+# (véase Methods, Specification of the propensity score).
 # M2 = M1 + región natural ENDES (SHREGION) en el PS, ambos periodos. Aquí SOLO se mira balance
 # (ningún desenlace entra en el PS ni en los diagnósticos; los desenlaces solo entran como
 # predictores del modelo de imputación, como en M1).
 # Criterio: |SMD| ponderado < 0.1 en todas las covariables del PS, la región natural
 # y el panel de referencia (quintil v190, rango de riqueza dentro de 2018-2019), en todas las
-# imputaciones. Si falla, se refina en este orden y se documenta cada iteración:
+# imputaciones. Si falla, se amplía en este orden y se documenta cada iteración:
 #   it0: PS M1 + región natural
 #   it1: it0 + región natural x área
 #   it2: it1 + departamento x área

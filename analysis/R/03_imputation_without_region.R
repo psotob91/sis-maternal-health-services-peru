@@ -1,4 +1,4 @@
-# Paso 3: imputación múltiple de lengua materna y trabajo para el modelo inicial (M1), 2020-2022.
+# Paso 3: imputación múltiple de lengua materna y trabajo para el modelo sin región natural (M1), 2020-2022.
 # Estas dos covariables no se preguntaron en el cuestionario reducido de 2020-2021. mice con m = 20; el
 # análisis usa las 5 primeras imputaciones (las cadenas son independientes).
 # Supuestos:

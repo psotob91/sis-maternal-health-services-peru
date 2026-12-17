@@ -16,7 +16,7 @@
 # Nota de signo: con A definida positiva como arriba el término de corrección SUMA. La expresión con
 # Escribir "- H A^-1" corresponde a definir A con el signo del jacobiano
 # (A = d sum psi_beta / d beta' = -sum w e(1-e) X X'); es la misma cantidad. Se verifica
-# numéricamente (jacobiano por diferencias finitas) en 04_initial_model.R.
+# numéricamente (jacobiano por diferencias finitas) en 04_model_without_region.R.
 # Varianza: Var(theta^) = Var_diseño( sum_i IF_i ), con los IF tratados como totales ya ponderados
 # (los pesos están dentro de psi), por linealización de Taylor del diseño (svyrecvar).
 

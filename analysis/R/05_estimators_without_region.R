@@ -1,4 +1,4 @@
-# Paso 5: otros estimadores con el modelo inicial (M1) y reglas de robustez.
+# Paso 5: otros estimadores con el modelo sin región natural (M1) y reglas de robustez.
 # Por periodo, sobre las 5 imputaciones de M1 + Rubin:
 #   E1 IPW (principal, referencia)            — IF apilada (PS + Hájek), diseño completo
 #   E2 AIPW, modelo de desenlace completo (ML) — IF apilada (PS + desenlace + medias)
@@ -135,7 +135,7 @@ res <- res %>% left_join(ref, by = c("period", "outcome")) %>%
 write_csv(res, file.path(RES_DIR, "m1_estimators.csv"))
 write_csv(bind_rows(all_diag) %>% mutate(outcome = str_remove(outcome, "^y_")), file.path(RES_DIR, "m1_prognostic_smd.csv"))
 
-# ---- reglas de robustez con el modelo inicial (mismas reglas que en 07_main_analysis.R) -----------------
+# ---- reglas de robustez con el modelo sin región natural (mismas reglas que en 07_main_analysis.R) -----------------
 rules <- res %>% filter(!estimator %in% c("IPW (principal)", "AIPW completo")) %>% group_by(period, outcome) %>%
   summarise(all_near_ipw = all(near_ipw), any_zero_or_ci0 = any(near_zero | ci_includes_0),
             max_abs_dev_se = max(abs(diff_vs_ipw_in_se)), rd_min = min(rd), rd_max = max(rd), .groups = "drop") %>%
@@ -143,7 +143,7 @@ rules <- res %>% filter(!estimator %in% c("IPW (principal)", "AIPW completo")) %
 stopifnot(nrow(rules) == 20)
 write_csv(rules, file.path(RES_DIR, "m1_rules.csv"))
 
-# ---- balance de la región natural con el modelo inicial (que no la incluye; primera imputación) --------
+# ---- balance de la región natural con el modelo sin región natural (que no la incluye; primera imputación) --------
 write_csv(bind_rows(all_macro), file.path(RES_DIR, "m1_macro_balance.csv"))
 writeLines(capture.output(sessionInfo()), file.path(RES_DIR, "sessioninfo_m1_estimators.txt"))
 message("Hecho")

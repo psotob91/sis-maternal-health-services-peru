@@ -57,7 +57,7 @@ skilled personnel (m2a–m2c), and check of the mother instead of the newborn (m
 | Age | v012 | Years; restricted cubic spline with five knots |
 | Department | v024 | 25 categories |
 | Area of residence | v025 | Urban, rural |
-| Natural region | shregion | Metropolitan Lima, rest of the coast, highlands, Amazon; with its interaction with area. Only in the refined model |
+| Natural region | shregion | Metropolitan Lima, rest of the coast, highlands, Amazon; with its interaction with area. Only in the main model (M2) |
 | Education | v106 | No education or pre-school, primary, secondary, higher |
 | Employment | v731 | Working (1–3) or not (0); imputed if missing |
 | Mother tongue | v131 | Spanish, Quechua, Aymara or other native language; imputed if missing. The codes of 2016 differ from those of 2017–2022 |
@@ -83,7 +83,7 @@ study). They are imputed five times (`mice`, 15 iterations).
 
 ## Names used in the result files
 
-**Models.** `m2` or M2 is the refined model, used in the main analysis. `m1` or M1 is the initial model. `macro` is the natural
+**Models.** `m2` or M2 is the main model, used in the main analysis. `m1` or M1 is the model without natural region, a sensitivity analysis. `macro` is the natural
 region.
 
 **Columns**
@@ -129,13 +129,13 @@ Effects are proportions (0.085 is 8.5 percentage points) in the files of `result
 |---|---|
 | `flow.csv`, `flow_dead_children_aux.csv` | Births and women after each selection step; women whose child had died |
 | `m2_mest.csv` | Main analysis and its sensitivity analyses |
-| `m2_rules.csv` | Robustness rules with the refined model |
-| `m2_design_balance.csv`, `m2_design_summary.csv` | Covariate balance of the three specifications evaluated for the refined model |
+| `m2_rules.csv` | Robustness rules with the main model |
+| `m2_design_balance.csv`, `m2_design_summary.csv` | Covariate balance of the three specifications evaluated for the main model |
 | `m2_prognostic_smd.csv`, `prognostic_balance_m2.csv` | Balance of the prognostic score after weighting |
-| `m1_mest.csv`, `m1_mest_per_imputation.csv` | Estimates with the initial model, combined and by imputation |
-| `m1_estimators.csv`, `m1_rules.csv`, `m1_prognostic_smd.csv`, `m1_macro_balance.csv` | Initial model: other estimators, rules, balance of the prognostic score and of the natural region |
-| `m1_vs_m2.csv` | Initial and refined models compared |
-| `aipw_planned_m2.csv` | Doubly robust estimator of the initial analysis plan |
+| `m1_mest.csv`, `m1_mest_per_imputation.csv` | Estimates with the model without natural region, combined and by imputation |
+| `m1_estimators.csv`, `m1_rules.csv`, `m1_prognostic_smd.csv`, `m1_macro_balance.csv` | Model without natural region: other estimators, rules, balance of the prognostic score and of the natural region |
+| `m1_vs_m2.csv` | Models without natural region and main compared |
+| `aipw_full_m2.csv` | Doubly robust estimator with the full outcome model |
 | `crude_vs_adjusted_m2.csv` | Unadjusted and weighted differences |
 | `period_contrast_m2.csv` | Difference between the effects of the two periods |
 | `age24_m2.csv` | Births in the last 24 months |

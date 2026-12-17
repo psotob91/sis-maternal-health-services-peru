@@ -1,5 +1,5 @@
 # Paso 9: datos AGREGADOS para las figuras suplementarias de M2 (sin datos individuales).
-# Primera imputación en 2020-2022 (2016-2019 no tiene faltantes). PS final de M2 (06_refined_model_design.R).
+# Primera imputación en 2020-2022 (2016-2019 no tiene faltantes). PS final de M2 (06_propensity_score_specification.R).
 # Salidas (results/manuscript/): figdata_ps_density_m2.csv (densidad ponderada del PS en una
 # grilla de 256 puntos), figdata_ecdf_m2.csv (ECDF ponderada de edad y rango de riqueza en grilla).
 

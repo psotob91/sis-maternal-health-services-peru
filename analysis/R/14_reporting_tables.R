@@ -3,7 +3,7 @@
 # m1_rules.csv, m2_prognostic_smd.csv, manuscript/numbers_m2.csv, table1_m2_long.csv). Nada se re-estima
 # salvo dos cifras descriptivas nuevas: la diferencia cruda (sin ajustar) con IC de diseño y la fecha de
 # nacimiento del índice en 2020-2022.
-#   - AIPW planificado (modelo de desenlace completo, ML) con EPV de M2; relato M1 -> M2 (diferencias de RD y
+#   - AIPW con modelo de desenlace completo (ML) y EPV de M2; comparación M1 y M2 (diferencias de RD y
 #          clasificación R1-R3 con cada modelo).
 #   - Balance del puntaje pronóstico tras ponderar; diferencia cruda frente a ajustada (y si cambia el signo);
 #          tamaño efectivo y peso ATT máximo; perfil de las mujeres sin seguro (Tabla 1).
@@ -11,7 +11,7 @@
 #          independientes: EE = raíz(EE1^2 + EE2^2), aproximación normal (gl > 8 000 en ambos periodos).
 #          Nacimientos índice de 2020-2022 anteriores a diciembre de 2019 (CMC b3 = v008 - edad en meses <= 1439).
 #   - Sensibilidad hijos <= 24 meses frente al principal, los 10 desenlaces, los dos periodos.
-# Salidas: results/aipw_planned_m2.csv, m1_vs_m2.csv, prognostic_balance_m2.csv,
+# Salidas: results/aipw_full_m2.csv, m1_vs_m2.csv, prognostic_balance_m2.csv,
 #          crude_vs_adjusted_m2.csv, uninsured_profile_m2.csv, period_contrast_m2.csv,
 #          index_births_before_dec2019.csv, age24_m2.csv; results/manuscript/tableS_*_m2.csv
 #          equivalentes; results/sessioninfo_reporting.txt
@@ -29,18 +29,18 @@ main <- me %>% filter(analysis == "M2 (principal)", construct == "Mantenido")
 stopifnot(nrow(main) == 20, all(main$n[main$period == "2016-2019"] == 13413), all(main$n[main$period == "2020-2022"] == 9855))
 psmd <- read_csv(file.path(RES_DIR, "m2_prognostic_smd.csv"), show_col_types = FALSE)
 
-# ==== AIPW planificado; modelo inicial y refinado ==========================================================================================
+# ==== AIPW con modelo de desenlace completo; modelos sin región natural (M1) y principal (M2) ==========================================================================================
 aipw <- me %>% filter(analysis == "Sens. AIPW completo", construct == "Mantenido") %>%
   select(period, outcome, rd_aipw = rd, lo_aipw = rd_lo, hi_aipw = rd_hi, converged = all_converged) %>%
   left_join(main %>% select(period, outcome, rd_ipw = rd, lo_ipw = rd_lo, hi_ipw = rd_hi), by = c("period", "outcome")) %>%
   left_join(psmd %>% filter(prognostic_model == "AIPW completo") %>% select(period, outcome, epv_full_model = epv), by = c("period", "outcome")) %>%
   mutate(ci_includes_0 = lo_aipw <= 0 & hi_aipw >= 0) %>% ord()
-write_csv(aipw, file.path(RES_DIR, "aipw_planned_m2.csv"))
+write_csv(aipw, file.path(RES_DIR, "aipw_full_m2.csv"))
 write_csv(aipw %>% transmute(Period = period, Outcome = OUT_LAB[outcome],
                              `Weighting (main), RD (95% CI)` = fmt_ci(outcome, rd_ipw, lo_ipw, hi_ipw, 1),
-                             `Planned doubly robust (AIPW, full outcome model), RD (95% CI)` = fmt_ci(outcome, rd_aipw, lo_aipw, hi_aipw, 1),
+                             `Doubly robust (AIPW, full outcome model), RD (95% CI)` = fmt_ci(outcome, rd_aipw, lo_aipw, hi_aipw, 1),
                              `Events per parameter, outcome model (uninsured)` = if_else(is.na(epv_full_model), "", sprintf("%.1f", epv_full_model))),
-          file.path(OUT, "tableS_aipw_planned_m2.csv"))
+          file.path(OUT, "tableS_aipw_full_m2.csv"))
 
 m1 <- read_csv(file.path(RES_DIR, "m1_mest.csv"), show_col_types = FALSE) %>%
   filter(startsWith(analysis, "M1"), construct == "Mantenido") %>% select(period, outcome, rd_m1 = rd, lo_m1 = rd_lo, hi_m1 = rd_hi)
@@ -52,11 +52,11 @@ m1m2 <- main %>% select(period, outcome, rd_m2 = rd, lo_m2 = rd_lo, hi_m2 = rd_h
 stopifnot(!anyNA(m1m2$rd_m1), !anyNA(m1m2$rule_m1), !anyNA(m1m2$rule_m2))
 write_csv(m1m2, file.path(RES_DIR, "m1_vs_m2.csv"))
 write_csv(m1m2 %>% transmute(Period = period, Outcome = OUT_LAB[outcome],
-                             `Initial model, RD (95% CI)` = fmt_ci(outcome, rd_m1, lo_m1, hi_m1, 1),
-                             `Refined model (main analysis), RD (95% CI)` = fmt_ci(outcome, rd_m2, lo_m2, hi_m2, 1),
-                             `Initial minus refined` = sprintf("%+.2f", k_scale(outcome) * m1_minus_m2),
-                             `Robustness rule, initial model` = rule_m1, `Robustness rule, refined model` = rule_m2),
-          file.path(OUT, "tableS_initial_vs_refined_m2.csv"))
+                             `Model without natural region, RD (95% CI)` = fmt_ci(outcome, rd_m1, lo_m1, hi_m1, 1),
+                             `Main analysis, RD (95% CI)` = fmt_ci(outcome, rd_m2, lo_m2, hi_m2, 1),
+                             `Without natural region minus main` = sprintf("%+.2f", k_scale(outcome) * m1_minus_m2),
+                             `Robustness rule, without natural region` = rule_m1, `Robustness rule, main analysis` = rule_m2),
+          file.path(OUT, "tableS_without_region_vs_main_m2.csv"))
 message("M1 - M2 (pp; visitas en anc_num): ", paste(round(range(k_scale(m1m2$outcome) * m1m2$m1_minus_m2), 3), collapse = " a "),
         " | binarios: ", paste(round(range(100 * m1m2$m1_minus_m2[m1m2$outcome != "anc_num"]), 3), collapse = " a "),
         " | reglas cambiadas: ", sum(m1m2$rule_changed))

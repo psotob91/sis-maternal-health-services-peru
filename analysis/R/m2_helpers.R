@@ -15,7 +15,7 @@ ps_m2 <- function() {
   cand[[it]]
 }
 
-# Conjuntos imputados de M2: LEE las imputaciones guardadas por 06_refined_model_design.R (12 meses) y 07_main_analysis.R (24) (nunca re-imputa, para
+# Conjuntos imputados de M2: LEE las imputaciones guardadas por 06_propensity_score_specification.R (12 meses) y 07_main_analysis.R (24) (nunca re-imputa, para
 # que las cifras sean las mismas). Si el periodo no tiene cuestionario reducido, devuelve los datos tal cual.
 m2_sets <- function(d, per, age = 12) {
   if (!any(d$reduced)) return(list(d))

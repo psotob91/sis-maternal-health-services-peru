@@ -42,8 +42,8 @@ Additional file 2.
 | `results/` | Aggregated results (CSV); `results/manuscript/` has the figures and formatted tables |
 | `renv.lock` | Versions of R and of the packages |
 
-In the names of files and steps, `m2` is the propensity score model of the main analysis (the "refined model" of the
-article) and `m1` is the "initial model", reported as a sensitivity analysis.
+In the names of files and steps, `m2` is the propensity score model of the main analysis and `m1` is the model without
+natural region, reported as a sensitivity analysis.
 
 ## Data
 
@@ -104,9 +104,9 @@ Rscript analysis/check_results.R       # 4. compare with the published results
 | Step of the analysis | Time |
 |---|---|
 | Main analysis and its sensitivity analyses (`m2_main`) | 50 minutes |
-| Multiple imputation for the initial model (`m1_imputation`) | 30 minutes |
-| Estimators with the initial model (`m1_estimators`) | 13 minutes |
-| Imputation and balance of the refined model (`m2_design`) | 9 minutes |
+| Multiple imputation for the model without natural region (`m1_imputation`) | 30 minutes |
+| Estimators with the model without natural region (`m1_estimators`) | 13 minutes |
+| Specification, imputation and balance of the main model (`m2_design`) | 9 minutes |
 | The other 12 steps | 12 minutes |
 | **Total**, one step at a time | **1 hour 54 minutes** |
 
@@ -173,7 +173,7 @@ Files are in `results/`. The step is the name of the target in `_targets.R`; its
   zip files of the seven years.
 - **Estimation code.** With the weights taken as known, the estimates and standard errors were compared with those of the
   `survey` package. With the estimated propensity score, they were compared with those of `WeightIt`, for the childbirth
-  outcomes of 2016–2019 with the initial model and without strata. The derivatives were compared with numerical ones. The
+  outcomes of 2016–2019 with the model without natural region and without strata. The derivatives were compared with numerical ones. The
   differences, all negligible, are in `m2_validation.csv`, `validation_mest_m1.csv` and
   `validation_mest_m1_glm_weightit.csv`, in `results/`.
 - **Repeated estimates.** The steps `exposure_q413`, `nationality`, `evalues` and `variance_design` estimate the main

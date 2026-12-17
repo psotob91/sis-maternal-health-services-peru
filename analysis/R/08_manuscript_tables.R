@@ -140,7 +140,7 @@ for (a in names(sens_cols)) eff <- eff %>% left_join(col_of(me %>% filter(analys
 eff <- eff %>%
   left_join(col_of(me %>% filter(analysis == "M2 (principal)", str_detect(construct, "^C4b")), "RD private doctor's office not a facility (C4b)"), by = c("period", "outcome")) %>%
   left_join(col_of(me %>% filter(analysis == "M2 (principal)", construct == "C7/C8"), "RD alternative construct (skilled ANC / maternal postnatal)"), by = c("period", "outcome")) %>%
-  left_join(col_of(m1 %>% filter(startsWith(analysis, "M1"), construct == "Mantenido"), "RD M1 (initial PS, without natural region)"), by = c("period", "outcome")) %>%
+  left_join(col_of(m1 %>% filter(startsWith(analysis, "M1"), construct == "Mantenido"), "RD M1 (PS without natural region)"), by = c("period", "outcome")) %>%
   mutate(outcome = factor(outcome, c("anc1", "anc4", "anc6", "anc_num", "parto", "fac", "facsk", "pn2", "pn7", "pn30"))) %>%
   arrange(period, outcome) %>% mutate(across(where(is.character), ~ replace_na(.x, "")))
 write_csv(eff, file.path(OUT, "effects_m2_mest.csv"))

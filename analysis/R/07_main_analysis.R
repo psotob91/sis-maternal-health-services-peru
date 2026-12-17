@@ -1,11 +1,11 @@
 # Paso 7: M2 (análisis principal) = M1 + región natural en el PS, con el PS final
-# elegido en la etapa de diseño, que solo mira balance (06_refined_model_design.R, m2_design_summary.csv).
+# elegido en la etapa de diseño, que solo mira balance (06_propensity_score_specification.R, m2_design_summary.csv).
 # IPW + M-estimation (IF apilada PS + Hájek, diseño completo PSU/estratos) + IM m = 5 (mice con región
 # natural) + Rubin. Validación (a): H = 0 con diseño analítico == svyglm naive.
 # Sensibilidades sobre M2: (a) excluye cuestionario reducido; (b) indicador de faltante; AIPW completo,
 # parsimonioso, completo + Firth, parsimonioso + Firth; entropy balancing (con región natural);
-# hijos <= 24 meses (reimputación m = 5); C4b; C7/C8; C2a; C2c; E-values. M1 (PS inicial)
-# se toma de m1_mest.csv (04_initial_model.R). SMD pronóstico por esquema de pesos.
+# hijos <= 24 meses (reimputación m = 5); C4b; C7/C8; C2a; C2c; E-values. M1 (PS sin región natural)
+# se toma de m1_mest.csv (04_model_without_region.R). SMD pronóstico por esquema de pesos.
 # Salidas: results/m2_mest.csv, m2_validation.csv, m2_prognostic_smd.csv, m2_rules.csv,
 #          sessioninfo_m2.txt
 
@@ -47,7 +47,7 @@ frame <- build_frame()
 get_sets <- function(d, per, age) {
   if (!any(d$reduced)) return(list(d))
   f <- file.path(DATA_DIR, paste0("mice_m2", if (age == 12) "" else paste0("_age", age), "_", per, ".rds"))
-  # 12 meses: imputaciones de 06_refined_model_design.R; 24 meses (sensibilidad): se imputan aquí
+  # 12 meses: imputaciones de 06_propensity_score_specification.R; 24 meses (sensibilidad): se imputan aquí
   if (age == 12) imp <- readRDS(f) else { imp <- impute_m2(d, M_USE, SEED); saveRDS(imp, f) }
   stopifnot(nrow(complete(imp, 1)) == nrow(d))
   map(seq_len(M_USE), function(i) { ci <- complete(imp, i)

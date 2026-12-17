@@ -45,7 +45,7 @@ build_frame <- function() {
            period = if_else(year <= 2019, "2016-2019", "2020-2022"), wt = v005 / 1e6)
 }
 
-# Imputación para el modelo inicial (M1): lengua (polyreg) y trabajo (logreg)
+# Imputación para el modelo sin región natural (M1): lengua (polyreg) y trabajo (logreg)
 impute_m1 <- function(d, m, seed) {
   v <- d %>% mutate(lw = log(wgn_fin)) %>%
     select(tto, edad, region, area, educ, ocup, etnia, wealth_rank, marital, yearf, ch_tipo_nac,
@@ -76,7 +76,7 @@ add_macro <- function(d, shreg) {
 }
 PS_F_M2 <- update(PS_F, . ~ . + macro)
 
-# Imputación para el modelo refinado (M2): igual que impute_m1 más la región natural
+# Imputación para el modelo principal (M2): igual que impute_m1 más la región natural
 impute_m2 <- function(d, m, seed) {
   v <- d %>% mutate(lw = log(wgn_fin)) %>%
     select(tto, edad, region, area, macro, educ, ocup, etnia, wealth_rank, marital, yearf, ch_tipo_nac,

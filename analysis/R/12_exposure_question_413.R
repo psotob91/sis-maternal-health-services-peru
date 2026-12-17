@@ -104,7 +104,7 @@ sens_ms <- res %>% mutate(outcome = factor(outcome, OUT_ORDER)) %>% arrange(peri
 write_csv(sens_ms, file.path(OUT, "tableS_s413_sensitivity_m2.csv"))
 print(as.data.frame(sens_ms), right = FALSE)
 # ---- (3) balance de covariables del PS: análisis principal y exposición concordante ----------------
-# Misma definición de SMD que 06_refined_model_design.R (desviación estándar de las afiliadas), covariables del PS.
+# Misma definición de SMD que 06_propensity_score_specification.R (desviación estándar de las afiliadas), covariables del PS.
 wm <- function(x, w) sum(w * x) / sum(w)
 smd_tab <- function(X, t, w) apply(X, 2, function(x) {
   m1 <- wm(x[t == 1], w[t == 1]); m0 <- wm(x[t == 0], w[t == 0])

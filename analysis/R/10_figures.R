@@ -3,7 +3,7 @@
 # embebidas, cairo) + PNG 300 dpi, 170 mm de ancho, alto <= 225 mm, sans-serif, líneas >= 0.25 pt,
 # sin título ni leyenda dentro de la imagen (van en el manuscrito); claves de símbolos dentro.
 #   fig2_effects_forest_m2   forest-tabla: por periodo, columna "RD (95% CI)" + bigotes
-#   fig3_robustness_m2       RD (IC) por estimador (IPW M2, M1, AIPW, ebal)
+#   fig3_robustness_m2       RD (IC) por estimador (IPW principal, IPW sin región natural, AIPW, ebal)
 #   figS_love_m2, figS_ps_m2, figS_ecdf_m2 (suplemento)
 
 source(here::here("analysis", "R", "00_setup.R"))
@@ -132,9 +132,9 @@ save_fig(fig2, "fig2_effects_forest_m2", 100)
 # ---- Figure 3: robustness ------------------------------------------------------------------------
 me <- read_csv(file.path(RES_DIR, "m2_mest.csv"), show_col_types = FALSE)
 m1 <- read_csv(file.path(RES_DIR, "m1_mest.csv"), show_col_types = FALSE)
-EST <- c("IPW, refined model (main analysis)", "IPW, initial model", "AIPW, parsimonious outcome model",
+EST <- c("IPW (main analysis)", "IPW, model without natural region", "AIPW, parsimonious outcome model",
          "AIPW, parsimonious + Firth", "AIPW, full outcome model + Firth", "Entropy balancing",
-         "AIPW, full outcome model (planned)")
+         "AIPW, full outcome model")
 map_est <- c("M2 (principal)" = EST[1], "Sens. AIPW parsimonioso" = EST[3], "Sens. AIPW parsimonioso + Firth" = EST[4],
              "Sens. AIPW completo + Firth" = EST[5], "Sens. Entropy balancing" = EST[6], "Sens. AIPW completo" = EST[7])
 rob <- bind_rows(

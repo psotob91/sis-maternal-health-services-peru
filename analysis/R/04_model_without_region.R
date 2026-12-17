@@ -1,4 +1,4 @@
-# Paso 4: modelo inicial (M1), informado como análisis de sensibilidad. IPW-ATT con M-estimation: ecuaciones
+# Paso 4: modelo de PS sin región natural (M1), informado como análisis de sensibilidad. IPW-ATT con M-estimation: ecuaciones
 # apiladas del PS y de dos medias de Hájek; funciones de influencia combinadas por PSU dentro de estratos;
 # imputación múltiple (m = 5) con reglas de Rubin. Ecuaciones, derivadas y signos: ver mest_functions.R.
 #
@@ -6,7 +6,7 @@
 # v015 == 1), PSU año-v021, estratos año-estrato, lonely.psu = "adjust"; IF = 0 fuera de
 # la muestra analítica (no se eliminan filas antes de svydesign).
 #
-# Imputación: se usan las 5 primeras imputaciones del objeto mice m = 20 de 03_initial_imputation.R (cadenas
+# Imputación: se usan las 5 primeras imputaciones del objeto mice m = 20 de 03_imputation_without_region.R (cadenas
 # independientes: las 5 primeras son una imputación válida con m = 5; no se reimputa).
 #
 # Validación (sin bootstrap):
