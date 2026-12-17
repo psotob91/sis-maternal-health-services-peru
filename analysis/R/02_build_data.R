@@ -91,6 +91,11 @@ datos <- datos %>%
   )
 
 # pesos para juntar años: peso de cada año x población / suma de pesos del año
+# Fuente: INEI, Boletín de Análisis Demográfico n.º 37 (2009), proyecciones con base en el censo 2007,
+# población femenina al 30 de junio (12-14 años = mitad del grupo 10-14):
+#   2016-2017: 15-49 años en 2015 (cuadro 3.18); 2018-2019: lo anterior + 1431027 / 2 - 548939 (resta sin
+#   motivo documentado); 2020-2022: 12-49 años en 2020 (cuadro 3.21).
+# Con la población de 15-49 de cada año (16_variance_design_weights.R, W1) los resultados apenas cambian.
 pop <- c(`2016` = 8310107, `2017` = 8310107, `2018` = 8476682, `2019` = 8476682,
          `2020` = 9436445, `2021` = 9436445, `2022` = 9436445)
 datos <- datos %>% group_by(year) %>% mutate(total_sample = sum(wgn, na.rm = TRUE)) %>% ungroup() %>%

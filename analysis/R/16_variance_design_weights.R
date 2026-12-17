@@ -5,7 +5,7 @@
 #       departamento x área; 2018-2022 estrato de la encuesta, v022).
 #   D1  conglomerados panel fusionados entre años: el mismo conglomerado (v021) de 2016 y 2017, de 2018 y 2019,
 #       y los compartidos por 2021 y 2022, como una sola UPM, con estratos comunes a cada par de años
-#       (panel verificado en RECH0 por la auditoría de la fuente: informe endes.md, E-02; 2017-2018 y
+#       (panel verificado en el módulo RECH0; 2017-2018 y
 #       2020-2021 reciclan códigos y no se fusionan).
 #   D2  estratos de 2016-2017 = departamento x v022 (sede capital, resto urbano, rural), como el diseño.
 #   D3  D1 + D2.
