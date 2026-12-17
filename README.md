@@ -35,7 +35,8 @@ Additional file 2.
 |---|---|
 | `_targets.R`, `analysis/pipeline.R` | Pipeline: which step depends on what |
 | `analysis/R/` | Analysis scripts, one per step, and shared functions; described in [`analysis/README.md`](analysis/README.md) |
-| `analysis/data_manifest.csv` | List of the 56 survey files with their SHA-256 checksums |
+| `analysis/get_data.R` | Obtains the survey files from INEI and checks them |
+| `analysis/data_manifest.csv` | List of the 56 survey files with their addresses and SHA-256 checksums |
 | `analysis/check_results.R` | Compares the regenerated results with the published ones, number by number |
 | `docs/codebook.md` | Definition of every variable, names used in the files, and content of every result file |
 | `results/` | Aggregated results (CSV); `results/manuscript/` has the figures and formatted tables |
@@ -52,11 +53,10 @@ article) and `m1` is the "initial model", reported as a sensitivity analysis.
 | **Access** | Public, free and without registration. The survey files are anonymized |
 | **In this repository** | No. INEI distributes the microdata; no file with individual records is included here |
 | **Files used** | Eight SPSS files per year, 56 in total (360 MB), in 49 zip files of the portal (281 MB) |
-| **Exact versions** | [`analysis/data_manifest.csv`](analysis/data_manifest.csv): size and SHA-256 of each file |
+| **Exact versions** | [`analysis/data_manifest.csv`](analysis/data_manifest.csv): address, size and SHA-256 of each file |
 | **Variables** | [`docs/codebook.md`](docs/codebook.md) |
 
-The address of each zip file is `https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/<survey>-Modulo<module>.zip`,
-with these codes:
+Step 2 below downloads the files and places them in `Data/Raw/<year>/<FILE>.sav`. In the portal they have these codes:
 
 | Year | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 |---|---|---|---|---|---|---|---|
@@ -67,15 +67,18 @@ with these codes:
 | **Module, 2016–2019** | 64 | 65 | 66 | 67 | 69 | 70 | 71 |
 | **Module, 2020–2022** | 1629 | 1630 | 1631 | 1632 | 1633 | 1634 | 1635 |
 
-For example, REC0111 of 2016 is in <https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/548-Modulo66.zip>.
+If you already have the zip files, add `--zips <folder>` to the command of step 2. To keep the survey files in another
+folder, or to use the zip files without extracting them, copy `analysis/paths.example.yaml` to
+`analysis/paths.local.yaml` and edit it.
 
-Extract the files and place them in `Data/Raw/<year>/<FILE>.sav`, for example `Data/Raw/2016/REC0111.sav`. To use another
-folder, or the zip files without extracting them, copy `analysis/paths.example.yaml` to `analysis/paths.local.yaml` and
-edit it.
+The files are compared with the checksums before anything runs, because INEI sometimes publishes a file again. If one is
+different, the script and the pipeline stop and name it. To continue with the new file, set the environment variable
+`ENDES_ALLOW_CHANGED=1`.
 
-The files are compared with the checksums before anything runs. INEI sometimes replaces its files; if one is different,
-the pipeline stops and names it. To continue with the new file, set the environment variable `ENDES_ALLOW_CHANGED=1`;
-the results may then differ from the published ones.
+**File of 2022 published again.** On 30 November 2026 the portal had a version of RE516171 of 2022 that differs from the one
+used for the article, so steps 2 and 3 stop unless `ENDES_ALLOW_CHANGED=1` is set. Of the variables used here, only
+the employment of one woman outside the study population changes: the analysis data, and therefore the estimates, are
+identical. Only the frequencies of `results/code_tabs.csv` differ.
 
 ## Requirements
 
@@ -84,18 +87,19 @@ the results may then differ from the published ones.
 - **Git**, to obtain the repository and to compare the results.
 - **Arial font**, for the figures.
 - **Computer.** 8 GB of memory and 2 GB of disk are enough.
-- **Internet** for step 1 and to obtain the survey files.
+- **Internet** for steps 1 and 2.
 
 The analysis was run on Windows 10 (4 cores, 32 GB of memory). It has not been tested on Linux or macOS.
 
 ## Reproduce the analysis
 
-Obtain the repository and the survey files ([Data](#data)). Then, from the root of the repository, in a terminal:
+From the root of the repository, in a terminal:
 
 ```
 Rscript -e "renv::restore()"           # 1. install the packages, in a library of this project only
-Rscript -e "targets::tar_make()"       # 2. check the survey files and run the analysis
-Rscript analysis/check_results.R       # 3. compare with the published results
+Rscript analysis/get_data.R            # 2. obtain the survey files from INEI and check them
+Rscript -e "targets::tar_make()"       # 3. run the analysis
+Rscript analysis/check_results.R       # 4. compare with the published results
 ```
 
 | Step of the analysis | Time |
@@ -107,7 +111,7 @@ Rscript analysis/check_results.R       # 3. compare with the published results
 | The other 12 steps | 12 minutes |
 | **Total**, one step at a time | **1 hour 54 minutes** |
 
-**What to expect.** Step 3 ends with `65 of 65 result files match HEAD`. It ignores relative differences under 0.000001.
+**What to expect.** Step 4 ends with `65 of 65 result files match HEAD`. It ignores relative differences under 0.000001.
 As a quick check, `results/manuscript/effects_m2_mest.csv` gives these risk differences, in percentage points, for the
 main analysis:
 
