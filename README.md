@@ -76,8 +76,8 @@ different, the script and the pipeline stop and name it. To continue with the ne
 `ENDES_ALLOW_CHANGED=1`.
 
 **File of 2022 published again.** The list has the version of RE516171 of 2022 that the portal had on 17 December 2026.
-INEI published it again at some point before: with the previous version, the estimates are identical, because of the
-variables used here only the employment of one woman outside the study population differs.
+With the version that INEI distributed before, the estimates are identical: of the variables used here, only the
+employment of one woman outside the study population differs.
 
 ## Requirements
 
