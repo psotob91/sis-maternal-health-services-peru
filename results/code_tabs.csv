@@ -4207,11 +4207,20 @@ year,module,var,code,label,n
 2022,RE516171,v502,0,Nunca casada,10532
 2022,RE516171,v502,1,Actualmente casada,20932
 2022,RE516171,v502,2,Anteriormente casada,4323
-2022,RE516171,v731,0,No,13092
+2022,RE516171,v731,0,No,13093
 2022,RE516171,v731,1,En el año pasado,3627
-2022,RE516171,v731,2,Actualmente trabajando,18731
+2022,RE516171,v731,2,Actualmente trabajando,18730
 2022,RE516171,v731,3,"Tener un trabajo, pero en licencia los últimos 7 días",337
-2022,RE516171,v705,NA,NA,35787
+2022,RE516171,v705,0,No trabaja,186
+2022,RE516171,v705,1,"Profesional, Técnico, Gerente",3127
+2022,RE516171,v705,2,Eclesiástico,805
+2022,RE516171,v705,3,Ventas,1525
+2022,RE516171,v705,4,"Agricultor, trabajador independiente",7209
+2022,RE516171,v705,6,Empleado del hogar,757
+2022,RE516171,v705,7,Servicios,4279
+2022,RE516171,v705,8,Habilidades manuales,5301
+2022,RE516171,v705,9,Sin habilidades manuales,2066
+2022,RE516171,v705,NA,NA,10532
 2022,RE516171,v701,0,Sin educación,164
 2022,RE516171,v701,1,Primario,3985
 2022,RE516171,v701,2,Secundario,13115

@@ -6,6 +6,11 @@ authors:
   - family-names: Soto-Becerra
     given-names: Percy
     affiliation: "Universidad Privada del Norte, Lima, Peru"
+    orcid: "https://orcid.org/0000-0001-5332-9254"
+  - family-names: Racchumí-Vela
+    given-names: Augusto
+    affiliation: "Instituto Nacional de Oftalmología Dr. Francisco Contreras Campos, Lima, Peru"
+    orcid: "https://orcid.org/0000-0001-7695-1978"
 repository-code: "https://github.com/psotob91/sis-maternal-health-services-peru"
 license: MIT
 version: 1.0.0

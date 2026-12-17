@@ -26,7 +26,7 @@ check_raw_data <- function(files, manifest) {
     msg <- paste("Survey files that differ from those used for the article:", paste(man$year[bad], man$module[bad], collapse = ", "))
     if (Sys.getenv("ENDES_ALLOW_CHANGED") == "1") warning(msg) else stop(msg, call. = FALSE)
   }
-  data.frame(man[c("year", "module")], ok = !bad)
+  data.frame(man[c("year", "module")], sha256 = unname(sha), ok = !bad)      # the steps depend on the checksums
 }
 
 # Versions of R and of the packages that a step uses (those called by its script and the shared functions, with their

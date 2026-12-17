@@ -8,7 +8,13 @@
   "creators": [
     {
       "name": "Soto-Becerra, Percy",
-      "affiliation": "Universidad Privada del Norte, Lima, Peru"
+      "affiliation": "Universidad Privada del Norte, Lima, Peru",
+      "orcid": "0000-0001-5332-9254"
+    },
+    {
+      "name": "Racchumí-Vela, Augusto",
+      "affiliation": "Instituto Nacional de Oftalmología Dr. Francisco Contreras Campos, Lima, Peru",
+      "orcid": "0000-0001-7695-1978"
     }
   ],
   "description": "<p>R code and aggregate results of a propensity score-weighted analysis of the effect of affiliation to Peru's Comprehensive Health Insurance (Seguro Integral de Salud, SIS), compared with having no health insurance, on the use of antenatal, childbirth and newborn postnatal care. The analysis uses the Demographic and Family Health Survey (ENDES) for 2016&ndash;2019 and 2020&ndash;2022.</p><p>The analysis runs from the survey files with the R packages targets and renv; aggregate results are in <code>results/</code>. The survey microdata are not included: they are publicly available from the Instituto Nacional de Estad&iacute;stica e Inform&aacute;tica (INEI) of Peru at <a href=\"https://proyectos.inei.gob.pe/microdatos/\">https://proyectos.inei.gob.pe/microdatos/</a>.</p><p>The code is licensed under MIT; tables, figures and aggregate results under CC BY 4.0.</p>",

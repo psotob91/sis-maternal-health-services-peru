@@ -75,10 +75,9 @@ The files are compared with the checksums before anything runs, because INEI som
 different, the script and the pipeline stop and name it. To continue with the new file, set the environment variable
 `ENDES_ALLOW_CHANGED=1`.
 
-**File of 2022 published again.** On 30 November 2026 the portal had a version of RE516171 of 2022 that differs from the one
-used for the article, so steps 2 and 3 stop unless `ENDES_ALLOW_CHANGED=1` is set. Of the variables used here, only
-the employment of one woman outside the study population changes: the analysis data, and therefore the estimates, are
-identical. Only the frequencies of `results/code_tabs.csv` differ.
+**File of 2022 published again.** The list has the version of RE516171 of 2022 that the portal had on 17 December 2026.
+INEI published it again at some point before: with the previous version, the estimates are identical, because of the
+variables used here only the employment of one woman outside the study population differs.
 
 ## Requirements
 
@@ -166,7 +165,12 @@ Files are in `results/`. The step is the name of the target in `_targets.R`; its
 ## How the results were checked
 
 - **Complete run.** On 17 December 2026 the analysis was run from the survey files in a new copy of this repository, with
-  nothing stored. The 65 result files matched the ones published here, and Figures 1–3 and S1–S3 were identical.
+  nothing stored and with the previous version of one survey file ([Data](#data)). The result files matched the ones
+  published here, except the frequencies of that file in `code_tabs.csv`, and Figures 1–3 and S1–S3 were identical.
+- **Run with the current survey files.** On the same day, the steps that read the survey files were run again with the
+  files listed in `analysis/data_manifest.csv`. All the estimates, tables and figures were identical.
+- **Download.** The script of step 2 was tested with the files of 2022 from the INEI portal, and with local copies of the
+  zip files of the seven years.
 - **Estimation code.** With the weights taken as known, the estimates and standard errors were compared with those of the
   `survey` package. With the estimated propensity score, they were compared with those of `WeightIt`, for the childbirth
   outcomes of 2016–2019 with the initial model and without strata. The derivatives were compared with numerical ones. The
@@ -182,18 +186,20 @@ There are no automatic tests: the checks need the survey files.
 Please cite the article and this code. The reference of the code is in [`CITATION.cff`](CITATION.cff) ("Cite this repository"
 on GitHub). Cite INEI as the source of the ENDES microdata.
 
-## Related repositories
+## Contributions
 
-Other studies of the SIS with national surveys of Peru:
+| Name | Affiliation | Role |
+|---|---|---|
+| [Percy Soto-Becerra](https://orcid.org/0000-0001-5332-9254) | Universidad Privada del Norte, Lima, Peru | Author and maintainer of the R code |
+| [Augusto Racchumí-Vela](https://orcid.org/0000-0001-7695-1978) | Instituto Nacional de Oftalmología "Dr. Francisco Contreras Campos", Lima, Peru | Co-author of the R code |
 
-- [SIS and infant mortality (ENDES)](https://github.com/psotob91/sis-infant-mortality-peru)
-- [SIS and out-of-pocket health spending (ENAHO)](https://github.com/psotob91/sis-out-of-pocket-enaho-peru)
+The code was written with the assistance of Claude Code (Anthropic), and was reviewed and validated by the authors.
 
 ## Questions and errors
 
 If a result cannot be reproduced, [open an issue](https://github.com/psotob91/sis-maternal-health-services-peru/issues) with
 the step that failed, the message (the log of each step is in `analysis/logs/`) and the output of `sessionInfo()`.
-Maintainer and author of the code: [Percy Soto-Becerra](https://github.com/psotob91), Universidad Privada del Norte, Lima, Peru.
+Maintainer: [Percy Soto-Becerra](https://github.com/psotob91).
 
 ## Licence
 
