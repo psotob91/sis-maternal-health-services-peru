@@ -1,0 +1,37 @@
+period,group,variable,level,n_unweighted,weighted_pct_or_mean
+2016-2019,SIS only,N,NA,10994,79.59215454985433
+2016-2019,SIS only,Natural region (ENDES),Metropolitan Lima,864,19.38747579244298
+2016-2019,SIS only,Area of residence,Urban,6524,60.925893391288845
+2016-2019,SIS only,Education,Higher,2035,18.486564095862043
+2016-2019,SIS only,Mother tongue,Spanish,9449,89.23949710304309
+2016-2019,SIS only,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),4328,36.23070851236294
+2016-2019,SIS only,"Wealth quintile (INEI, survey-specific)",Q5 (richest),302,4.03632776996908
+2016-2019,Uninsured,N,NA,2419,20.407845450145665
+2016-2019,Uninsured,Natural region (ENDES),Metropolitan Lima,406,37.922074343114474
+2016-2019,Uninsured,Area of residence,Urban,1936,82.11126743673495
+2016-2019,Uninsured,Education,Higher,984,40.95011855490992
+2016-2019,Uninsured,Mother tongue,Spanish,2295,96.03903277391784
+2016-2019,Uninsured,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),406,14.472104265748232
+2016-2019,Uninsured,"Wealth quintile (INEI, survey-specific)",Q5 (richest),330,18.250337354272116
+2020-2022,SIS only,N,NA,8748,86.11006526867234
+2020-2022,SIS only,Natural region (ENDES),Metropolitan Lima,829,22.525902720915592
+2020-2022,SIS only,Area of residence,Urban,5266,66.33360360882313
+2020-2022,SIS only,Education,Higher,1922,23.548572013664852
+2020-2022,SIS only,Mother tongue,Spanish,6815,80.44025989448693
+2020-2022,SIS only,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),3480,34.324573134205814
+2020-2022,SIS only,"Wealth quintile (INEI, survey-specific)",Q5 (richest),320,5.5465536441978385
+2020-2022,Uninsured,N,NA,1107,13.88993473132766
+2020-2022,Uninsured,Natural region (ENDES),Metropolitan Lima,221,39.24031500056178
+2020-2022,Uninsured,Area of residence,Urban,892,85.36149169108367
+2020-2022,Uninsured,Education,Higher,476,44.280297221093974
+2020-2022,Uninsured,Mother tongue,Spanish,919,84.6890229606304
+2020-2022,Uninsured,"Wealth quintile (INEI, survey-specific)",Q1 (poorest),197,13.6661389660013
+2020-2022,Uninsured,"Wealth quintile (INEI, survey-specific)",Q5 (richest),121,16.14846179325311
+2016-2019,Uninsured,pct_sis_weighted,,NA,79.6
+2016-2019,Uninsured,max_att_weight_odds,,NA,92.7
+2016-2019,Uninsured,max_control_weight_relative_to_mean,,NA,22.4
+2016-2019,Uninsured,ess_controls_mean,,NA,746
+2020-2022,Uninsured,pct_sis_weighted,,NA,86.1
+2020-2022,Uninsured,max_att_weight_odds,,NA,114.7
+2020-2022,Uninsured,max_control_weight_relative_to_mean,,NA,12.2
+2020-2022,Uninsured,ess_controls_mean,,NA,468

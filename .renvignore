@@ -1,0 +1,4 @@
+# only the analysis declares package dependencies
+/*
+!/analysis
+!/_targets.R

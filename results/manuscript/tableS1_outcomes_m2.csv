@@ -1,0 +1,65 @@
+period,group,outcome,n_observed,n_missing,n_yes,unweighted % or mean (SD),weighted % or mean (SD)
+2016-2019,SIS only,ANC: >=1 visit (any provider),10969,25,10832,98.8,98.8
+2016-2019,SIS only,ANC: >=4 visits (any provider),10969,25,10478,95.5,95.5
+2016-2019,SIS only,ANC: >=6 visits (any provider),10969,25,9417,85.9,85.9
+2016-2019,SIS only,ANC: number of visits,10969,25,NA,8.55 (2.95),8.54 (2.99)
+2016-2019,SIS only,Delivery attended by skilled personnel,10994,0,10227,93.0,92.3
+2016-2019,SIS only,Delivery in a health facility,10994,0,10070,91.6,90.6
+2016-2019,SIS only,Institutional delivery (facility + skilled personnel; INEI definition),10994,0,10043,91.3,90.2
+2016-2019,SIS only,Newborn postnatal check by skilled personnel <=2 days,10754,240,10060,93.5,93.0
+2016-2019,SIS only,Newborn postnatal check by skilled personnel <=7 days,10754,240,10137,94.3,93.7
+2016-2019,SIS only,Newborn postnatal check by skilled personnel <=30 days,10754,240,10219,95.0,94.7
+2016-2019,SIS only,Variant: >=1 ANC visit and >=1 with skilled personnel,10969,25,10647,97.1,97.1
+2016-2019,SIS only,Variant: >=4 ANC visits and >=1 with skilled personnel,10969,25,10313,94.0,93.8
+2016-2019,SIS only,Variant: >=6 ANC visits and >=1 with skilled personnel,10969,25,9289,84.7,84.6
+2016-2019,SIS only,Variant: maternal postnatal check by skilled personnel <=2 days,10966,28,10076,91.9,91.2
+2016-2019,SIS only,Variant: maternal postnatal check by skilled personnel <=7 days,10966,28,10140,92.5,91.8
+2016-2019,SIS only,Variant: maternal postnatal check by skilled personnel <=30 days,10966,28,10192,92.9,92.4
+2016-2019,Uninsured,ANC: >=1 visit (any provider),2416,3,2317,95.9,96.6
+2016-2019,Uninsured,ANC: >=4 visits (any provider),2416,3,2208,91.4,92.1
+2016-2019,Uninsured,ANC: >=6 visits (any provider),2416,3,1963,81.2,81.8
+2016-2019,Uninsured,ANC: number of visits,2416,3,NA,8.31 (3.52),8.46 (3.52)
+2016-2019,Uninsured,Delivery attended by skilled personnel,2419,0,2252,93.1,93.7
+2016-2019,Uninsured,Delivery in a health facility,2419,0,2217,91.6,92.6
+2016-2019,Uninsured,Institutional delivery (facility + skilled personnel; INEI definition),2419,0,2212,91.4,92.3
+2016-2019,Uninsured,Newborn postnatal check by skilled personnel <=2 days,2345,74,2164,92.3,93.1
+2016-2019,Uninsured,Newborn postnatal check by skilled personnel <=7 days,2345,74,2182,93.0,93.8
+2016-2019,Uninsured,Newborn postnatal check by skilled personnel <=30 days,2345,74,2193,93.5,94.1
+2016-2019,Uninsured,Variant: >=1 ANC visit and >=1 with skilled personnel,2416,3,2293,94.9,95.5
+2016-2019,Uninsured,Variant: >=4 ANC visits and >=1 with skilled personnel,2416,3,2192,90.7,91.3
+2016-2019,Uninsured,Variant: >=6 ANC visits and >=1 with skilled personnel,2416,3,1953,80.8,81.3
+2016-2019,Uninsured,Variant: maternal postnatal check by skilled personnel <=2 days,2412,7,2197,91.1,91.5
+2016-2019,Uninsured,Variant: maternal postnatal check by skilled personnel <=7 days,2412,7,2207,91.5,91.9
+2016-2019,Uninsured,Variant: maternal postnatal check by skilled personnel <=30 days,2412,7,2211,91.7,92.1
+2020-2022,SIS only,ANC: >=1 visit (any provider),8735,13,8621,98.7,98.5
+2020-2022,SIS only,ANC: >=4 visits (any provider),8735,13,8149,93.3,92.3
+2020-2022,SIS only,ANC: >=6 visits (any provider),8735,13,7067,80.9,78.4
+2020-2022,SIS only,ANC: number of visits,8735,13,NA,8.14 (3.03),7.95 (3.12)
+2020-2022,SIS only,Delivery attended by skilled personnel,8748,0,8192,93.6,93.1
+2020-2022,SIS only,Delivery in a health facility,8748,0,8078,92.3,91.7
+2020-2022,SIS only,Institutional delivery (facility + skilled personnel; INEI definition),8748,0,8060,92.1,91.5
+2020-2022,SIS only,Newborn postnatal check by skilled personnel <=2 days,8595,153,8133,94.6,94.4
+2020-2022,SIS only,Newborn postnatal check by skilled personnel <=7 days,8595,153,8190,95.3,95.0
+2020-2022,SIS only,Newborn postnatal check by skilled personnel <=30 days,8595,153,8224,95.7,95.5
+2020-2022,SIS only,Variant: >=1 ANC visit and >=1 with skilled personnel,8735,13,8474,97.0,97.0
+2020-2022,SIS only,Variant: >=4 ANC visits and >=1 with skilled personnel,8735,13,8019,91.8,90.9
+2020-2022,SIS only,Variant: >=6 ANC visits and >=1 with skilled personnel,8735,13,6962,79.7,77.3
+2020-2022,SIS only,Variant: maternal postnatal check by skilled personnel <=2 days,7861,887,7303,92.9,92.5
+2020-2022,SIS only,Variant: maternal postnatal check by skilled personnel <=7 days,7861,887,7341,93.4,92.9
+2020-2022,SIS only,Variant: maternal postnatal check by skilled personnel <=30 days,7861,887,7365,93.7,93.2
+2020-2022,Uninsured,ANC: >=1 visit (any provider),1106,1,1058,95.7,96.5
+2020-2022,Uninsured,ANC: >=4 visits (any provider),1106,1,971,87.8,88.1
+2020-2022,Uninsured,ANC: >=6 visits (any provider),1106,1,817,73.9,72.7
+2020-2022,Uninsured,ANC: number of visits,1106,1,NA,7.51 (3.39),7.47 (3.34)
+2020-2022,Uninsured,Delivery attended by skilled personnel,1107,0,1033,93.3,94.9
+2020-2022,Uninsured,Delivery in a health facility,1107,0,1012,91.4,93.5
+2020-2022,Uninsured,Institutional delivery (facility + skilled personnel; INEI definition),1107,0,1010,91.2,93.4
+2020-2022,Uninsured,Newborn postnatal check by skilled personnel <=2 days,1073,34,989,92.2,92.9
+2020-2022,Uninsured,Newborn postnatal check by skilled personnel <=7 days,1073,34,994,92.6,93.6
+2020-2022,Uninsured,Newborn postnatal check by skilled personnel <=30 days,1073,34,997,92.9,93.9
+2020-2022,Uninsured,Variant: >=1 ANC visit and >=1 with skilled personnel,1106,1,1049,94.8,96.0
+2020-2022,Uninsured,Variant: >=4 ANC visits and >=1 with skilled personnel,1106,1,964,87.2,87.7
+2020-2022,Uninsured,Variant: >=6 ANC visits and >=1 with skilled personnel,1106,1,812,73.4,72.4
+2020-2022,Uninsured,Variant: maternal postnatal check by skilled personnel <=2 days,977,130,882,90.3,92.4
+2020-2022,Uninsured,Variant: maternal postnatal check by skilled personnel <=7 days,977,130,884,90.5,92.6
+2020-2022,Uninsured,Variant: maternal postnatal check by skilled personnel <=30 days,977,130,886,90.7,93.1

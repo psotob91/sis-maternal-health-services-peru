@@ -1,0 +1,223 @@
+period,analysis,covariate,smd_before,smd_after
+2016-2019,Full questionnaire (exposure at interview),edad,-0.06487832309256358,0.0653890080394563
+2016-2019,Full questionnaire (exposure at interview),wealth_rank,-0.8495804877929369,-0.0018918100669004013
+2016-2019,Full questionnaire (exposure at interview),regionAmazonas,0.08562723212305408,0.004451433651883745
+2016-2019,Full questionnaire (exposure at interview),regionAncash,0.06717419751006852,0.03108565056474641
+2016-2019,Full questionnaire (exposure at interview),regionApurimac,0.11609128515635804,-0.00611954978783344
+2016-2019,Full questionnaire (exposure at interview),regionArequipa,-0.1865832821498839,0.0016409588458566524
+2016-2019,Full questionnaire (exposure at interview),regionAyacucho,0.1322835887358695,-0.02441429827256548
+2016-2019,Full questionnaire (exposure at interview),regionCajamarca,0.1869793453894017,-0.008569467059774058
+2016-2019,Full questionnaire (exposure at interview),regionCallao,-0.06712895780005976,-0.022918015121233582
+2016-2019,Full questionnaire (exposure at interview),regionCusco,0.07968454959638326,0.0401035819060219
+2016-2019,Full questionnaire (exposure at interview),regionHuancavelica,0.11410016581600906,0.02953443650795742
+2016-2019,Full questionnaire (exposure at interview),regionHuanuco,0.10159950475515654,0.010151057434602312
+2016-2019,Full questionnaire (exposure at interview),regionIca,-0.22018181164456913,-0.020950193838507717
+2016-2019,Full questionnaire (exposure at interview),regionJunin,-0.027169355392972588,-0.027512990362801915
+2016-2019,Full questionnaire (exposure at interview),regionLa Libertad,-0.051470417374140605,-0.006584285676995899
+2016-2019,Full questionnaire (exposure at interview),regionLambayeque,0.1055838457235991,-0.01921307167945636
+2016-2019,Full questionnaire (exposure at interview),regionLima,-0.4232457560087572,-0.005626655829028438
+2016-2019,Full questionnaire (exposure at interview),regionLoreto,0.07639164902175856,-0.022152520081955875
+2016-2019,Full questionnaire (exposure at interview),regionMadre De Dios,-0.007773422799621457,-0.006256563670316312
+2016-2019,Full questionnaire (exposure at interview),regionMoquegua,-0.02016124858236014,-0.01041199334910749
+2016-2019,Full questionnaire (exposure at interview),regionPasco,0.012227203482368674,0.0027178500723801713
+2016-2019,Full questionnaire (exposure at interview),regionPiura,0.04570142367213877,0.04345896957531631
+2016-2019,Full questionnaire (exposure at interview),regionPuno,0.05820043962484891,-0.0021250914765039678
+2016-2019,Full questionnaire (exposure at interview),regionSan Martin,0.12916012126094495,0.007886552915755496
+2016-2019,Full questionnaire (exposure at interview),regionTacna,-0.07737610989159704,0.0024796476232913445
+2016-2019,Full questionnaire (exposure at interview),regionTumbes,0.04486338255516734,0.0026472275659471405
+2016-2019,Full questionnaire (exposure at interview),regionUcayali,0.03234476355426649,-0.004796965958582266
+2016-2019,Full questionnaire (exposure at interview),areaRural,0.4342008352876733,0.035214557552112793
+2016-2019,Full questionnaire (exposure at interview),areaUrbano,-0.43420083528767334,-0.035214557552112793
+2016-2019,Full questionnaire (exposure at interview),macroLima Metropolitana,-0.46883636427691733,0.004834363387285582
+2016-2019,Full questionnaire (exposure at interview),macroResto Costa,-0.08962714039134126,-0.014930443796761077
+2016-2019,Full questionnaire (exposure at interview),macroSierra,0.2936978020905734,0.013673398893138476
+2016-2019,Full questionnaire (exposure at interview),macroSelva,0.20246405631768016,-0.004708480871350615
+2016-2019,Full questionnaire (exposure at interview),educNo educación,0.050824996094708495,0.050896496090118364
+2016-2019,Full questionnaire (exposure at interview),educPrimaria,0.29769439151377475,0.014986062213829006
+2016-2019,Full questionnaire (exposure at interview),educSecundaria,0.17808009454016818,-0.02645555913275614
+2016-2019,Full questionnaire (exposure at interview),educSuperior,-0.5786764073085212,-2.6914506616641256e-4
+2016-2019,Full questionnaire (exposure at interview),ocupNo trabaja,0.0540776379663169,-0.02660188039455291
+2016-2019,Full questionnaire (exposure at interview),ocupTrabaja,-0.05407763796631668,0.026601880394552798
+2016-2019,Full questionnaire (exposure at interview),etniaCastellano,-0.21942414510269487,-0.00792513025536619
+2016-2019,Full questionnaire (exposure at interview),etniaQuechua,0.24272994384027255,0.019923433734253284
+2016-2019,Full questionnaire (exposure at interview),etniaAymara/otras nativas,0.005250981152200736,-0.019995364413293658
+2016-2019,Full questionnaire (exposure at interview),maritalActual,0.0371292066915307,0.0650774784379815
+2016-2019,Full questionnaire (exposure at interview),maritalAnterior,-0.01291066306419139,-0.06270235081596527
+2016-2019,Full questionnaire (exposure at interview),maritalNunca,-0.037903713558014564,-0.02480826061647448
+2016-2019,Full questionnaire (exposure at interview),yearf2016,0.18002206078017613,-0.06269998641652035
+2016-2019,Full questionnaire (exposure at interview),yearf2017,0.02135892511516044,0.04212935517887679
+2016-2019,Full questionnaire (exposure at interview),yearf2018,-0.11940486301339838,0.021940412181388716
+2016-2019,Full questionnaire (exposure at interview),yearf2019,-0.10656260447115341,0.0018329208189687626
+2016-2019,Full questionnaire (exposure at interview),ch_tipo_nacMultiple,0.045825442060387786,0.028544732200458132
+2016-2019,Full questionnaire (exposure at interview),ch_tipo_nacUnico,-0.04582544206038645,-0.02854473220045843
+2016-2019,Full questionnaire (exposure at interview),parity31,-0.2521128126598283,0.009989636381592643
+2016-2019,Full questionnaire (exposure at interview),parity32-3,0.06405843094759843,-0.04258388473328394
+2016-2019,Full questionnaire (exposure at interview),parity34+,0.21064163244563272,0.0408741669666417
+2016-2019,Full questionnaire (exposure at interview),ch_sexMujer,0.020073127375017458,-0.028639345905756723
+2016-2019,Full questionnaire (exposure at interview),ch_sexVaron,-0.02007312737501735,0.028639345905756505
+2016-2019,Concordant exposure (interview and Q413),edad,-0.15069122896277962,0.12833767328599058
+2016-2019,Concordant exposure (interview and Q413),wealth_rank,-1.0095200511677314,0.03205913806118471
+2016-2019,Concordant exposure (interview and Q413),regionAmazonas,0.06190134178709744,0.011786481298657699
+2016-2019,Concordant exposure (interview and Q413),regionAncash,0.05125920046166903,0.020995232866688075
+2016-2019,Concordant exposure (interview and Q413),regionApurimac,0.12047631991016479,-0.027682470821162396
+2016-2019,Concordant exposure (interview and Q413),regionArequipa,-0.1055389439413456,0.0055617936000496105
+2016-2019,Concordant exposure (interview and Q413),regionAyacucho,0.1395060366611134,0.06476389299995516
+2016-2019,Concordant exposure (interview and Q413),regionCajamarca,0.18856912703526052,-0.04645700553621525
+2016-2019,Concordant exposure (interview and Q413),regionCallao,-0.043333554500791134,-0.059544213480705495
+2016-2019,Concordant exposure (interview and Q413),regionCusco,0.12882651159248448,0.03380510675128021
+2016-2019,Concordant exposure (interview and Q413),regionHuancavelica,0.12013351931236918,0.04085103458791662
+2016-2019,Concordant exposure (interview and Q413),regionHuanuco,0.11382001219712591,-0.027580879958963685
+2016-2019,Concordant exposure (interview and Q413),regionIca,-0.19207976964236897,-0.01982798972458769
+2016-2019,Concordant exposure (interview and Q413),regionJunin,0.0343822058885477,-0.026924179542961557
+2016-2019,Concordant exposure (interview and Q413),regionLa Libertad,-0.13960555751103723,-0.004212297168985105
+2016-2019,Concordant exposure (interview and Q413),regionLambayeque,0.0967872725966149,-0.02272822509692625
+2016-2019,Concordant exposure (interview and Q413),regionLima,-0.5074956641833539,0.007131091485323
+2016-2019,Concordant exposure (interview and Q413),regionLoreto,0.03415322604888407,-0.004227813068066537
+2016-2019,Concordant exposure (interview and Q413),regionMadre De Dios,0.015126959609445602,-0.012349992003020036
+2016-2019,Concordant exposure (interview and Q413),regionMoquegua,3.2360146008890607e-4,-0.014381479541484951
+2016-2019,Concordant exposure (interview and Q413),regionPasco,0.02949488025758605,0.01443514849173073
+2016-2019,Concordant exposure (interview and Q413),regionPiura,0.05146816847465287,-0.007818568951892453
+2016-2019,Concordant exposure (interview and Q413),regionPuno,0.09449216078534357,0.024938532845970172
+2016-2019,Concordant exposure (interview and Q413),regionSan Martin,0.16099562564871858,0.035458625750228456
+2016-2019,Concordant exposure (interview and Q413),regionTacna,-0.023352289448788446,0.007208264793208463
+2016-2019,Concordant exposure (interview and Q413),regionTumbes,0.0589754929158727,0.0058145307724159255
+2016-2019,Concordant exposure (interview and Q413),regionUcayali,0.017919904897273183,0.011931865477051726
+2016-2019,Concordant exposure (interview and Q413),areaRural,0.44522653166673737,0.04800312094760098
+2016-2019,Concordant exposure (interview and Q413),areaUrbano,-0.44522653166673765,-0.04800312094760132
+2016-2019,Concordant exposure (interview and Q413),macroLima Metropolitana,-0.5416260198112067,0.010878676888898778
+2016-2019,Concordant exposure (interview and Q413),macroResto Costa,-0.10730970306189251,-0.041586589650068284
+2016-2019,Concordant exposure (interview and Q413),macroSierra,0.3572676073239286,0.020317802304694935
+2016-2019,Concordant exposure (interview and Q413),macroSelva,0.21202866645286866,0.009158840890586854
+2016-2019,Concordant exposure (interview and Q413),educNo educación,0.016366628432592296,0.06562546610413139
+2016-2019,Concordant exposure (interview and Q413),educPrimaria,0.2997525173377024,0.03224380957874949
+2016-2019,Concordant exposure (interview and Q413),educSecundaria,0.31366955346826203,-0.06859932351699463
+2016-2019,Concordant exposure (interview and Q413),educSuperior,-0.7555048817282538,0.029324862044484114
+2016-2019,Concordant exposure (interview and Q413),ocupNo trabaja,0.111901998478687,-0.11282108471115418
+2016-2019,Concordant exposure (interview and Q413),ocupTrabaja,-0.11190199847868722,0.11282108471115429
+2016-2019,Concordant exposure (interview and Q413),etniaCastellano,-0.22543027913594907,-0.04945481824531921
+2016-2019,Concordant exposure (interview and Q413),etniaQuechua,0.26508626956392767,0.05498811307212971
+2016-2019,Concordant exposure (interview and Q413),etniaAymara/otras nativas,-0.023405976343323344,6.055423783823288e-4
+2016-2019,Concordant exposure (interview and Q413),maritalActual,-0.01061169571457912,0.10644846144548852
+2016-2019,Concordant exposure (interview and Q413),maritalAnterior,0.026020846218147074,-0.07510892109394902
+2016-2019,Concordant exposure (interview and Q413),maritalNunca,-0.012368459426058017,-0.06917951682791003
+2016-2019,Concordant exposure (interview and Q413),yearf2016,0.07885012166147336,-0.03658310178609739
+2016-2019,Concordant exposure (interview and Q413),yearf2017,-0.03945014975760335,0.07815927877159926
+2016-2019,Concordant exposure (interview and Q413),yearf2018,-0.05694338962301743,0.011657377758180744
+2016-2019,Concordant exposure (interview and Q413),yearf2019,0.012791972710752829,-0.057370429029040604
+2016-2019,Concordant exposure (interview and Q413),ch_tipo_nacMultiple,0.07524033429757418,0.008466239423995632
+2016-2019,Concordant exposure (interview and Q413),ch_tipo_nacUnico,-0.07524033429757598,-0.0084662394239969
+2016-2019,Concordant exposure (interview and Q413),parity31,-0.2277466762488454,0.03946537920481579
+2016-2019,Concordant exposure (interview and Q413),parity32-3,0.054453365226501294,-0.07159770560145
+2016-2019,Concordant exposure (interview and Q413),parity34+,0.19300155584205772,0.042668749342253835
+2016-2019,Concordant exposure (interview and Q413),ch_sexMujer,0.002040611618636853,-0.0014182587646068576
+2016-2019,Concordant exposure (interview and Q413),ch_sexVaron,-0.002040611618637186,0.0014182587646067463
+2020-2022,Full questionnaire (exposure at interview),edad,-0.06844017221060088,0.01987200337441161
+2020-2022,Full questionnaire (exposure at interview),wealth_rank,-0.6324934493873579,0.0037364749842759685
+2020-2022,Full questionnaire (exposure at interview),regionAmazonas,0.0970880142847925,0.011415051405772893
+2020-2022,Full questionnaire (exposure at interview),regionAncash,0.10186208617519577,0.027254696457988437
+2020-2022,Full questionnaire (exposure at interview),regionApurimac,0.10569983084156767,0.005350580725493082
+2020-2022,Full questionnaire (exposure at interview),regionArequipa,-0.22961062874716306,0.004020866523339215
+2020-2022,Full questionnaire (exposure at interview),regionAyacucho,0.10730037845680043,0.04829863379586461
+2020-2022,Full questionnaire (exposure at interview),regionCajamarca,0.18017820845812899,0.08833514783723129
+2020-2022,Full questionnaire (exposure at interview),regionCallao,-0.10092513699550736,-0.005492273308042192
+2020-2022,Full questionnaire (exposure at interview),regionCusco,0.09385928074765756,0.05108914418106194
+2020-2022,Full questionnaire (exposure at interview),regionHuancavelica,0.11162557661247555,0.03757172475061512
+2020-2022,Full questionnaire (exposure at interview),regionHuanuco,0.10128072864843077,0.03758728882110693
+2020-2022,Full questionnaire (exposure at interview),regionIca,-0.17023415081428991,-0.027781426362210065
+2020-2022,Full questionnaire (exposure at interview),regionJunin,0.05834281899650041,0.019760304955078224
+2020-2022,Full questionnaire (exposure at interview),regionLa Libertad,-0.03787519047197047,0.017689979456237452
+2020-2022,Full questionnaire (exposure at interview),regionLambayeque,0.073966509809179945,-0.005036711624798542
+2020-2022,Full questionnaire (exposure at interview),regionLima,-0.40908749474909534,-0.026049386366697645
+2020-2022,Full questionnaire (exposure at interview),regionLoreto,0.06056420241967916,-0.08755979136071684
+2020-2022,Full questionnaire (exposure at interview),regionMadre De Dios,0.0038770878020036362,-0.007368316233628775
+2020-2022,Full questionnaire (exposure at interview),regionMoquegua,0.0031169249366161194,0.010007811590516705
+2020-2022,Full questionnaire (exposure at interview),regionPasco,0.02342511416234625,0.02234652783459997
+2020-2022,Full questionnaire (exposure at interview),regionPiura,0.0786257672503401,-0.06030318074040364
+2020-2022,Full questionnaire (exposure at interview),regionPuno,0.0018405309654677391,-0.01459995022373785
+2020-2022,Full questionnaire (exposure at interview),regionSan Martin,0.15501254456102842,-0.0016343130972647584
+2020-2022,Full questionnaire (exposure at interview),regionTacna,-0.04984239756637995,-0.008800630665537584
+2020-2022,Full questionnaire (exposure at interview),regionTumbes,0.03249862660156725,-0.04764000576022702
+2020-2022,Full questionnaire (exposure at interview),regionUcayali,0.04661076384781752,-0.02666106252339465
+2020-2022,Full questionnaire (exposure at interview),areaRural,0.3889322820858515,0.04577711052616556
+2020-2022,Full questionnaire (exposure at interview),areaUrbano,-0.38893228208585146,-0.04577711052616555
+2020-2022,Full questionnaire (exposure at interview),macroLima Metropolitana,-0.4384459826275486,-0.031960578685753305
+2020-2022,Full questionnaire (exposure at interview),macroResto Costa,-0.10539895895672428,-0.05833576612913453
+2020-2022,Full questionnaire (exposure at interview),macroSierra,0.29003723550082067,0.09095620381435902
+2020-2022,Full questionnaire (exposure at interview),macroSelva,0.23118924291581908,-0.00625703283108734
+2020-2022,Full questionnaire (exposure at interview),educNo educación,-0.015460243842466246,9.687397412604525e-4
+2020-2022,Full questionnaire (exposure at interview),educPrimaria,0.27680742441788997,-0.01540125915515727
+2020-2022,Full questionnaire (exposure at interview),educSecundaria,0.17093249861544013,0.048228283158950794
+2020-2022,Full questionnaire (exposure at interview),educSuperior,-0.45362491132707133,-0.04214407516281608
+2020-2022,Full questionnaire (exposure at interview),ocupNo trabaja,0.14154027555343418,0.04434067486140389
+2020-2022,Full questionnaire (exposure at interview),ocupTrabaja,-0.14154027555343396,-0.04434067486140378
+2020-2022,Full questionnaire (exposure at interview),etniaCastellano,-0.1643516060134254,-0.04269143940968777
+2020-2022,Full questionnaire (exposure at interview),etniaQuechua,0.20214269633863785,0.06872112030585435
+2020-2022,Full questionnaire (exposure at interview),etniaAymara/otras nativas,-0.02799090668638673,-0.035572235982761394
+2020-2022,Full questionnaire (exposure at interview),maritalActual,0.009634323247931573,0.08371486804930076
+2020-2022,Full questionnaire (exposure at interview),maritalAnterior,-0.028969452008314956,-0.05227325479179909
+2020-2022,Full questionnaire (exposure at interview),maritalNunca,0.020391153928598263,-0.06258201691294357
+2020-2022,Full questionnaire (exposure at interview),yearf2020,-0.38003677745568953,0.021769381934689514
+2020-2022,Full questionnaire (exposure at interview),yearf2021,0.010957697823795888,-0.06560757247258577
+2020-2022,Full questionnaire (exposure at interview),yearf2022,0.3009582506797568,0.04640439971869621
+2020-2022,Full questionnaire (exposure at interview),ch_tipo_nacMultiple,-0.005273849800525539,0.013261168511385998
+2020-2022,Full questionnaire (exposure at interview),ch_tipo_nacUnico,0.005273849800523364,-0.013261168511385783
+2020-2022,Full questionnaire (exposure at interview),parity31,-0.19126805723824136,0.04284801631558127
+2020-2022,Full questionnaire (exposure at interview),parity32-3,0.06668775012367191,0.018427883355107432
+2020-2022,Full questionnaire (exposure at interview),parity34+,0.13986572415193582,-0.07426455321479822
+2020-2022,Full questionnaire (exposure at interview),ch_sexMujer,0.04703824442232681,-0.014687181728060618
+2020-2022,Full questionnaire (exposure at interview),ch_sexVaron,-0.047038244422327034,0.014687181728060505
+2020-2022,Concordant exposure (interview and Q413),edad,-0.21811339687898296,0.11631226974014333
+2020-2022,Concordant exposure (interview and Q413),wealth_rank,-0.7368929592111804,-0.017618635944592148
+2020-2022,Concordant exposure (interview and Q413),regionAmazonas,0.0811804063107113,-0.01596915153462931
+2020-2022,Concordant exposure (interview and Q413),regionAncash,0.054669461420167535,-0.048029068753163796
+2020-2022,Concordant exposure (interview and Q413),regionApurimac,0.10668056696638377,-0.03288008944416977
+2020-2022,Concordant exposure (interview and Q413),regionArequipa,-0.08495394010061313,-0.011567044983174164
+2020-2022,Concordant exposure (interview and Q413),regionAyacucho,0.10411634971045422,0.09640734093410494
+2020-2022,Concordant exposure (interview and Q413),regionCajamarca,0.1843760584357616,0.09899770134756307
+2020-2022,Concordant exposure (interview and Q413),regionCallao,-0.0760080287576699,-0.009663806315928185
+2020-2022,Concordant exposure (interview and Q413),regionCusco,0.0770500939396794,0.08343048796994523
+2020-2022,Concordant exposure (interview and Q413),regionHuancavelica,0.10996720058625271,0.04472418695837493
+2020-2022,Concordant exposure (interview and Q413),regionHuanuco,0.1103134252239047,0.052608043102271386
+2020-2022,Concordant exposure (interview and Q413),regionIca,-0.24048859843377562,-0.01584313444857303
+2020-2022,Concordant exposure (interview and Q413),regionJunin,0.0288414127848059,-0.019540896435538274
+2020-2022,Concordant exposure (interview and Q413),regionLa Libertad,-0.18423502199478548,-0.018490830102749784
+2020-2022,Concordant exposure (interview and Q413),regionLambayeque,0.031918745145128186,8.964370885503072e-4
+2020-2022,Concordant exposure (interview and Q413),regionLima,-0.2834535266017764,0.026948401402701518
+2020-2022,Concordant exposure (interview and Q413),regionLoreto,0.04001809939795983,-0.10861407574169932
+2020-2022,Concordant exposure (interview and Q413),regionMadre De Dios,0.012837573097247307,-0.04046722447285209
+2020-2022,Concordant exposure (interview and Q413),regionMoquegua,0.016546518027993947,0.012052306120476817
+2020-2022,Concordant exposure (interview and Q413),regionPasco,0.013767117407731686,0.04508257485799476
+2020-2022,Concordant exposure (interview and Q413),regionPiura,0.058683685161173796,-0.16341021640488718
+2020-2022,Concordant exposure (interview and Q413),regionPuno,-0.007884190828188292,0.08787530267239796
+2020-2022,Concordant exposure (interview and Q413),regionSan Martin,0.15331692127784247,0.03880370014462039
+2020-2022,Concordant exposure (interview and Q413),regionTacna,0.0026838199321680286,-0.029226833036094836
+2020-2022,Concordant exposure (interview and Q413),regionTumbes,0.03694719001446609,-0.026281515144646505
+2020-2022,Concordant exposure (interview and Q413),regionUcayali,0.026077452484664924,0.006707756025617364
+2020-2022,Concordant exposure (interview and Q413),areaRural,0.3516756621562175,0.09966116975722651
+2020-2022,Concordant exposure (interview and Q413),areaUrbano,-0.3516756621562174,-0.09966116975722651
+2020-2022,Concordant exposure (interview and Q413),macroLima Metropolitana,-0.32281996935217455,0.009737352648975352
+2020-2022,Concordant exposure (interview and Q413),macroResto Costa,-0.19134463820939268,-0.1555949597864516
+2020-2022,Concordant exposure (interview and Q413),macroSierra,0.27117170592477313,0.14049981058215877
+2020-2022,Concordant exposure (interview and Q413),macroSelva,0.2196779586365495,-0.0013740451185543317
+2020-2022,Concordant exposure (interview and Q413),educNo educación,-0.046769138492913885,0.0329556581584339
+2020-2022,Concordant exposure (interview and Q413),educPrimaria,0.1921705302047059,-0.0017480439503769732
+2020-2022,Concordant exposure (interview and Q413),educSecundaria,0.3316882576346015,0.08053789599392891
+2020-2022,Concordant exposure (interview and Q413),educSuperior,-0.5628157243349005,-0.10140080123384466
+2020-2022,Concordant exposure (interview and Q413),ocupNo trabaja,0.140315220547501,0.043904725821030784
+2020-2022,Concordant exposure (interview and Q413),ocupTrabaja,-0.14031522054750112,-0.043904725821030784
+2020-2022,Concordant exposure (interview and Q413),etniaCastellano,-0.10323629199504893,-0.06644854381526094
+2020-2022,Concordant exposure (interview and Q413),etniaQuechua,0.20088083997235254,0.08375227723427672
+2020-2022,Concordant exposure (interview and Q413),etniaAymara/otras nativas,-0.1488331282932134,-0.01541196864363475
+2020-2022,Concordant exposure (interview and Q413),maritalActual,-0.042988101923138566,0.13342920767550456
+2020-2022,Concordant exposure (interview and Q413),maritalAnterior,0.030545396837676923,-0.06648886069832338
+2020-2022,Concordant exposure (interview and Q413),maritalNunca,0.027716136614207028,-0.12031184253033347
+2020-2022,Concordant exposure (interview and Q413),yearf2020,-0.2874633650895778,0.040534134934116645
+2020-2022,Concordant exposure (interview and Q413),yearf2021,-0.058339465346720784,-0.021754134766685133
+2020-2022,Concordant exposure (interview and Q413),yearf2022,0.2927842823704281,-0.011993310829784061
+2020-2022,Concordant exposure (interview and Q413),ch_tipo_nacMultiple,0.027014586512559797,-0.012358764097511476
+2020-2022,Concordant exposure (interview and Q413),ch_tipo_nacUnico,-0.027014586512559113,0.012358764097512406
+2020-2022,Concordant exposure (interview and Q413),parity31,-0.09210948624632787,0.03693429034047792
+2020-2022,Concordant exposure (interview and Q413),parity32-3,0.04138330478125192,0.031098954159711128
+2020-2022,Concordant exposure (interview and Q413),parity34+,0.05457609485425048,-0.08265388182447092
+2020-2022,Concordant exposure (interview and Q413),ch_sexMujer,0.008424100587570904,0.07832821674348794
+2020-2022,Concordant exposure (interview and Q413),ch_sexVaron,-0.008424100587570791,-0.0783282167434876

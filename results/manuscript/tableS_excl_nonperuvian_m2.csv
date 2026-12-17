@@ -1,0 +1,21 @@
+Period,Outcome,Analysis,n (SIS only / uninsured),RD (95% CI),Change vs main
+2020-2022,ANC >=1 visit,Main analysis,8748 / 1107,5.3 (2.7 to 7.8),
+2020-2022,ANC >=1 visit,Non-Peruvian women excluded,8702 / 948,5.7 (3.0 to 8.3),+0.39
+2020-2022,ANC >=4 visits,Main analysis,8748 / 1107,7.9 (4.4 to 11.3),
+2020-2022,ANC >=4 visits,Non-Peruvian women excluded,8702 / 948,8.3 (4.7 to 11.8),+0.40
+2020-2022,ANC >=6 visits,Main analysis,8748 / 1107,11.0 (6.7 to 15.2),
+2020-2022,ANC >=6 visits,Non-Peruvian women excluded,8702 / 948,10.8 (6.3 to 15.2),-0.20
+2020-2022,ANC: number of visits,Main analysis,8748 / 1107,1.1 (0.7 to 1.4),
+2020-2022,ANC: number of visits,Non-Peruvian women excluded,8702 / 948,1.1 (0.7 to 1.4),+0.01
+2020-2022,Skilled birth attendance,Main analysis,8748 / 1107,3.5 (0.5 to 6.5),
+2020-2022,Skilled birth attendance,Non-Peruvian women excluded,8702 / 948,4.1 (0.9 to 7.3),+0.65
+2020-2022,Delivery in a health facility,Main analysis,8748 / 1107,4.1 (1.0 to 7.2),
+2020-2022,Delivery in a health facility,Non-Peruvian women excluded,8702 / 948,3.8 (0.5 to 7.1),-0.26
+2020-2022,Institutional delivery,Main analysis,8748 / 1107,4.2 (1.0 to 7.3),
+2020-2022,Institutional delivery,Non-Peruvian women excluded,8702 / 948,4.0 (0.7 to 7.3),-0.17
+2020-2022,Newborn check <=2 days,Main analysis,8748 / 1107,5.4 (2.1 to 8.7),
+2020-2022,Newborn check <=2 days,Non-Peruvian women excluded,8702 / 948,5.2 (1.8 to 8.6),-0.15
+2020-2022,Newborn check <=7 days,Main analysis,8748 / 1107,4.4 (1.8 to 7.0),
+2020-2022,Newborn check <=7 days,Non-Peruvian women excluded,8702 / 948,4.4 (1.7 to 7.2),+0.07
+2020-2022,Newborn check <=30 days,Main analysis,8748 / 1107,4.1 (1.6 to 6.7),
+2020-2022,Newborn check <=30 days,Non-Peruvian women excluded,8702 / 948,4.1 (1.5 to 6.8),-0.01

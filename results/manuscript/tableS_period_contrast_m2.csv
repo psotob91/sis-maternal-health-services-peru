@@ -1,0 +1,11 @@
+Outcome,RD 2016-2019,RD 2020-2022,"Difference, 2020-2022 minus 2016-2019 (95% CI)",p
+ANC >=1 visit,4.9,5.3,0.4 (-2.5 to 3.4),0.78
+ANC >=4 visits,8.5,7.9,-0.7 (-4.9 to 3.5),0.75
+ANC >=6 visits,11.9,11.0,-0.9 (-6.3 to 4.4),0.73
+ANC: number of visits,1.0,1.1,0.1 (-0.3 to 0.5),0.70
+Skilled birth attendance,3.3,3.5,0.1 (-3.5 to 3.7),0.94
+Delivery in a health facility,3.0,4.1,1.1 (-2.7 to 4.8),0.57
+Institutional delivery,2.9,4.2,1.2 (-2.5 to 5.0),0.52
+Newborn check <=2 days,4.0,5.4,1.4 (-2.5 to 5.3),0.48
+Newborn check <=7 days,3.8,4.4,0.6 (-2.7 to 3.9),0.74
+Newborn check <=30 days,4.3,4.1,-0.1 (-3.4 to 3.1),0.93

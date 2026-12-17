@@ -1,0 +1,30 @@
+# private: originals vault and unpublished manuscript (separate private repo)
+/boveda/
+/manuscript/
+
+# survey microdata and derived individual-level files are never versioned
+Data/
+analysis/data/
+analysis/paths.local.yaml
+# pipeline cache and logs
+_targets/
+analysis/logs/
+# local working folders
+.claude/
+*.sav
+*.SAV
+*.dta
+*.rds
+*.RData
+*.rdata
+*.RDataTmp
+*.zip
+
+# rendered output and R session files
+*.html
+*_files/
+.Rproj.user/
+.Rhistory
+.Ruserdata
+.quarto/
+~$*

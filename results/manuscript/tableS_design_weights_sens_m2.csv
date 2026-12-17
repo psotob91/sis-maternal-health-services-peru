@@ -1,0 +1,13 @@
+Variance design or weights,Period,PSUs,Strata,"SE ratio vs main, range","Largest change in RD, percentage points"
+Main analysis (PSU = year x cluster; strata by year),2016-2019,12853,594,1.000 to 1.000,0.000
+Main analysis (PSU = year x cluster; strata by year),2020-2022,9743,728,1.000 to 1.000,0.000
+Panel clusters merged across years,2016-2019,6429,297,0.983 to 1.016,0.000
+Panel clusters merged across years,2020-2022,7586,488,0.985 to 1.008,0.000
+2016-2017 strata = department x v022,2016-2019,12853,642,1.000 to 1.001,0.000
+2016-2017 strata = department x v022,2020-2022,9743,728,1.000 to 1.000,0.000
+Panel clusters merged + 2016-2017 strata by v022,2016-2019,6429,321,0.985 to 1.017,0.000
+Panel clusters merged + 2016-2017 strata by v022,2020-2022,7586,488,0.985 to 1.008,0.000
+"PSUs only, no strata",2016-2019,12853,1,0.998 to 1.007,0.000
+"PSUs only, no strata",2020-2022,9743,1,0.998 to 1.011,0.000
+Annual population weights (design as main analysis),2016-2019,NA,NA,0.984 to 1.002,0.118
+Annual population weights (design as main analysis),2020-2022,NA,NA,0.994 to 1.000,0.032

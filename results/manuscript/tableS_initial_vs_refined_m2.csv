@@ -1,0 +1,21 @@
+Period,Outcome,"Initial model, RD (95% CI)","Refined model (main analysis), RD (95% CI)",Initial minus refined,"Robustness rule, initial model","Robustness rule, refined model"
+2016-2019,ANC >=1 visit,5.1 (3.6 to 6.6),4.9 (3.4 to 6.4),+0.23,R3,R3
+2016-2019,ANC >=4 visits,8.8 (6.4 to 11.1),8.5 (6.2 to 10.9),+0.25,R3,R1
+2016-2019,ANC >=6 visits,12.4 (9.1 to 15.7),11.9 (8.6 to 15.2),+0.47,R1,R1
+2016-2019,ANC: number of visits,1.0 (0.8 to 1.2),1.0 (0.7 to 1.2),+0.03,R3,R3
+2016-2019,Skilled birth attendance,3.5 (1.6 to 5.5),3.3 (1.3 to 5.3),+0.20,R3,R3
+2016-2019,Delivery in a health facility,3.2 (1.1 to 5.3),3.0 (0.9 to 5.1),+0.21,R3,R3
+2016-2019,Institutional delivery,3.2 (1.1 to 5.3),2.9 (0.9 to 5.0),+0.23,R3,R3
+2016-2019,Newborn check <=2 days,4.2 (2.2 to 6.3),4.0 (1.9 to 6.0),+0.26,R3,R3
+2016-2019,Newborn check <=7 days,4.1 (2.1 to 6.2),3.8 (1.7 to 5.8),+0.32,R3,R3
+2016-2019,Newborn check <=30 days,4.6 (2.6 to 6.6),4.3 (2.3 to 6.3),+0.30,R3,R3
+2020-2022,ANC >=1 visit,5.5 (3.0 to 8.0),5.3 (2.7 to 7.8),+0.25,R3,R3
+2020-2022,ANC >=4 visits,8.5 (5.0 to 12.0),7.9 (4.4 to 11.3),+0.62,R3,R3
+2020-2022,ANC >=6 visits,11.2 (6.9 to 15.5),11.0 (6.7 to 15.2),+0.27,R3,R3
+2020-2022,ANC: number of visits,1.1 (0.8 to 1.4),1.1 (0.7 to 1.4),+0.04,R3,R1
+2020-2022,Skilled birth attendance,3.5 (0.8 to 6.1),3.5 (0.5 to 6.5),-0.01,R2,R2
+2020-2022,Delivery in a health facility,4.1 (1.3 to 7.0),4.1 (1.0 to 7.2),+0.06,R2,R2
+2020-2022,Institutional delivery,4.2 (1.4 to 7.1),4.2 (1.0 to 7.3),+0.06,R2,R2
+2020-2022,Newborn check <=2 days,5.1 (2.2 to 7.9),5.4 (2.1 to 8.7),-0.30,R3,R1
+2020-2022,Newborn check <=7 days,4.4 (1.8 to 7.0),4.4 (1.8 to 7.0),+0.04,R3,R3
+2020-2022,Newborn check <=30 days,4.2 (1.6 to 6.8),4.1 (1.6 to 6.7),+0.07,R3,R3

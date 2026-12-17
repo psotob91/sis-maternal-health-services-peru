@@ -1,0 +1,41 @@
+period,group,level,n,n_group,pct_weighted,variable,n_known,n_nonperuvian,pct_nonperuvian_weighted_among_known
+2016-2019,SIS only,Peruvian,3769,10994,29.462087097493132,"Nationality (household questionnaire, from 2018)",3780,11,0.38895079857126347
+2016-2019,SIS only,Non-Peruvian,11,10994,0.11504047388331003,"Nationality (household questionnaire, from 2018)",3780,11,0.38895079857126347
+2016-2019,SIS only,Not recorded,1576,10994,12.305206068574433,"Nationality (household questionnaire, from 2018)",3780,11,0.38895079857126347
+2016-2019,SIS only,Not asked (2016-2017),5638,10994,58.117666360049114,"Nationality (household questionnaire, from 2018)",3780,11,0.38895079857126347
+2016-2019,Uninsured,Peruvian,930,2419,34.29708643014342,"Nationality (household questionnaire, from 2018)",977,47,5.432388717507354
+2016-2019,Uninsured,Non-Peruvian,47,2419,1.9701788259187885,"Nationality (household questionnaire, from 2018)",977,47,5.432388717507354
+2016-2019,Uninsured,Not recorded,403,2419,14.810584537073778,"Nationality (household questionnaire, from 2018)",977,47,5.432388717507354
+2016-2019,Uninsured,Not asked (2016-2017),1039,2419,48.922150206863996,"Nationality (household questionnaire, from 2018)",977,47,5.432388717507354
+2020-2022,SIS only,Peruvian,8702,8748,99.14510374550888,"Nationality (household questionnaire, from 2018)",8748,46,0.8548962544911166
+2020-2022,SIS only,Non-Peruvian,46,8748,0.8548962544911166,"Nationality (household questionnaire, from 2018)",8748,46,0.8548962544911166
+2020-2022,SIS only,Not recorded,0,8748,0,"Nationality (household questionnaire, from 2018)",8748,46,0.8548962544911166
+2020-2022,SIS only,Not asked (2016-2017),0,8748,0,"Nationality (household questionnaire, from 2018)",8748,46,0.8548962544911166
+2020-2022,Uninsured,Peruvian,948,1107,82.36001794339019,"Nationality (household questionnaire, from 2018)",1107,159,17.639982056609803
+2020-2022,Uninsured,Non-Peruvian,159,1107,17.639982056609803,"Nationality (household questionnaire, from 2018)",1107,159,17.639982056609803
+2020-2022,Uninsured,Not recorded,0,1107,0,"Nationality (household questionnaire, from 2018)",1107,159,17.639982056609803
+2020-2022,Uninsured,Not asked (2016-2017),0,1107,0,"Nationality (household questionnaire, from 2018)",1107,159,17.639982056609803
+2016-2019,SIS only,MINSA or regional government,9548,10994,84.65196485973446,Place of delivery of the most recent birth,3780,11,0.38895079857126347
+2016-2019,SIS only,EsSalud (social security),118,10994,1.1040557513126092,Place of delivery of the most recent birth,3780,11,0.38895079857126347
+2016-2019,SIS only,Armed Forces or Police,0,10994,0,Place of delivery of the most recent birth,3780,11,0.38895079857126347
+2016-2019,SIS only,Private,385,10994,4.596564019303711,Place of delivery of the most recent birth,3780,11,0.38895079857126347
+2016-2019,SIS only,Home or other,943,10994,9.64741536964921,Place of delivery of the most recent birth,3780,11,0.38895079857126347
+2016-2019,SIS only,Missing,0,10994,0,Place of delivery of the most recent birth,3780,11,0.38895079857126347
+2016-2019,Uninsured,MINSA or regional government,1417,2419,53.3428394421312,Place of delivery of the most recent birth,977,47,5.432388717507354
+2016-2019,Uninsured,EsSalud (social security),436,2419,18.02339996994665,Place of delivery of the most recent birth,977,47,5.432388717507354
+2016-2019,Uninsured,Armed Forces or Police,2,2419,0.15618216802740476,Place of delivery of the most recent birth,977,47,5.432388717507354
+2016-2019,Uninsured,Private,350,2419,20.44163490907506,Place of delivery of the most recent birth,977,47,5.432388717507354
+2016-2019,Uninsured,Home or other,214,2419,8.035943510819699,Place of delivery of the most recent birth,977,47,5.432388717507354
+2016-2019,Uninsured,Missing,0,2419,0,Place of delivery of the most recent birth,977,47,5.432388717507354
+2020-2022,SIS only,MINSA or regional government,7355,8748,80.66810422273848,Place of delivery of the most recent birth,8748,46,0.8548962544911166
+2020-2022,SIS only,EsSalud (social security),165,8748,2.3999892543622687,Place of delivery of the most recent birth,8748,46,0.8548962544911166
+2020-2022,SIS only,Armed Forces or Police,1,8748,0.03839551346690021,Place of delivery of the most recent birth,8748,46,0.8548962544911166
+2020-2022,SIS only,Private,522,8748,8.251456793251185,Place of delivery of the most recent birth,8748,46,0.8548962544911166
+2020-2022,SIS only,Home or other,705,8748,8.642054216181162,Place of delivery of the most recent birth,8748,46,0.8548962544911166
+2020-2022,SIS only,Missing,0,8748,0,Place of delivery of the most recent birth,8748,46,0.8548962544911166
+2020-2022,Uninsured,MINSA or regional government,622,1107,56.25878528956025,Place of delivery of the most recent birth,1107,159,17.639982056609803
+2020-2022,Uninsured,EsSalud (social security),229,1107,20.016479704513138,Place of delivery of the most recent birth,1107,159,17.639982056609803
+2020-2022,Uninsured,Armed Forces or Police,1,1107,0.23328009522232454,Place of delivery of the most recent birth,1107,159,17.639982056609803
+2020-2022,Uninsured,Private,154,1107,16.43826410468111,Place of delivery of the most recent birth,1107,159,17.639982056609803
+2020-2022,Uninsured,Home or other,101,1107,7.0531908060231725,Place of delivery of the most recent birth,1107,159,17.639982056609803
+2020-2022,Uninsured,Missing,0,1107,0,Place of delivery of the most recent birth,1107,159,17.639982056609803

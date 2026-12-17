@@ -1,0 +1,29 @@
+year,shregion_code,shregion_lab,n
+2016,1,Lima metropolitana,4311
+2016,2,Resto Costa,10560
+2016,3,Sierra,13034
+2016,4,Selva,8742
+2017,1,Lima metropolitana,4295
+2017,2,Resto Costa,10562
+2017,3,Sierra,13021
+2017,4,Selva,8717
+2018,1,Lima metropolitana,4931
+2018,2,Resto Costa,10442
+2018,3,Sierra,13616
+2018,4,Selva,8497
+2019,1,Lima metropolitana,5006
+2019,2,Resto Costa,10405
+2019,3,Sierra,13589
+2019,4,Selva,8474
+2020,1,Lima metropolitana,5119
+2020,2,Resto Costa,10636
+2020,3,Sierra,13693
+2020,4,Selva,8635
+2021,1,Lima metropolitana,4956
+2021,2,Resto Costa,10455
+2021,3,Sierra,13177
+2021,4,Selva,8891
+2022,1,Lima metropolitana,4955
+2022,2,Resto Costa,10353
+2022,3,Sierra,13268
+2022,4,Selva,8774

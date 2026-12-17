@@ -1,0 +1,8 @@
+# Copy to paths.local.yaml (not versioned) and edit.
+# raw_format: "sav_dirs"  reads already-extracted files: <raw_dir>/<year>/<MODULE>.sav (used for the article)
+#             "zip_vault" reads the INEI portal ZIPs:     <raw_dir>/<year>/portal/*.zip
+raw_dir: "path/to/endes/raw"
+raw_format: "sav_dirs"
+# Optional (script 16 only): text extracted from INEI's Boletin Especial 25, to check the population figures
+# typed in the script. The check is skipped when this is empty.
+# b25_txt: "path/to/boletin_especial_25.txt"
